@@ -1,0 +1,1099 @@
+#CROSSWORD 1
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+CASSIUS
+.B..S..
+.G..AKT
+.R..A..
+.U..KOT
+.N.....
+.DERBY.
+#SCRAMBLED
+IYSSCUS
+.B..S..
+.R..UGT
+.E..A..
+.A..KOT
+.N.....
+.DAKBR.
+#END
+
+#CROSSWORD 2
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+STEFANO
+T..I.I.
+A..LIEB
+N..E...
+G..TORI
+E......
+NERV...
+#SCRAMBLED
+TAESTTO
+N..I.I.
+R..LIVB
+N..E...
+G..FANR
+E......
+EEOI...
+#END
+
+#CROSSWORD 3
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GEWICHT
+E..N..I
+T..SATT
+A..I..A
+NORD..N
+K..E..I
+TIER..C
+#SCRAMBLED
+GISINHW
+R..N..I
+I..TADE
+C..A..A
+NOET..R
+E..E..T
+TITC..K
+#END
+
+#CROSSWORD 4
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+BELEGEN
+E.E..R.
+N.BIENE
+N.E..A.
+O.NEIN.
+.....N.
+.....T.
+#SCRAMBLED
+BEINGTO
+E.E..E.
+E.RNEEN
+N.N..A.
+I.BELN.
+.....N.
+.....E.
+#END
+
+#CROSSWORD 5
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANWALTS
+K..M.H.
+TRAPPER
+U..U.T.
+EDEL.A.
+L..L...
+L..ESEL
+#SCRAMBLED
+RNWAHTA
+K..M.L.
+LRLPPEA
+L..U.E.
+EDTT.L.
+U..A...
+S..ESEL
+#END
+
+#CROSSWORD 6
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+WALTHER
+A..R..E
+C..ICHS
+H..T..P
+S..TOTE
+E.....K
+NASE..T
+#SCRAMBLED
+AALOCHS
+W..R..E
+K..INHT
+T..T..P
+S..HTSA
+E.....C
+EREE..T
+#END
+
+#CROSSWORD 7
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GEWEINT
+.R.M..J
+.F.PARA
+.O.F...
+.LEAR..
+.G.N...
+.SIGMA.
+#SCRAMBLED
+GRLEAJG
+.E.N..N
+.F.RARA
+.O.M...
+.WIEP..
+.G.T...
+.MIFSA.
+#END
+
+#CROSSWORD 8
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ENTWARF
+.O.O.A.
+.C.VITA
+.H.O.T.
+.M.NIE.
+.A.....
+.LEBER.
+#SCRAMBLED
+ONCOARF
+.V.W.L.
+.A.ITTE
+.H.O.T.
+.M.NIA.
+.R.....
+.EEBEA.
+#END
+
+#CROSSWORD 9
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+KOMFORT
+.P.L..R
+.TRAT.O
+.I.I..M
+.M.RUHM
+.A....E
+.LEIH.L
+#SCRAMBLED
+RTMFORT
+.P.L..M
+.ARKU.O
+.R.I..M
+.M.LHEL
+.A....E
+.ITIH.O
+#END
+
+#CROSSWORD 10
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GETIPPT
+.I..E..
+.DILDO.
+....A..
+....LAG
+.......
+.......
+#SCRAMBLED
+GETIDPT
+.E..D..
+.IGOLA.
+....A..
+....ILP
+.......
+.......
+#END
+
+#CROSSWORD 11
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GALLIER
+E.I.M.A
+KOT.M.U
+L.E.E.C
+O.RAR.H
+N...Z.E
+TEX.U.R
+#SCRAMBLED
+GELKIUR
+E.I.M.A
+LLH.C.U
+N.X.T.M
+R.OER.E
+O...Z.A
+TEA.E.R
+#END
+
+#CROSSWORD 12
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+AUFGING
+B.E..A.
+H.DURST
+A.E..H.
+KUR..O.
+E....R.
+NORD.N.
+#SCRAMBLED
+SUNGIFG
+H.R..O.
+R.DUEAT
+A.H..E.
+DUR..O.
+E....R.
+KANN.B.
+#END
+
+#CROSSWORD 13
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+BEGRIFF
+.N..N.O
+.Z..PUR
+.Y..U.U
+.MAST.M
+.......
+.......
+#SCRAMBLED
+BISTRPF
+.N..N.O
+.M..UUG
+.E..U.F
+.ZYAR.M
+.......
+.......
+#END
+
+#CROSSWORD 14
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+AUSGABE
+P.M.S..
+R.SUCHT
+O...H..
+P...ENG
+O......
+SCHWEIN
+#SCRAMBLED
+NUOESCE
+P.M.G..
+A.SCNST
+A...H..
+W...EUG
+P......
+SBHOHIR
+#END
+
+#CROSSWORD 15
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FREUDIG
+O..N.M.
+R..IHM.
+T....E.
+UHR..R.
+N......
+ABGEBEN
+#SCRAMBLED
+FRNGEID
+E..N.I.
+N..MBE.
+T....M.
+UHR..G.
+B......
+AEUORHR
+#END
+
+#CROSSWORD 16
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+KLAMMER
+R..A.M.
+ELAN.P.
+U..U.F.
+ZUGETAN
+...L.N.
+...LADE
+#SCRAMBLED
+ELULAAA
+M..R.M.
+MRAN.P.
+E..U.F.
+ZEGUEAL
+...L.N.
+...NKDT
+#END
+
+#CROSSWORD 17
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+SCHLUSS
+.O..S.T
+.L..SIE
+.L....W
+.IMAM.A
+.E....R
+.RABE.D
+#SCRAMBLED
+SCRIHAS
+.L..A.E
+.L..SOS
+.L....W
+.EMAM.S
+.U....I
+.BERT.D
+#END
+
+#CROSSWORD 18
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANKLAGE
+.E..B..
+.BURG..
+.E..E..
+.N..BAI
+....E..
+....NUR
+#SCRAMBLED
+AEBIANK
+.E..R..
+.URBG..
+.A..G..
+.N..UNE
+....E..
+....LBE
+#END
+
+#CROSSWORD 19
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANSTURM
+.I..R..
+.LENK..
+....N..
+....ARG
+....L..
+....LSD
+#SCRAMBLED
+LATRGRM
+.A..R..
+.KELN..
+....D..
+....SNI
+....U..
+....LSN
+#END
+
+#CROSSWORD 20
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+MINUTEN
+I.O..I.
+CNN..N.
+H.N..H.
+ABER.E.
+.....I.
+.....T.
+#SCRAMBLED
+ATNUICH
+I.E..I.
+NNN..B.
+N.M..H.
+OEER.I.
+.....N.
+.....T.
+#END
+
+#CROSSWORD 21
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TOCHTER
+A..A.I.
+UFOS.N.
+B..E.F.
+ELAN.A.
+.....C.
+.....H.
+#SCRAMBLED
+TCORAEH
+S..A.A.
+CFUO.N.
+B..E.F.
+EATN.I.
+.....L.
+.....H.
+#END
+
+#CROSSWORD 22
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+NORBERT
+E.E.R.U
+G.ICH.N
+A.C.O.T
+T.HELGE
+I.E.E..
+V.NANU.
+#SCRAMBLED
+ACOCEVT
+I.E.R.U
+G.LTH.N
+N.E.E.B
+T.HEOGE
+I.R.E..
+R.NANU.
+#END
+
+#CROSSWORD 23
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+VEGANER
+E.E.I..
+R.BUCHT
+K.A.K..
+EHRLICH
+H......
+RHEIN..
+#SCRAMBLED
+VHRHGNR
+E.E.I..
+R.BUEHT
+K.A.E..
+LKREICA
+H......
+CHEIN..
+#END
+
+#CROSSWORD 24
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GIRAFFE
+.N..A.K
+.NENN.E
+.I..F.L
+.GALA.N
+....R..
+....ENG
+#SCRAMBLED
+GFRAGFI
+.N..K.N
+.LERA.N
+.I..F.E
+.GEAA.N
+....N..
+....LNE
+#END
+
+#CROSSWORD 25
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GEBETEN
+.R.I..E
+.GOGH.X
+.E.E..U
+.HUND.S
+.E.....
+.NELKEN
+#SCRAMBLED
+DEGEBGO
+.E.I..E
+.EXEH.E
+.R.E..U
+.HUNG.S
+.N.....
+.NNLKTE
+#END
+
+#CROSSWORD 26
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+RELAXEN
+E.I..C.
+G.BOCK.
+I.A..E.
+EINWAND
+R.O....
+T.NOCH.
+#SCRAMBLED
+HEACGON
+I.E..N.
+X.WECK.
+I.A..E.
+OBNTLAD
+R.O....
+I.NECR.
+#END
+
+#CROSSWORD 27
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+WOLFRAM
+A..I.N.
+LITT.B.
+T..N.R.
+HEXE.U.
+E..S.C.
+RUTSCH.
+#SCRAMBLED
+TELERCM
+H..I.F.
+WITT.B.
+N..S.R.
+HNXR.U.
+E..S.C.
+OUTLAA.
+#END
+
+#CROSSWORD 28
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FESSELN
+.N..R.O
+.G..W.C
+.E..O.H
+.R..G.M
+....E.A
+....NIL
+#SCRAMBLED
+LRSSLER
+.N..O.F
+.M..W.A
+.E..G.H
+.I..O.G
+....C.E
+....NEN
+#END
+
+#CROSSWORD 29
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+KRALLEN
+I..E.S.
+RIET.S.
+C..Z.E.
+H..TEX.
+E......
+NULLEN.
+#SCRAMBLED
+URALIEE
+S..E.L.
+TIKT.S.
+C..Z.E.
+H..REL.
+N......
+NXLEEN.
+#END
+
+#CROSSWORD 30
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+SEKTION
+C.E.N..
+HERODES
+E.O.I..
+I.S.ZAR
+C.I....
+H.NUTZ.
+#SCRAMBLED
+NESKEIN
+C.R.E..
+HZROIES
+I.E.O..
+I.N.OAT
+C.D....
+H.SUTZ.
+#END
+
+#CROSSWORD 31
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FAHRTEN
+.X..A..
+.T..TOR
+.......
+.......
+.......
+.......
+#SCRAMBLED
+FRAROTT
+.A..E..
+.T..XNH
+.......
+.......
+.......
+.......
+#END
+
+#CROSSWORD 32
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PFOSTEN
+R..C.R.
+O..HAB.
+Z..W.A.
+E..I.U.
+S..M.E.
+SCHMERZ
+#SCRAMBLED
+EFMETER
+R..S.P.
+W..SAC.
+Z..O.A.
+E..I.U.
+S..B.R.
+OCHMHZN
+#END
+
+#CROSSWORD 33
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+KONTAKT
+.M..U..
+.ALLDEM
+....I..
+....EIN
+....N..
+....ZEH
+#SCRAMBLED
+KDTNOUT
+.M..K..
+.ENLAEM
+....H..
+....IAE
+....N..
+....ZLI
+#END
+
+#CROSSWORD 34
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+HEXEREI
+E..N..H
+C..GARN
+H..E...
+TAILLE.
+.......
+.......
+#SCRAMBLED
+HERACEL
+E..I..N
+N..GERH
+E..T...
+HIALXE.
+.......
+.......
+#END
+
+#CROSSWORD 35
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PUNKTEN
+.M..U.O
+.KEHR.T
+.R..I.E
+.EGON.N
+.I.....
+.SCHWAN
+#SCRAMBLED
+RUTONEN
+.M..N.K
+.HUHG.N
+.P..I.N
+.ERAT.I
+.E.....
+.SCKWOE
+#END
+
+#CROSSWORD 36
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+LAZARUS
+U..R..I
+C..G..E
+H..U..D
+STASI.L
+......E
+......R
+#SCRAMBLED
+LARZHIS
+D..R..T
+U..S..E
+A..U..S
+GUACI.L
+......E
+......R
+#END
+
+#CROSSWORD 37
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ABSTURZ
+.E..L..
+.U..F..
+.G.....
+.EBEN..
+.......
+.......
+#SCRAMBLED
+FUSELAU
+.R..B..
+.E..G..
+.B.....
+.ENTZ..
+.......
+.......
+#END
+
+#CROSSWORD 38
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ABWASCH
+U.I.A.U
+S.SAMEN
+F.C.M.G
+ACH.L.E
+L.E.E.R
+L.N.REN
+#SCRAMBLED
+ARCSACG
+E.I.A.U
+S.SAMEM
+F.W.N.H
+ARH.L.E
+U.E.E.L
+L.N.CBN
+#END
+
+#CROSSWORD 39
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+HODSCHA
+A.O.A.X
+U.L.MUT
+P.C.I..
+T.HALLO
+....L..
+....ARG
+#SCRAMBLED
+POASCHA
+D.H.A.X
+U.O.MLT
+H.O.I..
+T.GCALL
+....L..
+....ARU
+#END
+
+#CROSSWORD 40
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TRUPPEN
+.A.L.M.
+.T.URIN
+.H.T.N.
+.A.OLEG
+.U...N.
+.SEK.Z.
+#SCRAMBLED
+IOUPPZE
+.A.G.M.
+.H.UUTN
+.N.T.E.
+.A.RLEL
+.S...N.
+.NTK.R.
+#END
+
+#CROSSWORD 41
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+VORLAUT
+O..A..A
+RISKANT
+...E...
+...NARR
+.......
+.......
+#SCRAMBLED
+VSOAEOA
+T..R..A
+RIRKNLT
+...R...
+...NAUA
+.......
+.......
+#END
+
+#CROSSWORD 42
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TRAMPEL
+.A.O.N.
+.N.BOG.
+.C.I.E.
+.H.LIRA
+.E.....
+.RASSEN
+#SCRAMBLED
+TREMPNL
+.E.O.C.
+.E.RBG.
+.N.I.A.
+.A.LIEA
+.O.....
+.RHSSAN
+#END
+
+#CROSSWORD 43
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+JERICHO
+.K..A..
+.S..SRI
+.T..S..
+.AMEISE
+.S..U..
+.E..SEI
+#SCRAMBLED
+SSIJMHE
+.S..E..
+.K..SIR
+.T..E..
+.ICAIRE
+.S..U..
+.E..SAO
+#END
+
+#CROSSWORD 44
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANGETAN
+.A.I..O
+.TUN..T
+.U.L..I
+.R.A..Z
+...S...
+...STEH
+#SCRAMBLED
+HNTNAIN
+.A.E..O
+.TET..T
+.Z.L..U
+.R.A..A
+...S...
+...SGUI
+#END
+
+#CROSSWORD 45
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANKUNFT
+.E.N.E.
+.F.R.G.
+.F.E.E.
+.E.C.N.
+...H...
+...TAGS
+#SCRAMBLED
+SCRHNFF
+.U.T.N.
+.G.E.G.
+.E.E.E.
+.E.T.F.
+...K...
+...NANA
+#END
+
+#CROSSWORD 46
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FLECKEN
+.E..E.I
+.HUHU.L
+.N..L..
+.EULEN.
+.......
+.......
+#SCRAMBLED
+FLELEUH
+.E..N.U
+.NHKU.I
+.C..L..
+.NLEEE.
+.......
+.......
+#END
+
+#CROSSWORD 47
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FLICKEN
+.E..R.I
+.ILJA.K
+.N..W.O
+.ERNA.L
+....L.A
+....L.I
+#SCRAMBLED
+WIRCKLN
+.E..R.K
+.INJA.L
+.L..I.E
+.ALIE.O
+....L.A
+....F.N
+#END
+
+#CROSSWORD 48
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ANSIEHT
+.O..R..
+.TEILEN
+.I..A..
+.Z..GAR
+.......
+.......
+#SCRAMBLED
+ARIISHT
+.A..E..
+.TNOELG
+.I..A..
+.Z..NER
+.......
+.......
+#END
+
+#CROSSWORD 49
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+KORSETT
+I..C.R.
+P..HIOB
+P..A.M.
+E..U.M.
+...E.E.
+...N.L.
+#SCRAMBLED
+ERTPELU
+I..C.K.
+P..HEBO
+E..O.S.
+I..R.N.
+...A.M.
+...M.T.
+#END
+
+#CROSSWORD 50
+#SIZE 7
+#LANGUAGE german_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+NOMADEN
+E.O.O..
+M.NASE.
+E.O.I..
+S.P.SMS
+I.O....
+S.LACH.
+#SCRAMBLED
+MOMODAN
+E.C.I..
+N.MSSE.
+E.E.O..
+S.P.SNL
+I.A....
+S.AOOH.
+#END

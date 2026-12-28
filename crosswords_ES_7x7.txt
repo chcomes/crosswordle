@@ -1,0 +1,1099 @@
+#CROSSWORD 1
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+CODICIA
+.B.N.M.
+.RAE.P.
+.A.R.R.
+.RECREO
+...I.S.
+...AJO.
+#SCRAMBLED
+EODIOIR
+.A.E.M.
+.PAC.B.
+.R.S.A.
+.RECRNC
+...I.R.
+...AOJ.
+#END
+
+#CROSSWORD 2
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PALERMO
+.C..A.N
+.L..M.G
+.A..O..
+.REUNIR
+.A.....
+.REGALA
+#SCRAMBLED
+AENERPU
+.R..A.M
+.L..M.G
+.E..A..
+.COONRI
+.G.....
+.RLLAAA
+#END
+
+#CROSSWORD 3
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+HUNGRIA
+.N.R..G
+.ACA..R
+.N.B..E
+.I.ANIS
+.M.D..O
+.E.OLOR
+#SCRAMBLED
+SHNRDAA
+.N.R..G
+.IIA..R
+.N.B..G
+.C.UNIO
+.M.R..O
+.E.OLAE
+#END
+
+#CROSSWORD 4
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TIMADOR
+.V..E..
+.AZOTE.
+....E..
+....NEN
+.......
+.......
+#SCRAMBLED
+NEADOAT
+.V..E..
+.MERIZ.
+....E..
+....TON
+.......
+.......
+#END
+
+#CROSSWORD 5
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+MIRADOR
+A..R..I
+RITMO.O
+C..A...
+A..ZAR.
+...O...
+...NIDO
+#SCRAMBLED
+TARDDOR
+I..R..I
+AIRAM.O
+C..M...
+A..OZN.
+...O...
+...AIOR
+#END
+
+#CROSSWORD 6
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ALBERCA
+.E..O.L
+.T..G.E
+.A..A.T
+.L..RIA
+.......
+.......
+#SCRAMBLED
+ALAIREE
+.T..O.L
+.E..R.C
+.A..B.T
+.G..LAA
+.......
+.......
+#END
+
+#CROSSWORD 7
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+POETICA
+.P.A.R.
+.TAL.E.
+.A.L.A.
+.RIO.D.
+.....O.
+.....R.
+#SCRAMBLED
+PAEATAA
+.I.A.R.
+.TPL.R.
+.C.O.L.
+.IRO.D.
+.....O.
+.....E.
+#END
+
+#CROSSWORD 8
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+BEISBOL
+.S.A..A
+.T.Q..N
+.A.U..K
+.R.ESTA
+.A.A...
+.NERVIO
+#SCRAMBLED
+AEALBKN
+.S.A..S
+.R.R..I
+.A.U..O
+.Q.EBTT
+.N.A...
+.SEAVIO
+#END
+
+#CROSSWORD 9
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+CICLOPE
+.N.E.A.
+.V.COPO
+.A.H.A.
+.S.ELLE
+.O.R...
+.R.ASCO
+#SCRAMBLED
+CICLOAE
+.N.E.R.
+.O.LAOC
+.L.H.P.
+.S.VCER
+.P.S...
+.O.AAEO
+#END
+
+#CROSSWORD 10
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+DURANTE
+E.E.A.S
+DECIR.T
+I.L.C.A
+CIA.I.B
+A.M.S.A
+RIO.O.N
+#SCRAMBLED
+DERANIM
+I.S.I.E
+DOCAA.R
+C.L.C.A
+OIA.T.B
+A.E.S.T
+REU.I.N
+#END
+
+#CROSSWORD 11
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+INVITAR
+R.I.O.E
+OIR.R.C
+N.U.N.I
+I.ESA.T
+C.L...A
+OSADO.R
+#SCRAMBLED
+RNRITAT
+S.I.O.R
+OLV.N.I
+A.U.N.C
+I.ERI.O
+S.I...A
+ECADO.R
+#END
+
+#CROSSWORD 12
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+MINERVA
+O..S.I.
+H..CACA
+A..R.T.
+M..IRIA
+E..T.M.
+D..ORA.
+#SCRAMBLED
+MIRCOVA
+R..E.R.
+O..CNTA
+A..R.S.
+I..IIMA
+E..T.M.
+H..DAA.
+#END
+
+#CROSSWORD 13
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+GINEBRA
+R..S.E.
+U..TASA
+P..A.O.
+O..MURO
+...O.T.
+...SUEZ
+#SCRAMBLED
+GEOUTRS
+R..N.E.
+U..TUSA
+P..A.O.
+Z..MORO
+...E.A.
+...ASIB
+#END
+
+#CROSSWORD 14
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ALONDRA
+N..E.U.
+I..B.P.
+M..L.T.
+A..I.U.
+D..N.R.
+OBRA.A.
+#SCRAMBLED
+NLUNDRP
+B..E.B.
+A..M.N.
+D..L.T.
+A..A.U.
+I..I.R.
+OORA.A.
+#END
+
+#CROSSWORD 15
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+BIOLOGO
+A.Z.P..
+R.O.IVA
+B.N.N..
+U.O.ISA
+D...O..
+ONG.N..
+#SCRAMBLED
+NIDOPGO
+A.Z.N..
+A.O.RLA
+O.I.N..
+V.O.ISN
+B...B..
+OOG.U..
+#END
+
+#CROSSWORD 16
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+SARDINA
+I.O..A.
+LAGARTO
+V.A..A.
+A.REGLA
+.....I.
+.....A.
+#SCRAMBLED
+GARAAAA
+D.N..S.
+LAGARLO
+V.A..A.
+I.IEATI
+.....R.
+.....O.
+#END
+
+#CROSSWORD 17
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+MEJILLA
+I.U.O..
+L.G.QUE
+E.A.U..
+N.D.ERE
+I.O.R..
+O.R.OLE
+#SCRAMBLED
+MEJOEID
+U.U.L..
+O.A.QIE
+E.U.L..
+N.G.ERL
+I.A.R..
+O.R.OLE
+#END
+
+#CROSSWORD 18
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ESCOGER
+.O.L..I
+.MAIZ.G
+.B.M..O
+.R.PEOR
+.I.I...
+.A.AQUI
+#SCRAMBLED
+EILRMOR
+.B.C..S
+.GAIR.G
+.I.P..O
+.Z.IEOO
+.I.E...
+.A.AQUM
+#END
+
+#CROSSWORD 19
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PROFETA
+L.M.N.M
+ASI.G.P
+N.S.A.L
+AMI.Ñ.I
+..O.A.A
+..N.R.R
+#SCRAMBLED
+NAOFEPI
+L.M.N.A
+ASA.O.P
+N.G.L.R
+AMI.A.T
+..S.Ñ.M
+..I.R.R
+#END
+
+#CROSSWORD 20
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+FINGIDO
+O.A.M..
+N.L.PUA
+D.G.O..
+O.AUN..
+....E..
+....RES
+#SCRAMBLED
+GANSGEN
+P.E.M..
+O.O.LAU
+F.I.O..
+O.NUI..
+....A..
+....RDD
+#END
+
+#CROSSWORD 21
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+CLORURO
+O..U..C
+LAOS..T
+A..I..U
+DELA..B
+O.....R
+RUGBY.E
+#SCRAMBLED
+AAOAURR
+G..U..C
+OCES..D
+U..O..R
+OELL..B
+O.....R
+TULBY.I
+#END
+
+#CROSSWORD 22
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+SUPREMA
+.L.E.O.
+.T.SER.
+.R.I.D.
+.A.DEIS
+.J.U.D.
+.E.OTAN
+#SCRAMBLED
+OIPRETE
+.L.A.I.
+.T.UEA.
+.R.S.D.
+.A.DESS
+.N.U.O.
+.J.DMRE
+#END
+
+#CROSSWORD 23
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TENSION
+.S.U.F.
+.CREAR.
+.O.N.E.
+.C.OVNI
+.I...D.
+.AULLAR
+#SCRAMBLED
+SVNNISN
+.E.O.N.
+.CFECR.
+.O.R.E.
+.U.OUTI
+.I...L.
+.AADLAR
+#END
+
+#CROSSWORD 24
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+NORUEGO
+I.U.C.B
+N.BOL.R
+G.O.I.A
+U.R.PAR
+N...S..
+A...ETA
+#SCRAMBLED
+NBRURGR
+C.O.L.B
+O.UAU.I
+G.N.T.A
+E.O.PAR
+N...S..
+A...EIO
+#END
+
+#CROSSWORD 25
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TUGURIO
+.S.S..B
+.U.B..T
+.R....E
+.ENDE.N
+.R.....
+.OLEAJE
+#SCRAMBLED
+NUGURIO
+.S.L..O
+.E.B..S
+.A....E
+.JEDE.N
+.R.....
+.BERTUT
+#END
+
+#CROSSWORD 26
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+VIGILAR
+.S.N..E
+.AUGE.V
+...E..O
+...N..C
+...U..A
+...OLOR
+#SCRAMBLED
+SIGCLAE
+.V.O..E
+.UGRE.V
+...N..U
+...A..I
+...O..N
+...OLRA
+#END
+
+#CROSSWORD 27
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+AVANZAR
+.I.O..U
+.R.REIR
+.U.U..A
+.ETER.L
+.L.G...
+.AROMA.
+#SCRAMBLED
+TOAULAR
+.I.V..O
+.R.REIR
+.E.U..A
+.ERRA.Z
+.L.G...
+.MNAUA.
+#END
+
+#CROSSWORD 28
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+HORNEAR
+O.E.S.E
+R.C.T.C
+A.I.A.I
+C.T.F.B
+I.A.A.I
+O.L.R.R
+#SCRAMBLED
+IRATEFR
+O.E.I.E
+R.C.N.C
+A.B.A.I
+I.T.A.R
+H.O.L.C
+O.A.S.R
+#END
+
+#CROSSWORD 29
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ECLIPSE
+.O.M..M
+.LUPA.P
+.G.E..U
+.ANDE.J
+.D.I..A
+.OIR..R
+#SCRAMBLED
+ESLIPAU
+.R.J..I
+.LUPA.A
+.G.E..E
+.CNDP.R
+.D.O..E
+.OMM..I
+#END
+
+#CROSSWORD 30
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+DESATAR
+.X..E..
+.P..MAR
+.E..B..
+.RALLO.
+.T..O..
+.ACORDE
+#SCRAMBLED
+DEEATDR
+.S..A..
+.P..MRA
+.E..A..
+.RLCLX.
+.T..O..
+.REOABO
+#END
+
+#CROSSWORD 31
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+VESTIDO
+I..E.E.
+E..J.N.
+J..E.S.
+O..RIO.
+.......
+.......
+#SCRAMBLED
+VOIDIJO
+R..E.S.
+E..J.S.
+E..E.N.
+O..TEI.
+.......
+.......
+#END
+
+#CROSSWORD 32
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PALMERA
+O..O..P
+L..SOLO
+V..T..D
+O..ROBO
+R..A...
+A..RETO
+#SCRAMBLED
+ORLMERA
+P..O..D
+A..OELO
+V..T..L
+O..OOBO
+R..A...
+S..ARTP
+#END
+
+#CROSSWORD 33
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+DOMINGO
+.C..I..
+.TORTAS
+.U..R..
+.B..AJA
+.R..T..
+.ESTOY.
+#SCRAMBLED
+NOOADRO
+.M..E..
+.TRICAS
+.U..G..
+.B..AJT
+.R..T..
+.TYIOS.
+#END
+
+#CROSSWORD 34
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+USUARIO
+.A..E.T
+.L..T.O
+.O..O.R
+.N..M.G
+....A.A
+....R.R
+#SCRAMBLED
+UOTATMR
+.A..O.R
+.G..O.A
+.R..U.E
+.L..I.N
+....R.A
+....O.S
+#END
+
+#CROSSWORD 35
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+VIRUELA
+E.U.S.V
+N.SAO.I
+I.I.F.A
+R.ASA.R
+....G..
+....ORA
+#SCRAMBLED
+VIRUSLA
+E.U.E.I
+O.SAO.A
+I.G.F.I
+N.ARS.R
+....V..
+....RAA
+#END
+
+#CROSSWORD 36
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TERCERO
+A.E..E.
+B.PESCA
+E.A..L.
+RARO.U.
+N.A..S.
+ABRA.O.
+#SCRAMBLED
+TRLCEAO
+R.E..O.
+A.BESCS
+E.A..R.
+PAEO.U.
+N.A..R.
+AERA.B.
+#END
+
+#CROSSWORD 37
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PERICIA
+O.E..N.
+S.BARCO
+T.A..E.
+U.J..S.
+R.A..T.
+A.RATO.
+#SCRAMBLED
+PEUACNA
+O.T..I.
+S.BACAO
+T.R..E.
+I.O..S.
+R.R..R.
+E.TAAJ.
+#END
+
+#CROSSWORD 38
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ABSORTO
+R..R.A.
+PIPI.B.
+O..O.E.
+NEON.R.
+.....N.
+.....A.
+#SCRAMBLED
+IBOAETB
+N..E.A.
+PIOP.O.
+R..O.R.
+NORS.R.
+.....N.
+.....A.
+#END
+
+#CROSSWORD 39
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TORPEZA
+R..A.O.
+A..U.Q.
+T..S.U.
+A..ATEO
+D....T.
+ONU..E.
+#SCRAMBLED
+UOOPATA
+A..Z.S.
+R..A.Q.
+T..O.U.
+E..TREA
+D....T.
+ONU..E.
+#END
+
+#CROSSWORD 40
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+PERIODO
+U..R.E.
+ROCE.C.
+P..I.I.
+U..SER.
+R......
+ANDAN..
+#SCRAMBLED
+RERPNDO
+D..I.E.
+IRCA.C.
+P..I.O.
+N..OER.
+S......
+URUAE..
+#END
+
+#CROSSWORD 41
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+BONANZA
+O.A..E.
+L.FLAN.
+I.T....
+V.ANTES
+I......
+ANIMADA
+#SCRAMBLED
+NIALNZA
+O.A..E.
+A.FNTN.
+I.A....
+O.MNAES
+I......
+ADBVATL
+#END
+
+#CROSSWORD 42
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+LINFOMA
+I..I.E.
+M..LODO
+O..M.A.
+SEDE.L.
+N....L.
+ANTE.A.
+#SCRAMBLED
+EIIALAD
+N..E.O.
+M..LODT
+O..M.M.
+SEFI.L.
+N....L.
+ANOE.A.
+#END
+
+#CROSSWORD 43
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ALFILER
+.A..U..
+.D..IRE
+.R..S..
+.A..AVE
+.......
+.......
+#SCRAMBLED
+RLFAEUI
+.I..S..
+.E..ARA
+.R..A..
+.E..DVL
+.......
+.......
+#END
+
+#CROSSWORD 44
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ALFONSO
+N.O.O.S
+C.N.TIA
+H.D.A..
+O.ATROZ
+....I..
+....ORA
+#SCRAMBLED
+ALTCSDO
+N.F.O.N
+O.N.AIZ
+H.S.T..
+O.OAROA
+....I..
+....ORA
+#END
+
+#CROSSWORD 45
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+HERALDO
+.S.U.I.
+.T.LIS.
+.O.L.P.
+.Y.IBAS
+...D.R.
+...OJO.
+#SCRAMBLED
+HARJLSO
+.D.O.D.
+.T.IIR.
+.S.L.S.
+.Y.LBEU
+...P.O.
+...AIO.
+#END
+
+#CROSSWORD 46
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+TRANVIA
+.E.I.S.
+.S.CELO
+.T.O.A.
+.O.LIS.
+...A...
+...SEIS
+#SCRAMBLED
+AIANLRV
+.S.I.S.
+.S.IELC
+.O.O.T.
+.O.AIS.
+...E...
+...SETA
+#END
+
+#CROSSWORD 47
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ASFALTO
+G..G..S
+UTERO.O
+I..E...
+J..SAGA
+O..O...
+N..RITO
+#SCRAMBLED
+JGFAATO
+L..O..E
+RTEOG.O
+I..S...
+O..SAIA
+U..G...
+N..RSTO
+#END
+
+#CROSSWORD 48
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+POSIBLE
+.R.N..N
+.TOCA.V
+.I.I..I
+.ZETA.D
+...A..I
+...RAFA
+#SCRAMBLED
+PESCAAR
+.R.N..I
+.ENZA.V
+.B.I..I
+.ITTA.D
+...O..I
+...LOFA
+#END
+
+#CROSSWORD 49
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+ROTUNDO
+.J..E.B
+.A..PAR
+.L..A.A
+.AFILAR
+.......
+.......
+#SCRAMBLED
+RAATFPO
+.L..A.B
+.U..IED
+.J..A.O
+.ANRLRA
+.......
+.......
+#END
+
+#CROSSWORD 50
+#SIZE 7
+#LANGUAGE spanish_clean_10k.txt
+#MOVES 13
+#ORIGINAL
+POETICA
+R.M..R.
+ORBE.U.
+C.R..D.
+ENIGMA.
+S.O....
+OVNI...
+#SCRAMBLED
+EOCTRRA
+R.D..I.
+SNBE.N.
+C.G..M.
+URIOMA.
+P.O....
+OVEI...
+#END
