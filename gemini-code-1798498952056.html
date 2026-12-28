@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multilingual Crossword Swap Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes pulseBorder {
+      0%, 100% {
+        box-shadow: 0 0 0 3px #ffffff, 0 0 14px rgba(255, 255, 255, 0.9);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.65), 0 0 22px rgba(255, 255, 255, 0.45);
+      }
+    }
+
+    @keyframes pulseChanged {
+      0% {
+        transform: scale(1);
+        filter: brightness(1);
+      }
+      35% {
+        transform: scale(1.14);
+        filter: brightness(1.45);
+        box-shadow: 0 0 18px rgba(255, 255, 255, 0.85);
+      }
+      70% {
+        transform: scale(0.97);
+        filter: brightness(1.2);
+      }
+      100% {
+        transform: scale(1);
+        filter: brightness(1);
+      }
+    }
+
+    .tile-selected {
+      animation: pulseBorder 1s ease-in-out infinite;
+      z-index: 20;
+    }
+
+    .tile-changed {
+      animation: pulseChanged 0.75s ease-out 2;
+      z-index: 15;
+    }
+
+    .tile-ghost {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <!-- Header -->
+  <header class="bg-slate-900 border-b border-slate-800 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight text-white">Multilingual Crossword Swap Game</h1>
+        <p class="text-xs text-slate-400 mt-0.5">
+          Load multiple hashtag-encoded crossword sets at once—language & size are detected automatically. Dates start on <span class="text-indigo-300 font-semibold">28.12.2026</span>.
+        </p>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span class="inline-flex items-center gap-1.5 bg-slate-800 px-2.5 py-1.5 rounded-md border border-slate-700">
+          <span class="w-3 h-3 rounded-sm bg-emerald-800 inline-block"></span>
+          Exact
+        </span>
+        <span class="inline-flex items-center gap-1.5 bg-slate-800 px-2.5 py-1.5 rounded-md border border-slate-700">
+          <span class="w-3 h-3 rounded-sm bg-amber-700 inline-block"></span>
+          In word
+        </span>
+        <span class="inline-flex items-center gap-1.5 bg-slate-800 px-2.5 py-1.5 rounded-md border border-slate-700">
+          <span class="w-3 h-3 rounded-sm bg-black border border-slate-600 inline-block"></span>
+          Wrong / excess
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-6 space-y-6">
+    <!-- Top Controls: Two-Column Layout (Load Sets + Select Game) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <!-- 1. Auto-Detect Multi-File Loader + 4x3 Status Table -->
+      <section class="lg:col-span-5 bg-slate-900 rounded-xl border border-slate-800 p-5 space-y-4">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-300">1. Load Crossword Sets</h2>
+          <button
+            type="button"
+            onclick="clearAllSets()"
+            class="text-xs text-slate-400 hover:text-rose-400 underline transition"
+          >
+            Clear All
+          </button>
+        </div>
+
+        <label class="block w-full text-center px-4 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold cursor-pointer transition shadow-sm">
+          Load One or Multiple Batch Files (.txt)
+          <input type="file" id="batchFileInput" accept=".txt,text/plain" multiple class="hidden" onchange="handleMultiBatchUpload(event)" />
+        </label>
+
+        <p id="uploadStatus" class="text-xs text-slate-400">
+          Select one or more <code class="bg-slate-800 px-1 rounded">.txt</code> files. The game reads <code class="bg-slate-800 px-1 rounded">#SIZE</code> and <code class="bg-slate-800 px-1 rounded">#LANGUAGE</code> automatically and saves each set into its slot.
+        </p>
+
+        <!-- 4x3 Loaded Sets Matrix Table (Rows: 7x7, 8x8, 9x9, 10x10 | Cols: ES, DE, EN) -->
+        <div class="overflow-hidden rounded-lg border border-slate-700">
+          <table class="w-full text-center border-collapse text-xs font-mono">
+            <thead>
+              <tr class="bg-slate-800 text-slate-200">
+                <th class="py-2 px-2 border-b border-r border-slate-700 font-semibold">Size</th>
+                <th class="py-2 px-2 border-b border-r border-slate-700 font-bold">ES</th>
+                <th class="py-2 px-2 border-b border-r border-slate-700 font-bold">DE</th>
+                <th class="py-2 px-2 border-b border-slate-700 font-bold">EN</th>
+              </tr>
+            </thead>
+            <tbody id="statusTableBody"></tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-slate-500">
+          <span class="inline-block w-2.5 h-2.5 rounded-sm bg-emerald-700 align-middle mr-1"></span>Green = loaded (click to select)
+          <span class="inline-block w-2.5 h-2.5 rounded-sm bg-black border border-slate-600 align-middle ml-3 mr-1"></span>Black = not loaded
+        </p>
+      </section>
+
+      <!-- 2. Choose Game to Play -->
+      <section class="lg:col-span-7 bg-slate-900 rounded-xl border border-slate-800 p-5 space-y-4">
+        <h2 class="text-sm font-bold uppercase tracking-wider text-emerald-400">2. Choose Puzzle to Play</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div>
+            <label for="playLang" class="block text-xs font-medium text-slate-400 mb-1">Language</label>
+            <select id="playLang" onchange="updatePlaySlotInfo()" class="w-full rounded-lg bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="es">ES (Spanish)</option>
+              <option value="de">DE (German)</option>
+              <option value="en" selected>EN (English)</option>
+            </select>
+          </div>
+          <div>
+            <label for="playSize" class="block text-xs font-medium text-slate-400 mb-1">Matrix Size</label>
+            <select id="playSize" onchange="updatePlaySlotInfo()" class="w-full rounded-lg bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+              <option value="7">7x7</option>
+              <option value="8">8x8</option>
+              <option value="9">9x9</option>
+              <option value="10" selected>10x10</option>
+            </select>
+          </div>
+          <div>
+            <label for="puzzleNumber" class="block text-xs font-medium text-slate-400 mb-1">Puzzle # (1–800, optional)</label>
+            <input
+              id="puzzleNumber"
+              type="number"
+              min="1"
+              max="800"
+              placeholder="Leave blank for random"
+              class="w-full rounded-lg bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            />
+          </div>
+        </div>
+
+        <p id="playSlotInfo" class="text-xs text-slate-400">Checking saved set...</p>
+
+        <div class="flex flex-wrap gap-2.5 pt-1">
+          <button
+            type="button"
+            onclick="startGameOfTheDay()"
+            class="px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition shadow-sm"
+          >
+            Play Game of the Day
+          </button>
+          <button
+            type="button"
+            onclick="startByNumber()"
+            class="px-4 py-2.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-sm font-semibold transition"
+          >
+            Play by Number
+          </button>
+          <button
+            type="button"
+            onclick="startRandom()"
+            class="px-4 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 text-sm font-semibold transition"
+          >
+            Play Random
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- Game Arena -->
+    <section id="gameArena" class="hidden bg-slate-900 rounded-2xl border border-slate-800 p-5 sm:p-8 space-y-5 shadow-2xl">
+      <!-- Game Status Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-4">
+        <div class="space-y-0.5">
+          <h3 id="activePuzzleTitle" class="text-lg font-bold text-white">Crossword</h3>
+          <p id="activePuzzleMeta" class="text-xs text-slate-400 font-mono"></p>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="bg-slate-950 border border-slate-700 rounded-xl px-4 py-2 text-center min-w-[110px]">
+            <p class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Moves Left</p>
+            <p id="movesCounter" class="text-3xl font-extrabold text-white leading-tight">0</p>
+          </div>
+          <div id="scoreBadge" class="hidden bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-2 text-center min-w-[110px]">
+            <p class="text-[10px] uppercase tracking-wider text-emerald-300 font-semibold">Score</p>
+            <p id="scoreValue" class="text-3xl font-extrabold text-emerald-300 leading-tight">0</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feedback Banner -->
+      <div id="gameBanner" class="text-center text-sm font-medium px-4 py-2.5 rounded-lg bg-slate-800/80 border border-slate-700 text-slate-200">
+        Click a letter to select it, then click another letter to swap their positions.
+      </div>
+
+      <!-- Large Interactive Board Container -->
+      <div class="relative flex justify-center items-center py-2 overflow-x-auto">
+        <div id="boardWrapper" class="relative inline-block">
+          <div id="gameBoard" class="grid gap-1.5 sm:gap-2 p-3 sm:p-4 bg-slate-950 rounded-2xl border border-slate-800 shadow-inner"></div>
+
+          <!-- Solved / Lost Overlay -->
+          <div id="solvedOverlay" class="hidden absolute inset-0 rounded-2xl bg-slate-950/70 backdrop-blur-[2px] flex flex-col items-center justify-center p-4 text-center z-30">
+            <div id="overlayCard" class="bg-slate-900 border-2 border-emerald-500 rounded-2xl px-8 py-6 shadow-2xl space-y-2 max-w-sm">
+              <p id="overlayTitle" class="text-3xl font-black tracking-wide text-emerald-400">SOLVED!</p>
+              <p id="overlaySubtitle" class="text-sm text-slate-200"></p>
+              <p id="overlayScore" class="text-2xl font-extrabold text-white pt-1"></p>
+              <div class="pt-3 flex justify-center gap-2">
+                <button
+                  type="button"
+                  onclick="dismissOverlay()"
+                  class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 border border-slate-600 transition"
+                >
+                  Inspect Board
+                </button>
+                <button
+                  type="button"
+                  onclick="startRandom()"
+                  class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition"
+                >
+                  Play Another
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const START_DATE = new Date(2026, 11, 28); // 28.12.2026
+    const STORAGE_PREFIX = "mcw_set_";
+    const PROGRESS_KEY = "mcw_progress_v1";
+    const LANG_ORDER = ["es", "de", "en"];
+    const SIZE_ORDER = [7, 8, 9, 10];
+
+    // Current Game State
+    let activeSlotKey = "";
+    let activePuzzle = null;
+    let activeWords = [];
+    let currentGrid = [];
+    let currentStatuses = [];
+    let movesLeft = 0;
+    let selectedCell = null;
+    let isAnimating = false;
+    let isGameOver = false;
+
+    function getSlotKey(langCode, size) {
+      return `${STORAGE_PREFIX}${langCode}_${size}`;
+    }
+
+    function getPuzzleProgressKey(langCode, size, puzzleId) {
+      return `${langCode}_${size}_#${puzzleId}`;
+    }
+
+    /**
+     * Normalizes #LANGUAGE header values (or filenames) to "es", "de", or "en".
+     */
+    function detectLanguageCode(rawLang, fallbackFileName = "") {
+      const s = `${rawLang} ${fallbackFileName}`.toLowerCase();
+      if (s.includes("spanish") || s.includes("español") || s.includes("espanol") || /\bes\b/.test(s)) return "es";
+      if (s.includes("german") || s.includes("deutsch") || /\bde\b/.test(s)) return "de";
+      if (s.includes("english") || s.includes("ingles") || s.includes("inglés") || /\ben\b/.test(s)) return "en";
+      return null;
+    }
+
+    function loadProgressMap() {
+      try {
+        return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function savePuzzleProgress(key, record) {
+      const map = loadProgressMap();
+      map[key] = record;
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(map));
+    }
+
+    function loadSavedSet(langCode, size) {
+      try {
+        const raw = localStorage.getItem(getSlotKey(langCode, size));
+        return raw ? JSON.parse(raw) : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function formatDateDE(dateObj) {
+      const d = String(dateObj.getDate()).padStart(2, "0");
+      const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+      const y = dateObj.getFullYear();
+      return `${d}.${m}.${y}`;
+    }
+
+    function addDays(baseDate, days) {
+      const copy = new Date(baseDate.getTime());
+      copy.setDate(copy.getDate() + days);
+      return copy;
+    }
+
+    function parseHashtagBatch(text) {
+      const clean = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+      const lines = clean.split("\n");
+      const puzzles = [];
+
+      let cur = null;
+      let mode = null;
+
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line) continue;
+
+        if (line.startsWith("#CROSSWORD")) {
+          const num = parseInt(line.replace("#CROSSWORD", "").trim(), 10);
+          cur = {
+            id: isNaN(num) ? puzzles.length + 1 : num,
+            size: 0,
+            language: "",
+            moves: 8,
+            original: [],
+            scrambled: []
+          };
+          mode = null;
+        } else if (cur && line.startsWith("#SIZE")) {
+          cur.size = parseInt(line.replace("#SIZE", "").trim(), 10) || 0;
+        } else if (cur && line.startsWith("#LANGUAGE")) {
+          cur.language = line.replace("#LANGUAGE", "").trim();
+        } else if (cur && line.startsWith("#MOVES")) {
+          const m = parseInt(line.replace("#MOVES", "").trim(), 10);
+          cur.moves = isNaN(m) ? 8 : m;
+        } else if (cur && line === "#ORIGINAL") {
+          mode = "original";
+        } else if (cur && line === "#SCRAMBLED") {
+          mode = "scrambled";
+        } else if (cur && line === "#END") {
+          if (cur.original.length > 0 && cur.scrambled.length === cur.original.length) {
+            if (!cur.size) cur.size = cur.original.length;
+            puzzles.push(cur);
+          }
+          cur = null;
+          mode = null;
+        } else if (cur && mode === "original") {
+          cur.original.push(line.toUpperCase().split("").map(ch => (ch === "." ? "" : ch)));
+        } else if (cur && mode === "scrambled") {
+          cur.scrambled.push(line.toUpperCase().split("").map(ch => (ch === "." ? "" : ch)));
+        }
+      }
+
+      return puzzles;
+    }
+
+    function readFileAsText(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = e => resolve(e.target.result || "");
+        reader.onerror = () => reject(new Error(`Could not read "${file.name}"`));
+        reader.readAsText(file, "UTF-8");
+      });
+    }
+
+    async function handleMultiBatchUpload(event) {
+      const input = event.target;
+      const files = Array.from(input.files || []);
+      if (files.length === 0) return;
+
+      const statusEl = document.getElementById("uploadStatus");
+      statusEl.innerHTML = `<span class="text-indigo-300">Reading ${files.length} file(s)...</span>`;
+
+      const summaryParts = [];
+      let lastLoadedSlot = null;
+
+      for (const file of files) {
+        try {
+          const content = await readFileAsText(file);
+          const puzzles = parseHashtagBatch(content);
+          if (puzzles.length === 0) {
+            summaryParts.push(`<span class="text-amber-300">${file.name}: no valid crosswords found</span>`);
+            continue;
+          }
+
+          // Group puzzles by detected (langCode, size) in case a file mixes sets
+          const groups = {};
+          for (const p of puzzles) {
+            const langCode = detectLanguageCode(p.language, file.name);
+            const size = p.size || p.original.length;
+            if (!langCode || !SIZE_ORDER.includes(size)) continue;
+            const key = `${langCode}_${size}`;
+            if (!groups[key]) groups[key] = { langCode, size, puzzles: [] };
+            groups[key].puzzles.push(p);
+          }
+
+          const groupKeys = Object.keys(groups);
+          if (groupKeys.length === 0) {
+            summaryParts.push(`<span class="text-rose-400">${file.name}: could not detect ES/DE/EN or size 7–10</span>`);
+            continue;
+          }
+
+          for (const gk of groupKeys) {
+            const grp = groups[gk];
+            // Assign sequential dates starting 28.12.2026
+            grp.puzzles.forEach((p, idx) => {
+              p.assignedDate = formatDateDE(addDays(START_DATE, idx));
+            });
+
+            const payload = {
+              lang: grp.langCode,
+              size: grp.size,
+              fileName: file.name,
+              count: grp.puzzles.length,
+              savedAt: new Date().toISOString(),
+              puzzles: grp.puzzles
+            };
+
+            localStorage.setItem(getSlotKey(grp.langCode, grp.size), JSON.stringify(payload));
+            lastLoadedSlot = { lang: grp.langCode, size: grp.size };
+            summaryParts.push(
+              `<span class="text-emerald-400">${grp.langCode.toUpperCase()} ${grp.size}x${grp.size} (${grp.puzzles.length})</span>`
+            );
+          }
+        } catch (err) {
+          summaryParts.push(`<span class="text-rose-400">${file.name}: ${err.message}</span>`);
+        }
+      }
+
+      input.value = "";
+      statusEl.innerHTML = summaryParts.length
+        ? `Processed ${files.length} file(s): ${summaryParts.join(" · ")}`
+        : `<span class="text-amber-300">No sets were loaded.</span>`;
+
+      if (lastLoadedSlot) {
+        document.getElementById("playLang").value = lastLoadedSlot.lang;
+        document.getElementById("playSize").value = String(lastLoadedSlot.size);
+      }
+
+      renderStatusTable();
+      updatePlaySlotInfo();
+    }
+
+    function clearAllSets() {
+      for (const l of LANG_ORDER) {
+        for (const s of SIZE_ORDER) {
+          localStorage.removeItem(getSlotKey(l, s));
+        }
+      }
+      document.getElementById("uploadStatus").innerHTML =
+        `<span class="text-amber-300">All saved crossword sets have been cleared.</span>`;
+      renderStatusTable();
+      updatePlaySlotInfo();
+    }
+
+    /**
+     * Renders the 4x3 matrix table:
+     * Rows: 7x7, 8x8, 9x9, 10x10
+     * Columns: ES, DE, EN
+     * Black = not loaded, Green = loaded
+     */
+    function renderStatusTable() {
+      const tbody = document.getElementById("statusTableBody");
+      tbody.innerHTML = "";
+
+      for (const size of SIZE_ORDER) {
+        const tr = document.createElement("tr");
+
+        const sizeTh = document.createElement("th");
+        sizeTh.className = "py-2.5 px-2 bg-slate-800/90 text-slate-200 border-t border-r border-slate-700 font-semibold";
+        sizeTh.textContent = `${size}x${size}`;
+        tr.appendChild(sizeTh);
+
+        for (const lang of LANG_ORDER) {
+          const data = loadSavedSet(lang, size);
+          const td = document.createElement("td");
+          const isLastCol = lang === "en";
+          const borderClasses = `border-t ${isLastCol ? "" : "border-r"} border-slate-700`;
+
+          if (data && data.count > 0) {
+            td.className = `py-2.5 px-2 bg-emerald-700 hover:bg-emerald-600 text-white font-bold cursor-pointer transition ${borderClasses}`;
+            td.textContent = `${lang.toUpperCase()} (${data.count})`;
+            td.title = `Click to select ${lang.toUpperCase()} ${size}x${size} (${data.count} puzzles)`;
+            td.onclick = () => {
+              document.getElementById("playLang").value = lang;
+              document.getElementById("playSize").value = String(size);
+              updatePlaySlotInfo();
+            };
+          } else {
+            td.className = `py-2.5 px-2 bg-black text-slate-400 ${borderClasses}`;
+            td.textContent = `${lang.toUpperCase()}`;
+            td.title = `${lang.toUpperCase()} ${size}x${size} not loaded`;
+          }
+
+          tr.appendChild(td);
+        }
+
+        tbody.appendChild(tr);
+      }
+    }
+
+    function updatePlaySlotInfo() {
+      const lang = document.getElementById("playLang").value;
+      const size = parseInt(document.getElementById("playSize").value, 10);
+      const data = loadSavedSet(lang, size);
+      const info = document.getElementById("playSlotInfo");
+
+      if (!data || !data.puzzles || data.puzzles.length === 0) {
+        info.innerHTML = `<span class="text-amber-300">No saved set for <strong>${lang.toUpperCase()} ${size}x${size}</strong> yet. Load a batch file in Section 1.</span>`;
+      } else {
+        const lastDate = data.puzzles[data.puzzles.length - 1].assignedDate;
+        info.innerHTML = `<span class="text-emerald-300">Loaded <strong>${data.count}</strong> puzzles for <strong>${lang.toUpperCase()} ${size}x${size}</strong> (${data.puzzles[0].assignedDate} – ${lastDate}).</span>`;
+      }
+    }
+
+    function extractWordsFromGrid(grid) {
+      const size = grid.length;
+      const words = [];
+
+      for (let r = 0; r < size; r++) {
+        let c = 0;
+        while (c < size) {
+          if (grid[r][c] !== "") {
+            const start = c;
+            let word = "";
+            while (c < size && grid[r][c] !== "") {
+              word += grid[r][c];
+              c++;
+            }
+            if (word.length >= 2) words.push({ word, row: r, col: start, dir: "H" });
+          } else {
+            c++;
+          }
+        }
+      }
+
+      for (let c = 0; c < size; c++) {
+        let r = 0;
+        while (r < size) {
+          if (grid[r][c] !== "") {
+            const start = r;
+            let word = "";
+            while (r < size && grid[r][c] !== "") {
+              word += grid[r][c];
+              r++;
+            }
+            if (word.length >= 2) words.push({ word, row: start, col: c, dir: "V" });
+          } else {
+            r++;
+          }
+        }
+      }
+
+      return words;
+    }
+
+    function evaluateBoard(originalGrid, scrambledGrid, placedWords) {
+      const size = originalGrid.length;
+      const statuses = Array.from({ length: size }, (_, r) =>
+        Array.from({ length: size }, (_, c) =>
+          originalGrid[r][c] === "" ? "empty" : "black"
+        )
+      );
+
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (originalGrid[r][c] !== "" && scrambledGrid[r][c] === originalGrid[r][c]) {
+            statuses[r][c] = "green";
+          }
+        }
+      }
+
+      for (const entry of placedWords) {
+        const remaining = {};
+        for (let i = 0; i < entry.word.length; i++) {
+          const r = entry.dir === "H" ? entry.row : entry.row + i;
+          const c = entry.dir === "H" ? entry.col + i : entry.col;
+          const targetChar = originalGrid[r][c];
+          if (statuses[r][c] !== "green") {
+            remaining[targetChar] = (remaining[targetChar] || 0) + 1;
+          }
+        }
+
+        for (let i = 0; i < entry.word.length; i++) {
+          const r = entry.dir === "H" ? entry.row : entry.row + i;
+          const c = entry.dir === "H" ? entry.col + i : entry.col;
+          if (statuses[r][c] === "green") continue;
+
+          const ch = scrambledGrid[r][c];
+          if (remaining[ch] > 0) {
+            statuses[r][c] = "yellow";
+            remaining[ch]--;
+          }
+        }
+      }
+
+      return statuses;
+    }
+
+    function isBoardSolved(originalGrid, current) {
+      for (let r = 0; r < originalGrid.length; r++) {
+        for (let c = 0; c < originalGrid[r].length; c++) {
+          if (originalGrid[r][c] !== "" && current[r][c] !== originalGrid[r][c]) {
+            return false;
+          }
+        }
+      }
+      return true;
+    }
+
+    function startGameOfTheDay() {
+      const lang = document.getElementById("playLang").value;
+      const size = parseInt(document.getElementById("playSize").value, 10);
+      const data = loadSavedSet(lang, size);
+      if (!data || !data.puzzles.length) {
+        alert(`No saved crossword set found for ${lang.toUpperCase()} ${size}x${size}.`);
+        return;
+      }
+
+      const todayStr = formatDateDE(new Date());
+      let puzzle = data.puzzles.find(p => p.assignedDate === todayStr);
+      if (!puzzle) puzzle = data.puzzles[0];
+      launchPuzzle(lang, size, puzzle, "Game of the Day");
+    }
+
+    function startByNumber() {
+      const lang = document.getElementById("playLang").value;
+      const size = parseInt(document.getElementById("playSize").value, 10);
+      const numVal = document.getElementById("puzzleNumber").value.trim();
+      const data = loadSavedSet(lang, size);
+
+      if (!data || !data.puzzles.length) {
+        alert(`No saved crossword set found for ${lang.toUpperCase()} ${size}x${size}.`);
+        return;
+      }
+
+      if (!numVal) {
+        startRandom();
+        return;
+      }
+
+      const num = Math.max(1, Math.min(800, parseInt(numVal, 10)));
+      if (num > data.puzzles.length) {
+        alert(`This set only contains ${data.puzzles.length} puzzles. Please choose a number between 1 and ${data.puzzles.length}.`);
+        return;
+      }
+
+      launchPuzzle(lang, size, data.puzzles[num - 1], `Puzzle #${num}`);
+    }
+
+    function startRandom() {
+      const lang = document.getElementById("playLang").value;
+      const size = parseInt(document.getElementById("playSize").value, 10);
+      const data = loadSavedSet(lang, size);
+
+      if (!data || !data.puzzles.length) {
+        alert(`No saved crossword set found for ${lang.toUpperCase()} ${size}x${size}.`);
+        return;
+      }
+
+      const idx = Math.floor(Math.random() * data.puzzles.length);
+      launchPuzzle(lang, size, data.puzzles[idx], "Random Puzzle");
+    }
+
+    function launchPuzzle(lang, size, puzzle, modeLabel) {
+      activePuzzle = puzzle;
+      activeSlotKey = getPuzzleProgressKey(lang, size, puzzle.id);
+      activeWords = extractWordsFromGrid(puzzle.original);
+
+      const progressMap = loadProgressMap();
+      const saved = progressMap[activeSlotKey];
+
+      selectedCell = null;
+      isAnimating = false;
+
+      document.getElementById("activePuzzleTitle").textContent =
+        `${lang.toUpperCase()} ${puzzle.size}x${puzzle.size} — ${modeLabel} (#${puzzle.id})`;
+      document.getElementById("activePuzzleMeta").textContent =
+        `Assigned Date: ${puzzle.assignedDate} • Initial Scramble Moves: ${puzzle.moves}`;
+
+      const scoreBadge = document.getElementById("scoreBadge");
+      const banner = document.getElementById("gameBanner");
+
+      if (saved && saved.status === "solved") {
+        currentGrid = puzzle.original.map(r => [...r]);
+        currentStatuses = evaluateBoard(puzzle.original, currentGrid, activeWords);
+        movesLeft = saved.score;
+        isGameOver = true;
+
+        scoreBadge.classList.remove("hidden");
+        document.getElementById("scoreValue").textContent = saved.score;
+        banner.textContent = `This crossword was already solved! Final Score: ${saved.score} moves left.`;
+        showOverlay("SOLVED", `Already completed on ${saved.completedAt}`, `Score: ${saved.score}`);
+      } else {
+        currentGrid = puzzle.scrambled.map(r => [...r]);
+        currentStatuses = evaluateBoard(puzzle.original, currentGrid, activeWords);
+        movesLeft = puzzle.moves;
+        isGameOver = false;
+
+        scoreBadge.classList.add("hidden");
+        banner.textContent = "Click a letter to select it, then click another letter to swap their positions.";
+        document.getElementById("solvedOverlay").classList.add("hidden");
+      }
+
+      document.getElementById("movesCounter").textContent = movesLeft;
+      document.getElementById("gameArena").classList.remove("hidden");
+      renderBoard();
+      document.getElementById("gameArena").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function getTileClasses(status, isSelected, isChanged) {
+      let base = "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-lg flex items-center justify-center text-xl sm:text-2xl md:text-3xl font-extrabold select-none cursor-pointer transition-colors duration-200 border border-white/10 ";
+      if (status === "green") base += "bg-emerald-800 text-white ";
+      else if (status === "yellow") base += "bg-amber-700 text-white ";
+      else base += "bg-black text-white ";
+
+      if (isSelected) base += "tile-selected ";
+      if (isChanged) base += "tile-changed ";
+      return base;
+    }
+
+    function renderBoard(changedSet = new Set()) {
+      const board = document.getElementById("gameBoard");
+      const size = currentGrid.length;
+      board.innerHTML = "";
+      board.style.gridTemplateColumns = `repeat(${size}, minmax(0, 1fr))`;
+
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const val = currentGrid[r][c];
+          const cell = document.createElement("div");
+          cell.dataset.r = r;
+          cell.dataset.c = c;
+
+          if (val === "") {
+            cell.className = "w-11 h-11 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-lg bg-slate-900/40";
+          } else {
+            const isSel = selectedCell && selectedCell.r === r && selectedCell.c === c;
+            const isChanged = changedSet.has(`${r},${c}`);
+            cell.className = getTileClasses(currentStatuses[r][c], isSel, isChanged);
+            cell.textContent = val;
+            cell.addEventListener("click", () => onCellClick(r, c));
+          }
+
+          board.appendChild(cell);
+        }
+      }
+    }
+
+    function onCellClick(r, c) {
+      if (isAnimating || isGameOver) return;
+      if (currentGrid[r][c] === "") return;
+
+      if (!selectedCell) {
+        selectedCell = { r, c };
+        renderBoard();
+        return;
+      }
+
+      if (selectedCell.r === r && selectedCell.c === c) {
+        selectedCell = null;
+        renderBoard();
+        return;
+      }
+
+      const first = selectedCell;
+      const second = { r, c };
+      selectedCell = null;
+      animateSwap(first, second);
+    }
+
+    function animateSwap(cellA, cellB) {
+      isAnimating = true;
+      const elA = document.querySelector(`#gameBoard [data-r="${cellA.r}"][data-c="${cellA.c}"]`);
+      const elB = document.querySelector(`#gameBoard [data-r="${cellB.r}"][data-c="${cellB.c}"]`);
+
+      if (!elA || !elB) {
+        finalizeSwap(cellA, cellB);
+        return;
+      }
+
+      const rectA = elA.getBoundingClientRect();
+      const rectB = elB.getBoundingClientRect();
+
+      const ghostA = elA.cloneNode(true);
+      const ghostB = elB.cloneNode(true);
+      ghostA.classList.remove("tile-selected", "tile-changed");
+      ghostB.classList.remove("tile-selected", "tile-changed");
+      ghostA.classList.add("tile-ghost");
+      ghostB.classList.add("tile-ghost");
+
+      ghostA.style.left = `${rectA.left}px`;
+      ghostA.style.top = `${rectA.top}px`;
+      ghostA.style.width = `${rectA.width}px`;
+      ghostA.style.height = `${rectA.height}px`;
+
+      ghostB.style.left = `${rectB.left}px`;
+      ghostB.style.top = `${rectB.top}px`;
+      ghostB.style.width = `${rectB.width}px`;
+      ghostB.style.height = `${rectB.height}px`;
+
+      document.body.appendChild(ghostA);
+      document.body.appendChild(ghostB);
+
+      elA.style.visibility = "hidden";
+      elB.style.visibility = "hidden";
+
+      const dx = rectB.left - rectA.left;
+      const dy = rectB.top - rectA.top;
+
+      requestAnimationFrame(() => {
+        ghostA.style.transform = `translate(${dx}px, ${dy}px)`;
+        ghostB.style.transform = `translate(${-dx}px, ${-dy}px)`;
+      });
+
+      setTimeout(() => {
+        ghostA.remove();
+        ghostB.remove();
+        finalizeSwap(cellA, cellB);
+      }, 390);
+    }
+
+    function finalizeSwap(cellA, cellB) {
+      const prevStatuses = currentStatuses.map(row => [...row]);
+
+      const temp = currentGrid[cellA.r][cellA.c];
+      currentGrid[cellA.r][cellA.c] = currentGrid[cellB.r][cellB.c];
+      currentGrid[cellB.r][cellB.c] = temp;
+
+      currentStatuses = evaluateBoard(activePuzzle.original, currentGrid, activeWords);
+
+      const changedSet = new Set();
+      for (let r = 0; r < currentGrid.length; r++) {
+        for (let c = 0; c < currentGrid[r].length; c++) {
+          if (currentGrid[r][c] !== "" && currentStatuses[r][c] !== prevStatuses[r][c]) {
+            changedSet.add(`${r},${c}`);
+          }
+        }
+      }
+
+      movesLeft = Math.max(0, movesLeft - 1);
+      document.getElementById("movesCounter").textContent = movesLeft;
+
+      renderBoard(changedSet);
+      isAnimating = false;
+
+      if (isBoardSolved(activePuzzle.original, currentGrid)) {
+        isGameOver = true;
+        const score = movesLeft;
+        savePuzzleProgress(activeSlotKey, {
+          status: "solved",
+          score,
+          completedAt: formatDateDE(new Date())
+        });
+
+        document.getElementById("scoreBadge").classList.remove("hidden");
+        document.getElementById("scoreValue").textContent = score;
+        document.getElementById("gameBanner").textContent = `You solved the crossword! Final Score: ${score} moves left.`;
+        showOverlay("SOLVED!", "All letters match the original crossword.", `Final Score: ${score}`);
+      } else if (movesLeft === 0) {
+        isGameOver = true;
+        document.getElementById("gameBanner").textContent = "Out of moves! Select another puzzle to try again.";
+        showOverlay("OUT OF MOVES", "You ran out of swaps before completing the crossword.", "Score: 0", true);
+      }
+    }
+
+    function showOverlay(title, subtitle, scoreText, isLoss = false) {
+      const overlay = document.getElementById("solvedOverlay");
+      const card = document.getElementById("overlayCard");
+      const titleEl = document.getElementById("overlayTitle");
+
+      titleEl.textContent = title;
+      document.getElementById("overlaySubtitle").textContent = subtitle;
+      document.getElementById("overlayScore").textContent = scoreText;
+
+      if (isLoss) {
+        card.className = "bg-slate-900 border-2 border-rose-500 rounded-2xl px-8 py-6 shadow-2xl space-y-2 max-w-sm";
+        titleEl.className = "text-3xl font-black tracking-wide text-rose-400";
+      } else {
+        card.className = "bg-slate-900 border-2 border-emerald-500 rounded-2xl px-8 py-6 shadow-2xl space-y-2 max-w-sm";
+        titleEl.className = "text-3xl font-black tracking-wide text-emerald-400";
+      }
+
+      overlay.classList.remove("hidden");
+    }
+
+    function dismissOverlay() {
+      document.getElementById("solvedOverlay").classList.add("hidden");
+    }
+
+    // Initialize UI on load
+    renderStatusTable();
+    updatePlaySlotInfo();
+  </script>
+</body>
+</html>
