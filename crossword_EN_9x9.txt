@@ -1,0 +1,1299 @@
+#CROSSWORD 1
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+GUARDED..
+R..A..O..
+OUNCE.W..
+C..C..N..
+EXPOSURE.
+R..O..I..
+Y..NUGGET
+......H..
+......T..
+#SCRAMBLED
+GUCRDGD..
+A..A..X..
+RUNPE.E..
+O..C..E..
+SOEONERW.
+R..O..I..
+U..NUTGCY
+......H..
+......T..
+#END
+
+#CROSSWORD 2
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+MEDICAL..
+.X.N..A..
+.TEST.B..
+.E.I..O..
+.N.S..R..
+.S.T.....
+.ICING...
+.V.N.....
+.EGG.....
+#SCRAMBLED
+DEMIGAE..
+.X.O..A..
+.TCST.B..
+.S.I..T..
+.N.L..R..
+.S.N.....
+.INEIV...
+.C.N.....
+.EGG.....
+#END
+
+#CROSSWORD 3
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+HOLINESS.
+.A.N..H..
+.T.FELONY
+.M.E..W..
+.E.C..INK
+.A.T..N..
+.LAID.G..
+...O.....
+...N.....
+#SCRAMBLED
+HHAENTSF.
+.I.N..O..
+.T.KELONI
+.M.E..W..
+.A.C..AOI
+.Y.S..N..
+.LNED.G..
+...N.....
+...L.....
+#END
+
+#CROSSWORD 4
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SUBMITTED
+.N.A..I..
+.DEN..T..
+.E....A..
+.RUSE.N..
+.W.......
+.EXTRACT.
+.A.......
+.R.......
+#SCRAMBLED
+SUBMITTED
+.A.A..I..
+.DER..T..
+.E....N..
+.RART.E..
+.W.......
+.CTANUES.
+.N.......
+.X.......
+#END
+
+#CROSSWORD 5
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+ATTITUDE.
+.R.N..I..
+.A.S..OWE
+.I.I..X..
+.L.GENIE.
+.E.H..D..
+.R.TAKEN.
+.........
+.........
+#SCRAMBLED
+DTHNGLEE.
+.W.I..N..
+.A.S..ORA
+.I.I..X..
+.T.TENIA.
+.E.E..D..
+.R.TUKIE.
+.........
+.........
+#END
+
+#CROSSWORD 6
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+GODDESS..
+R..I..I..
+AMIGO.N..
+Z..N.....
+ETHICS...
+...F.....
+...I.....
+...E.....
+...DEAD..
+#SCRAMBLED
+IGDOMSS..
+C..D..I..
+ATOIN.S..
+F..N.....
+EEHIIR...
+...Z.....
+...G.....
+...E.....
+...DDAE..
+#END
+
+#CROSSWORD 7
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SOCIALIST
+A.L..O.O.
+L.I..LOUD
+L.M..L.T.
+Y.BODY.H.
+..E....E.
+..RUSH.A.
+.......S.
+.......T.
+#SCRAMBLED
+BSCIOLHSS
+A.L..O.O.
+T.I..OYUT
+R.M..I.D.
+Y.ULOD.S.
+..E....E.
+..LTAH.L.
+.......L.
+.......A.
+#END
+
+#CROSSWORD 8
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+CRUMBLE..
+O.N.A....
+U.R.KILL.
+C.E.E....
+H.L.ROBE.
+..A......
+..T......
+..E......
+..DIPPER.
+#SCRAMBLED
+KEUMBPT..
+A.U.O....
+R.E.LILL.
+C.E.A....
+H.L.ROIR.
+..B......
+..E......
+..E......
+..DRPNEC.
+#END
+
+#CROSSWORD 9
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PUNCTUAL.
+.N..H.N..
+.K..ULTRA
+.N..M....
+.O..POLIO
+.W.......
+.NATURAL.
+.........
+.........
+#SCRAMBLED
+IUHWNLAL.
+.M..N.T..
+.L..UKOTO
+.N..P....
+.O..PRLNA
+.C.......
+.URTNAAU.
+.........
+.........
+#END
+
+#CROSSWORD 10
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+TITANIC..
+.O.B.M...
+.N.S.ALE.
+...E.G...
+...NEED..
+...C.....
+...EXPOSE
+.........
+.........
+#SCRAMBLED
+EDNAIEC..
+.L.B.E...
+.A.S.EOP.
+...M.I...
+...NTNS..
+...C.....
+...TXEOEG
+.........
+.........
+#END
+
+#CROSSWORD 11
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+VISIBLE..
+I..M..R..
+BLIP..A..
+R..O..S..
+ALARM.E..
+N..T.....
+T..AUDIO.
+...N.....
+...T.....
+#SCRAMBLED
+VBIIPLT..
+M..R..E..
+ALIB..A..
+R..D..S..
+MLURA.E..
+N..S.....
+T..AIOIO.
+...N.....
+...T.....
+#END
+
+#CROSSWORD 12
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+LINGERIE.
+O..L.E.X.
+V..I.M.C.
+E..T.A.L.
+RENT.I.U.
+...E.N.S.
+...R.DRIP
+.....E.V.
+.....RYE.
+#SCRAMBLED
+LTNIORGI.
+S..E.E.X.
+Y..E.M.I.
+A..E.E.L.
+NCRI.E.V.
+...L.N.T.
+...R.DRIP
+.....E.V.
+.....RUE.
+#END
+
+#CROSSWORD 13
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+CARAMEL..
+.F..I.O..
+.T..R.GEE
+.E..A.I..
+.R..C.SHY
+.N..L.T..
+.O..E.I..
+.O....C..
+.N....SUM
+#SCRAMBLED
+YFRIMEL..
+.A..I.M..
+.N..R.TEC
+.E..A.A..
+.R..C.SHC
+.E..L.T..
+.O..S.I..
+.G....O..
+.E....NUO
+#END
+
+#CROSSWORD 14
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+BIRTHMARK
+E.E..A..I
+LEFT.J..T
+I.E..O..C
+E.R..RASH
+V.E.....E
+E.EDDY..N
+.........
+.........
+#SCRAMBLED
+IIREAERET
+E.T..H..N
+FEET.J..O
+Y.E..A..C
+E.R..RMSK
+V.A.....H
+L.EDDB..I
+.........
+.........
+#END
+
+#CROSSWORD 15
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SLAMMER..
+.I.E..I..
+.G.DAMSEL
+.H.I..K..
+.T.ARMY..
+.L.......
+.YAK.....
+.........
+.........
+#SCRAMBLED
+SLAIMLM..
+.K.A..K..
+.G.TYISEL
+.I.H..M..
+.R.ARDE..
+.M.......
+.AEY.....
+.........
+.........
+#END
+
+#CROSSWORD 16
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+TOUCHDOWN
+H..I..B.O
+E..T..SIR
+R..I..C.T
+E..Z..U.H
+F..E..R.E
+O..NUKE.A
+R.......S
+E.......T
+#SCRAMBLED
+SOOHHDOWT
+H..I..E.S
+E..A..OIE
+R..E..C.C
+I..R..U.T
+F..B..R.E
+N..NTKZ.U
+R.......U
+E.......T
+#END
+
+#CROSSWORD 17
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+ALLIANCE.
+W.O.P..C.
+AGO.P..O.
+R.S.L..N.
+DOE.Y..O.
+.......M.
+.......Y.
+.........
+.........
+#SCRAMBLED
+AACEINRP.
+W.O.A..L.
+LYM.P..O.
+E.S.G..Y.
+OOC.N..L.
+.......O.
+.......D.
+.........
+.........
+#END
+
+#CROSSWORD 18
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PATIENTLY
+U.W..I..A
+RYE..G..C
+S.E..H..H
+U.TOUT..T
+I....M...
+TEEN.A...
+.....R...
+.....E...
+#SCRAMBLED
+PAYIENRYH
+E.T..T..A
+MUC..T..H
+S.L..E..T
+U.WOUT..E
+I....T...
+IREN.A...
+.....G...
+.....E...
+#END
+
+#CROSSWORD 19
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+STEADILY.
+W..L..E..
+E..E..CAM
+L..R..T..
+L..T..URN
+......R..
+......ETC
+.........
+.........
+#SCRAMBLED
+STLTEILR.
+N..E..E..
+E..D..CAU
+L..R..T..
+Y..A..RME
+......T..
+......WLC
+.........
+.........
+#END
+
+#CROSSWORD 20
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+TUITION..
+.P..N....
+.SHUSH...
+.E..I....
+.T..DOWN.
+....E....
+....RYE..
+.........
+.........
+#SCRAMBLED
+TPHUION..
+.R..I....
+.SHUSE...
+.E..N....
+.N..TTDO.
+....I....
+....WYE..
+.........
+.........
+#END
+
+#CROSSWORD 21
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SHOWCASE.
+.Y.O.N.X.
+.DEW.I.C.
+.R...M.E.
+.ACE.A.L.
+.....T...
+.....I...
+.....O...
+.....NOTE
+#SCRAMBLED
+TOEWCOES.
+.I.E.N.X.
+.DET.I.A.
+.S...H.A.
+.CCE.W.L.
+.....A...
+.....Y...
+.....O...
+.....NRMO
+#END
+
+#CROSSWORD 22
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+DISTURB..
+.N.H.O...
+.Q.R.U...
+.U.I.T...
+.ILL.E...
+.R.L.....
+.E.ITCH..
+...N.....
+...GLARE.
+#SCRAMBLED
+OISTUIB..
+.N.H.G...
+.A.R.C...
+.E.I.T...
+.QLL.I...
+.E.L.....
+.H.UTLE..
+...N.....
+...DURRR.
+#END
+
+#CROSSWORD 23
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+RECITAL..
+.M.M.N...
+.O.P.ARIA
+.T.O.R...
+.I.U.CLAM
+.O.N.H...
+.N.DAY...
+.........
+.........
+#SCRAMBLED
+MIENTAL..
+.P.I.N...
+.O.R.AMAO
+.T.C.R...
+.R.U.HLAY
+.O.I.C...
+.A.DMN...
+.........
+.........
+#END
+
+#CROSSWORD 24
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+UNLUCKY..
+N..P..O..
+K..SPRUCE
+N..E..N..
+O..T..GEL
+W........
+NURSING..
+.........
+.........
+#SCRAMBLED
+UNLNYOC..
+U..S..I..
+K..STRPUE
+G..E..U..
+O..R..NWL
+E........
+PNCNKNG..
+.........
+.........
+#END
+
+#CROSSWORD 25
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+HEATHEN..
+E.B..M...
+A.ORIENT.
+V.R..R...
+I.TROY...
+L........
+YUAN.....
+.........
+.........
+#SCRAMBLED
+NTTMHER..
+E.B..R...
+O.RRIANA.
+V.N..E...
+I.EATY...
+L........
+YUHO.....
+.........
+.........
+#END
+
+#CROSSWORD 26
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+STRAIGHT.
+T.E..A...
+A.SULTAN.
+I.I..O...
+R.S..RAD.
+C.T......
+A.A......
+S.N......
+EXTEND...
+#SCRAMBLED
+DNRAICTN.
+N.E..T...
+A.HTLTST.
+A.I..O...
+R.A..RAE.
+G.S......
+A.I......
+X.U......
+ESADTS...
+#END
+
+#CROSSWORD 27
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+TAKEOVER.
+.R.L.E.A.
+.M.E.RIB.
+.E.C.T.I.
+.D.TREAD.
+.....B...
+.....RING
+.....A...
+.....E...
+#SCRAMBLED
+TREEABER.
+.N.O.E.A.
+.M.G.ELD.
+.K.C.T.I.
+.B.TDEAI.
+.....V...
+.....RIRE
+.....A...
+.....R...
+#END
+
+#CROSSWORD 28
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+ELEGANCE.
+.I.R.O.L.
+.F.O.ITEM
+.E.S.S.M.
+.S.SOY.E.
+.T.....N.
+.YON...T.
+.L.......
+.E.......
+#SCRAMBLED
+EEEGAMTE.
+.I.M.E.L.
+.F.I.NTOC
+.O.S.S.R.
+.S.SNY.E.
+.Y.....N.
+.OOE...T.
+.L.......
+.L.......
+#END
+
+#CROSSWORD 29
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SACRIFICE
+.L.E..N.A
+.O.V..Q.R
+.H.E..U.T
+.AFAR.I.H
+...L..R..
+...I..EVE
+...N.....
+...GLUE..
+#SCRAMBLED
+SACRRRECI
+.L.A..N.A
+.E.V..N.R
+.H.I..U.T
+.UOFG.I.H
+...L..E..
+...I..EVE
+...Q.....
+...ALEF..
+#END
+
+#CROSSWORD 30
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+HOMELESS.
+E..A.M.H.
+I..GAP.A.
+N..L.T.M.
+ONCE.Y.E.
+U........
+SHELLFISH
+.........
+.........
+#SCRAMBLED
+SOGELLHH.
+L..A.Y.H.
+N..MMP.A.
+S..E.I.I.
+MTCE.O.E.
+U........
+SSELEFNAH
+.........
+.........
+#END
+
+#CROSSWORD 31
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SURGICAL.
+E..U..S..
+STOVE.H..
+S.....A..
+INTERIM..
+O.....E..
+N.....DID
+.........
+.........
+#SCRAMBLED
+AURGIIAL.
+H..T..S..
+SIONN.D..
+S.....I..
+CVTSEUM..
+O.....E..
+R.....DEE
+.........
+.........
+#END
+
+#CROSSWORD 32
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SOUVENIR.
+E.N..E...
+C.M..ELF.
+U.A..D...
+R.R..Y...
+E.R......
+DRINK....
+..E......
+..DROP...
+#SCRAMBLED
+SOLVEERI.
+N.P..E...
+E.O..ENN.
+R.F..D...
+R.D..Y...
+E.R......
+URAKU....
+..C......
+..DRMI...
+#END
+
+#CROSSWORD 33
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+MOTIVATE.
+U..N..E..
+D..T..SOD
+...R..T..
+...INSIDE
+...C..F..
+...ALLY..
+...T.....
+...E.....
+#SCRAMBLED
+MTLOILDE.
+Y..I..N..
+D..T..TOA
+...F..T..
+...SNSEDV
+...C..R..
+...ATIU..
+...E.....
+...E.....
+#END
+
+#CROSSWORD 34
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SPACESHIP
+.R.R.O.D.
+.I.I.NAIL
+.E.T.A.O.
+.S.I.RAT.
+.T.C.....
+.E.I.....
+.S.S.....
+.SYMBOL..
+#SCRAMBLED
+APACESCRP
+.R.R.T.D.
+.T.O.NAOL
+.Y.T.S.M.
+.S.I.IAE.
+.O.H.....
+.B.I.....
+.S.S.....
+.SELIII..
+#END
+
+#CROSSWORD 35
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+AIRLINE..
+R..I..X..
+T..G..P..
+H..H..E..
+RAFT..N..
+I.....S..
+T.....ILL
+I.....V..
+SKI...E..
+#SCRAMBLED
+IIHILTE..
+R..L..P..
+T..A..X..
+H..I..E..
+RNFT..N..
+I.....S..
+I.....RGA
+I.....V..
+SLK...E..
+#END
+
+#CROSSWORD 36
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+ROADBLOCK
+O..E..N..
+TWIN..E..
+...T.....
+...ICY...
+...S.....
+...TANG..
+.........
+.........
+#SCRAMBLED
+ROAGYLOIN
+N..K..C..
+DWTT..B..
+...O.....
+...ECE...
+...S.....
+...TANI..
+.........
+.........
+#END
+
+#CROSSWORD 37
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+AUDIBLE..
+U..N.O...
+TURN.O...
+O..K.K...
+G..E.OVER
+R..E.U...
+A..P.T...
+P..E.....
+HORRID...
+#SCRAMBLED
+ARRTBEE..
+U..N.O...
+TURN.O...
+A..K.K...
+G..L.OVEU
+O..I.D...
+P..P.E...
+R..H.....
+EORUID...
+#END
+
+#CROSSWORD 38
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+HALLOWED.
+.R.I.O...
+.CUB.R...
+...R.T...
+...A.HEX.
+...R.L...
+...I.E...
+...A.S...
+...NEST..
+#SCRAMBLED
+RDRLBWET.
+.I.R.S...
+.LNO.H...
+...E.T...
+...A.CEA.
+...A.S...
+...I.L...
+...R.X...
+...UEHO..
+#END
+
+#CROSSWORD 39
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+IMMUNITY.
+.O.N..H..
+.TOFU.E..
+.I.I.....
+.V.T.....
+.A.......
+.TOY.....
+.E.......
+.DIVERT..
+#SCRAMBLED
+IOMUNOHY.
+.M.N..I..
+.TTYE.V..
+.I.V.....
+.E.T.....
+.A.......
+.TOU.....
+.F.......
+.DRITIE..
+#END
+
+#CROSSWORD 40
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+SALVAGE..
+.L..M.V..
+.R..AHEAD
+.I..Z.R..
+.G..E.Y..
+.H....B..
+.TOSS.O..
+......D..
+......YEN
+#SCRAMBLED
+SAHMEGA..
+.L..E.R..
+.R..ELEYS
+.A..O.V..
+.G..B.A..
+.H....D..
+.TNIS.Z..
+......D..
+......YVO
+#END
+
+#CROSSWORD 41
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PLANNER..
+R.L..L...
+O.I..FEEL
+M.A......
+I.SLUTTY.
+S........
+EXOTIC...
+.........
+.........
+#SCRAMBLED
+PIANALR..
+R.T..I...
+O.L..FMLC
+E.N......
+L.LEETEY.
+U........
+SXSOIT...
+.........
+.........
+#END
+
+#CROSSWORD 42
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+HEADLESS.
+.L.I..E..
+.F.STOVE.
+...T..E..
+...U..NOD
+...R.....
+...B.....
+...E.....
+...DODGE.
+#SCRAMBLED
+ATSOLGNU.
+.L.V..E..
+.E.STOBI.
+...E..E..
+...F..SDD
+...R.....
+...E.....
+...E.....
+...DEDOH.
+#END
+
+#CROSSWORD 43
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PHENOMENA
+.I..W.X.L
+.GRAN.E.O
+.H..E.R.U
+.L..R.T.D
+.I.......
+.GENT....
+.H.......
+.TRICKY..
+#SCRAMBLED
+ETRNOREEA
+.I..T.X.L
+.YRAN.E.O
+.H..P.M.E
+.W..I.G.H
+.R.......
+.TNNU....
+.L.......
+.HGICKD..
+#END
+
+#CROSSWORD 44
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+CRITICISM
+O..E.O.W.
+NEWS.U.A.
+S..T.R.G.
+E..A.TUG.
+N..M.S.E.
+T..E.H.R.
+...N.I...
+...T.PEEK
+#SCRAMBLED
+GRUTICSEW
+O..H.O.W.
+NMGI.C.A.
+S..T.R.E.
+E..T.AIS.
+N..E.R.E.
+T..S.M.U.
+...N.I...
+...T.PEEK
+#END
+
+#CROSSWORD 45
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+ANTIDOTE.
+.E.N..O..
+.G.T..RAG
+.L.E..S..
+.E.N..OWL
+.C.S.....
+.THINKER.
+...V.....
+...E.....
+#SCRAMBLED
+AWEIDETV.
+.N.N..O..
+.E.T..RAO
+.L.G..E..
+.K.N..OLH
+.C.S.....
+.TRITENG.
+...E.....
+...S.....
+#END
+
+#CROSSWORD 46
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PERFUME..
+A.I..U...
+I.GUARD..
+N.O..M...
+T.REDUCE.
+E....R...
+DON..I...
+.....N...
+.....G...
+#SCRAMBLED
+POEUDMM..
+E.T..G...
+F.IDRCU..
+N.E..R...
+A.AIUURE.
+E....R...
+DON..I...
+.....N...
+.....G...
+#END
+
+#CROSSWORD 47
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+DIOXIDE..
+.N..M.A..
+.TRAP.R..
+.E..L.L..
+.R..A.YAK
+.C..N....
+.E..TAG..
+.P.......
+.T.......
+#SCRAMBLED
+AIIGEDA..
+.P..M.E..
+.TNRK.R..
+.A..L.L..
+.R..O.NAP
+.X..D....
+.E..TYC..
+.A.......
+.T.......
+#END
+
+#CROSSWORD 48
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PENETRATE
+I..F.O..X
+G..F.PIMP
+G..I.E..L
+Y..C.REDO
+...I....D
+...EXHALE
+...N.....
+...T.....
+#SCRAMBLED
+PEEETRATI
+Y..F.O..P
+E..F.DIML
+T..G.E..L
+E..C.NEGO
+...D....I
+...NXXAHI
+...R.....
+...P.....
+#END
+
+#CROSSWORD 49
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+PREACHER.
+.E.L.A.A.
+.ALIBI.D.
+.L.G.R...
+.I.N.YELL
+.S.......
+.T.......
+.I.......
+.COCOA...
+#SCRAMBLED
+BAAAIELR.
+.E.L.A.G.
+.RRILC.D.
+.L.A.P...
+.I.N.YETL
+.S.......
+.I.......
+.H.......
+.COEOC...
+#END
+
+#CROSSWORD 50
+#SIZE 9
+#LANGUAGE english_clean_10k.txt
+#MOVES 15
+#ORIGINAL
+LIFETIME.
+.M..R..X.
+.ARRAY.C.
+.G..N..R.
+.E..SANE.
+.R..P..M.
+.YAHOO.E.
+....R..N.
+....T..T.
+#SCRAMBLED
+LIRATIAE.
+.X..R..M.
+.RYRCE.M.
+.E..N..T.
+.N..SAEE.
+.F..P..N.
+.YAHOO.G.
+....R..M.
+....R..T.
+#END
