@@ -1,0 +1,19199 @@
+#CROSSWORD 1
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANDREHEN
+.A.E..C.
+.ROCH.H.
+.K.H..S.
+.O.NASEN
+.S.E....
+.ERRATEN
+........
+#SCRAMBLED
+CRNNEDEH
+.A.O..H.
+.HNHA.E.
+.A.R..S.
+.O.ESSEN
+.N.K....
+.CRRATEE
+........
+#END
+
+#CROSSWORD 2
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WEICHEN.
+A.N.I.I.
+RAD.E.E.
+E.E.L.R.
+N.MUTTER
+........
+........
+........
+#SCRAMBLED
+EDEEHEN.
+W.N.E.I.
+AET.A.C.
+L.M.R.I.
+T.RUINER
+........
+........
+........
+#END
+
+#CROSSWORD 3
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZUMACHEN
+U..D.O.E
+REKRUT.G
+...E.L.E
+...SKIER
+...S.N..
+...E.ESS
+........
+#SCRAMBLED
+ERMICHEN
+E..O.U.R
+KSLRDN.U
+...E.K.E
+...SEEUA
+...S.T..
+...E.ZSG
+........
+#END
+
+#CROSSWORD 4
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SUFFOLK.
+C..E..L.
+H..UMHER
+O..E..B.
+NARR..E.
+........
+........
+........
+#SCRAMBLED
+AERRLLC.
+F..O..E.
+H..KRHEE
+U..U..B.
+FSON..M.
+........
+........
+........
+#END
+
+#CROSSWORD 5
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOSCHER.
+.S..A...
+.A..KURS
+.M..E...
+.ANANAS.
+........
+........
+........
+#SCRAMBLED
+OCSHASU.
+.E..S...
+.M..NKSA
+.A..E...
+.AKNRAR.
+........
+........
+........
+#END
+
+#CROSSWORD 6
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JEWEILS.
+.I.R..C.
+.N.NACH.
+.L.T..L.
+.A.ERBE.
+.S....I.
+.SANK.M.
+........
+#SCRAMBLED
+LEWMILH.
+.I.R..K.
+.C.IACS.
+.L.T..N.
+.A.ERES.
+.S....A.
+.ENBN.J.
+........
+#END
+
+#CROSSWORD 7
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEHOFFT.
+E..P.L..
+S..E.IHN
+T..R.N..
+E..NIKE.
+I.......
+NENNEN..
+........
+#SCRAMBLED
+NEHNFRF.
+G..I.L..
+N..E.PEH
+T..E.S..
+N..KITE.
+I.......
+NEONNE..
+........
+#END
+
+#CROSSWORD 8
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HIERNACH
+E.R.O.E.
+INPUT.L.
+L.I.I.S.
+B.C.ZEIT
+A.H...U.
+RITZ..S.
+........
+#SCRAMBLED
+IOIRNACH
+S.R.I.L.
+INPTT.T.
+I.R.E.E.
+B.C.ZUZL
+A.H...U.
+HIEE..S.
+........
+#END
+
+#CROSSWORD 9
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHATTEN
+.A.U..K.
+.R.GULLY
+.S.U..I.
+.T.SAUG.
+.E.T....
+.N.EINS.
+........
+#SCRAMBLED
+SLTATUSN
+.T.U..H.
+.R.ALICY
+.E.N..U.
+.S.SANG.
+.E.K....
+.T.EIUG.
+........
+#END
+
+#CROSSWORD 10
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLAMPE
+C..A..U.
+H..URAN.
+W..R..K.
+E..ETAT.
+B.......
+EWALD...
+........
+#SCRAMBLED
+CCHLAMTP
+S..A..A.
+R..UEEH.
+U..N..K.
+E..TLWD.
+B.......
+EWRAA...
+........
+#END
+
+#CROSSWORD 11
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERFALL.
+.R.L..E.
+.BLAS.U.
+.L.C..C.
+.ICH..H.
+.C....T.
+.HEIMWEH
+........
+#SCRAMBLED
+HELFRUB.
+.C.L..E.
+.HLML.S.
+.L.H..C.
+.TRV..A.
+.C....A.
+.HEIIWEC
+........
+#END
+
+#CROSSWORD 12
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DRINNEN.
+A.B.I.I.
+CHILE.E.
+H.Z.M.M.
+SKALA.A.
+....N.L.
+....DASS
+........
+#SCRAMBLED
+ASMZINN.
+I.B.D.H.
+CARLE.E.
+H.N.M.S.
+EKNLI.A.
+....S.L.
+....IAAD
+........
+#END
+
+#CROSSWORD 13
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPRECHER
+.A.L.O..
+.P.E.MUH
+.R.F.M..
+.INA.A..
+.K.N.G..
+.AST.E..
+........
+#SCRAMBLED
+EEHICSAR
+.S.L.P..
+.K.A.GUE
+.R.R.M..
+.PNA.M..
+.O.N.A..
+.EHT.F..
+........
+#END
+
+#CROSSWORD 14
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEREGNET
+E..I..M.
+Z..NESS.
+A..I....
+H..GEORG
+L..E....
+TRINK...
+........
+#SCRAMBLED
+GZREENGE
+G..T..T.
+L..RESS.
+K..I....
+H..IGOER
+E..E....
+NMINA...
+........
+#END
+
+#CROSSWORD 15
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SEPARAT.
+A..B..R.
+HASS..O.
+I..P..T.
+B..ALLZU
+...N..E.
+...NEUN.
+........
+#SCRAMBLED
+EUNSRUT.
+O..H..R.
+SAPS..A.
+I..P..L.
+A..BLTBA
+...N..E.
+...ZEAN.
+........
+#END
+
+#CROSSWORD 16
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KULISSE.
+I..N..L.
+RENN..S.
+S..E..B.
+C..NELE.
+H.....T.
+EKLIG.H.
+........
+#SCRAMBLED
+TUHISEH.
+I..N..L.
+RLLK..S.
+B..E..S.
+C..GELE.
+N.....E.
+EKNIN.S.
+........
+#END
+
+#CROSSWORD 17
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MENDOZA.
+.S.E.W..
+.KILIAN.
+.O.P.N..
+.R.H.GAR
+.T.I....
+.E.NEE..
+........
+#SCRAMBLED
+MENDNEA.
+.E.I.N..
+.KPGIIE.
+.O.N.W..
+.R.H.LRA
+.T.O....
+.Z.SEA..
+........
+#END
+
+#CROSSWORD 18
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+REKLAME.
+A..I..R.
+NONNE.B.
+C..S..I.
+HUPEN.N.
+E.......
+REIF....
+........
+#SCRAMBLED
+REKLASO.
+N..I..R.
+UEENE.E.
+C..N..I.
+HIPFB.M.
+A.......
+RNNE....
+........
+#END
+
+#CROSSWORD 19
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BELOGEN.
+.X..E.A.
+.P..FETT
+.E..I.U.
+.R..LARA
+.T..M...
+.ERNTEN.
+........
+#SCRAMBLED
+BELRGRN.
+.N..M.O.
+.T..EEEA
+.E..A.U.
+.E..TAXL
+.T..R...
+.FPITEN.
+........
+#END
+
+#CROSSWORD 20
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEREIST.
+.R.I.T..
+.L.G.OST
+.E.E.L..
+.G.N.ZDF
+.E......
+.NIGERIA
+........
+#SCRAMBLED
+GGIGDRI.
+.R.I.R..
+.L.G.OLT
+.S.S.E..
+.F.N.ZEE
+.A......
+.EITETEN
+........
+#END
+
+#CROSSWORD 21
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABGEHAKT
+.O.I..O.
+.LENK.M.
+.O.F..I.
+.GEIL.S.
+.N.E..C.
+.A.LACHE
+........
+#SCRAMBLED
+ABSEHNKT
+.I.A..G.
+.OGNH.O.
+.M.E..O.
+.EELC.K.
+.I.I..A.
+.L.LACFE
+........
+#END
+
+#CROSSWORD 22
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BLUFFEN.
+.E..I.E.
+.IRAK.X.
+.S..T.U.
+.TORI.S.
+.E..O...
+.N..NARR
+........
+#SCRAMBLED
+BFEELEN.
+.R..N.S.
+.AROK.X.
+.U..T.T.
+.NOEI.I.
+.F..I...
+.U..SARR
+........
+#END
+
+#CROSSWORD 23
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HONOLULU
+.U..A..F
+.TANGA.E
+.E..E..R
+.NARR..N
+........
+........
+........
+#SCRAMBLED
+RONONURE
+.U..T..A
+.AAULN.E
+.H..E..N
+.LARF..G
+........
+........
+........
+#END
+
+#CROSSWORD 24
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FOXTROTT
+E....R.O
+I....IHN
+E....O.N
+R....NEE
+........
+........
+........
+#SCRAMBLED
+ORRNTTTE
+I....X.F
+H....ION
+E....O.E
+R....NOE
+........
+........
+........
+#END
+
+#CROSSWORD 25
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZUHAUSE.
+.N..N...
+.R..ZWAR
+.E..U...
+.C..COCA
+.H..H...
+.TRAT...
+........
+#SCRAMBLED
+SZHNHHA.
+.R..E...
+.N..REAC
+.U..U...
+.C..AORC
+.Z..W...
+.TUAT...
+........
+#END
+
+#CROSSWORD 26
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PUBLIKUM
+E..O..K.
+RENTE.R.
+I..T..A.
+OSLO..I.
+D.....N.
+EULE..E.
+........
+#SCRAMBLED
+IEBLNKUL
+D..R..E.
+KOOTE.P.
+O..I..A.
+RSEN..E.
+T.....I.
+LUME..U.
+........
+#END
+
+#CROSSWORD 27
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EWIGKEIT
+M.N..I.E
+SITZ.N.I
+..U..S.L
+..S..ADE
+.....T..
+.....ZUM
+........
+#SCRAMBLED
+EWILUIID
+U.N..I.S
+ZITM.E.E
+..Z..S.G
+..S..ATN
+.....T..
+.....MEK
+........
+#END
+
+#CROSSWORD 28
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SAMMLER.
+.U..E...
+.GERDA..
+.E..I...
+.NEIGEN.
+........
+........
+........
+#SCRAMBLED
+GAEEEER.
+.R..E...
+.DIIUS..
+.N..A...
+.NEMGLM.
+........
+........
+........
+#END
+
+#CROSSWORD 29
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSETZEN
+.A..R.S.
+.CATO.K.
+.H..J.O.
+.BEHAART
+.A....T.
+.ROMA.E.
+........
+#SCRAMBLED
+ACSBRTAN
+.Z..R.T.
+.AATO.K.
+.E..A.O.
+.EHENHSA
+.A....T.
+.JOMR.E.
+........
+#END
+
+#CROSSWORD 30
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEILEGEN
+R..A.E..
+O..Z.LOK
+C..A.A..
+KEHR.B..
+E..U.E..
+NESS.R..
+........
+#SCRAMBLED
+CBGSEARN
+R..A.O..
+E..Z.EOE
+B..E.I..
+LRHE.K..
+U..E.K..
+NLAS.E..
+........
+#END
+
+#CROSSWORD 31
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ADELHEID
+.A.A..N.
+.NACH.D.
+.D.H..E.
+.YVES.X.
+........
+........
+........
+#SCRAMBLED
+ADENDEED
+.D.A..L.
+.AAHV.C.
+.H.I..H.
+.NXYS.E.
+........
+........
+........
+#END
+
+#CROSSWORD 32
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BILLIGEN
+A.E..E..
+U.B..RUH
+C.H..E..
+H.A..CDS
+..F..H..
+..T..TAT
+........
+#SCRAMBLED
+TLELFGEE
+B.H..E..
+U.A..IUT
+C.I..T..
+H.A..CDS
+..H..B..
+..H..NAR
+........
+#END
+
+#CROSSWORD 33
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEPUTZT.
+.I.L.I..
+.NIKOTIN
+.L.I.A..
+.A.GETUE
+.S......
+.STIMME.
+........
+#SCRAMBLED
+TEOPTET.
+.I.L.I..
+.TIKZTIG
+.L.I.A..
+.A.NGIUM
+.S......
+.SENUME.
+........
+#END
+
+#CROSSWORD 34
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEFASSEN
+E..B.C.A
+NUSS.H.S
+A..I.L.C
+N..C.ICH
+N..H.C.E
+T..T.HIN
+........
+#SCRAMBLED
+BEFBSCEN
+T..E.I.L
+NSUS.H.N
+A..N.A.C
+I..C.TCE
+S..H.A.H
+S..C.HIN
+........
+#END
+
+#CROSSWORD 35
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PLAKETTE
+.O.I..A.
+.G.RUGBY
+.I.S..L.
+.SATZ.E.
+.C.E..T.
+.H.NAHT.
+........
+#SCRAMBLED
+OTACITTT
+.U.I..A.
+.G.SPEAN
+.G.L..L.
+.SBTZ.Y.
+.E.E..A.
+.H.REHK.
+........
+#END
+
+#CROSSWORD 36
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERSTACH.
+R.K.R.O.
+DIA.C.T.
+E.N.H.L.
+N.D.EMIR
+..A...N.
+..LASSEN
+........
+#SCRAMBLED
+ERSKNCE.
+N.C.S.E.
+MLI.D.T.
+O.N.H.T.
+R.E.HRIN
+..A...L.
+..AASRDA
+........
+#END
+
+#CROSSWORD 37
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BELANGEN
+.I.M.E.A
+.NEU.F.S
+.E.L.U.C
+.N.E.REH
+...T.Z.E
+...TOTEN
+........
+#SCRAMBLED
+UENAEEMN
+.I.S.E.A
+.NGE.F.N
+.E.L.E.Z
+.L.U.REH
+...T.C.E
+...TNTBO
+........
+#END
+
+#CROSSWORD 38
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MONOPOLY
+A..L..I.
+N..Y..C.
+F..M..H.
+RIPPE.T.
+E.....E.
+DUMAS.N.
+........
+#SCRAMBLED
+MOTEPALF
+H..E..A.
+N..L..O.
+N..E..Y.
+OIPSR.N.
+M.....C.
+MYDIP.U.
+........
+#END
+
+#CROSSWORD 39
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHMIER.
+.O..N.E.
+.R..SALZ
+.I..E.A.
+.N..LUX.
+.N....E.
+.EINGANG
+........
+#SCRAMBLED
+SCUEIAN.
+.I..O.E.
+.R..SGLZ
+.E..M.N.
+.E..LHX.
+.N....E.
+.AIRGANN
+........
+#END
+
+#CROSSWORD 40
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+UNGNADE.
+N..I.O..
+O..C.NIL
+...H.U..
+...T.TOD
+........
+........
+........
+#SCRAMBLED
+LUGNITE.
+D..O.O..
+O..H.TIN
+...U.D..
+...C.NAN
+........
+........
+........
+#END
+
+#CROSSWORD 41
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHROTT.
+C.I.T...
+H.N.TAKT
+W.D.E...
+IRE.R...
+M.R.....
+M.NELE..
+........
+#SCRAMBLED
+NDHEKWM.
+C.O.M...
+S.R.TART
+T.E.H...
+IRI.R...
+T.T.....
+C.NELE..
+........
+#END
+
+#CROSSWORD 42
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PRAHLEN.
+O.U.E.O.
+N.K.IST.
+T.T.S.I.
+IGITT.Z.
+U.O.E...
+S.N.NIL.
+........
+#SCRAMBLED
+PRASIIN.
+O.U.U.O.
+T.Z.EST.
+T.T.H.L.
+OGTEL.K.
+E.I.I...
+S.N.NIN.
+........
+#END
+
+#CROSSWORD 43
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KREATION
+O..U.R.E
+M..F.EHE
+P..G....
+LOUISA..
+E..B....
+X..TIBET
+........
+#SCRAMBLED
+KUAAIION
+O..H.E.I
+M..F.EEE
+P..R....
+URLTST..
+E..T....
+X..BGBOE
+........
+#END
+
+#CROSSWORD 44
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINGABE.
+I..E.U..
+N..K.CDC
+L..E.H..
+AUCH.T..
+S..R....
+S..TROLL
+........
+#SCRAMBLED
+DIGUBHE.
+C..E.N..
+N..O.CRL
+E..I.H..
+AACU.S..
+E..K....
+R..TSTLL
+........
+#END
+
+#CROSSWORD 45
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MONARCH.
+A.O..L..
+R.NAMEN.
+K.N..M..
+O.E..ERZ
+.....N..
+.....TAU
+........
+#SCRAMBLED
+EOMARLO.
+E.O..K..
+Z.NAMAN.
+N.C..N..
+R.M..ETR
+.....N..
+.....AHU
+........
+#END
+
+#CROSSWORD 46
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGELINA
+.O..O.I.
+.NISCHE.
+.S..K.D.
+.T..EURO
+.O..R.I.
+.PEIN.G.
+........
+#SCRAMBLED
+ALIRNSNT
+.K..O.I.
+.NOICEE.
+.U..O.I.
+.A..ESIH
+.G..R.G.
+.PEDN.O.
+........
+#END
+
+#CROSSWORD 47
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINGEGEN
+.N.L.E..
+.P.AUS..
+.U.N.T..
+.T.ZIER.
+.....I..
+.....NIL
+........
+#SCRAMBLED
+ZTTEGGIN
+.N.I.U..
+.P.ANL..
+.L.U.I..
+.I.HSER.
+.....E..
+.....NEN
+........
+#END
+
+#CROSSWORD 48
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHEIBE.
+P.E.N.I.
+A.RUF.D.
+R.M.E...
+S.ADRIA.
+A.N.N...
+M.NEO...
+........
+#SCRAMBLED
+SNHOEBI.
+P.D.N.I.
+R.DUF.C.
+M.M.A...
+S.AERNN.
+A.E.A...
+R.IEE...
+........
+#END
+
+#CROSSWORD 49
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EREKTION
+R..R..F.
+R..ACHT.
+A..T....
+TANZ....
+E..E....
+N..ROLLE
+........
+#SCRAMBLED
+EEKNZEEL
+R..T..A.
+R..ARCN.
+O..T....
+TRAT....
+N..H....
+I..ROFLE
+........
+#END
+
+#CROSSWORD 50
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABWEISEN
+N.E..C.I
+T.GOGH.E
+A....O.T
+TEER.B.E
+........
+........
+........
+#SCRAMBLED
+TNEEIGEE
+N.E..T.B
+B.EOGA.I
+A....O.E
+TWSR.C.H
+........
+........
+........
+#END
+
+#CROSSWORD 51
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WINNETOU
+.M.O..H.
+.M.NATO.
+.E.N....
+.R.ENDE.
+........
+........
+........
+#SCRAMBLED
+WENDETNE
+.M.O..N.
+.T.MAIO.
+.R.O....
+.N.HNUE.
+........
+........
+........
+#END
+
+#CROSSWORD 52
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHONEN.
+T..R..E.
+E..TAUB.
+M.....E.
+PFAU..L.
+E.......
+LUPE....
+........
+#SCRAMBLED
+SCLOTEN.
+A..P..E.
+U..UARE.
+M.....E.
+PNEB..H.
+U.......
+LEFT....
+........
+#END
+
+#CROSSWORD 53
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GECHECKT
+E..E.A..
+TEER.R..
+A..Z.S..
+R..L.TAU
+N..O.E..
+TRESEN..
+........
+#SCRAMBLED
+ETSHEUGR
+Z..L.E..
+TERK.R..
+A..R.S..
+E..C.TAE
+N..O.E..
+TAECEN..
+........
+#END
+
+#CROSSWORD 54
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VISUELL.
+.C.R.A..
+.H.KECK.
+...N.H..
+...ANSAH
+...L....
+...LAUER
+........
+#SCRAMBLED
+VHKHECL.
+.L.R.A..
+.U.HALK.
+...A.A..
+...LNSSI
+...E....
+...CNUER
+........
+#END
+
+#CROSSWORD 55
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SIEBZEHN
+T..R..A.
+UMZUG.F.
+T..S..E.
+ERST..R.
+........
+........
+........
+#SCRAMBLED
+GIZBNRUE
+T..R..U.
+TTZSS.F.
+M..S..E.
+ERHA..E.
+........
+........
+........
+#END
+
+#CROSSWORD 56
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEPLATZT
+.I..R.O.
+.GRAM.N.
+.E..I.E.
+.NENN.N.
+........
+........
+........
+#SCRAMBLED
+GEOZERPL
+.I..A.N.
+.GRAM.N.
+.T..I.E.
+.NNNT.E.
+........
+........
+........
+#END
+
+#CROSSWORD 57
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGEBER.
+N..N.R..
+LAUT.H..
+A..W.O..
+GRAU.B..
+E..R.E..
+N..FUNKE
+........
+#SCRAMBLED
+UEGEARE.
+N..N.R..
+TANL.B..
+H..K.O..
+GEAU.W..
+E..U.R..
+R..FANBN
+........
+#END
+
+#CROSSWORD 58
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STUNDEN.
+.I..A...
+.S..REH.
+.C..U...
+.HARMLOS
+.E......
+.NACKEN.
+........
+#SCRAMBLED
+STUEDRN.
+.E..S...
+.N..NAH.
+.C..R...
+.HMANLES
+.E......
+.IACOUK.
+........
+#END
+
+#CROSSWORD 59
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZITIEREN
+.N.M.I.U
+.F.M.EIN
+.O.U.C.M
+.L.N.H.E
+.G...E.H
+.EULEN.R
+........
+#SCRAMBLED
+EIMIEERT
+.N.L.I.U
+.F.N.EEM
+.O.U.I.L
+.U.N.H.Z
+.G...N.H
+.ENMER.C
+........
+#END
+
+#CROSSWORD 60
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JUWELIER
+A..L.K.A
+NIKE.O.U
+E..G.N.C
+I..A.EPH
+R..N...E
+O..ZEN.N
+........
+#SCRAMBLED
+CUAENAIR
+E..L.K.G
+ANKE.O.U
+E..W.N.I
+P..E.IZH
+E..J...E
+O..LRN.N
+........
+#END
+
+#CROSSWORD 61
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESTEHEN
+.R..U..O
+.IGEL..N
+.C..E..S
+.HUHN..T
+.......O
+.......P
+........
+#SCRAMBLED
+BHUOSSCI
+.R..T..E
+.EGET..H
+.E..E..N
+.HUNN..L
+.......O
+.......P
+........
+#END
+
+#CROSSWORD 62
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DOSSIER.
+R.E.M...
+O.HOHL..
+G.E.O...
+ERRATEN.
+....E...
+....PUH.
+........
+#SCRAMBLED
+RERHLER.
+E.E.M...
+U.NHHI..
+G.O.D...
+OESATRS.
+....E...
+....POO.
+........
+#END
+
+#CROSSWORD 63
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLAUSEN.
+.E..C...
+.IDAHO..
+.D..R...
+.TIMO...
+.U..F...
+.NORFOLK
+........
+#SCRAMBLED
+OADOSNF.
+.T..N...
+.ICAHR..
+.D..R...
+.ILMO...
+.U..U...
+.KOFEELF
+........
+#END
+
+#CROSSWORD 64
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OMELETT.
+M.I.R...
+A.NARBE.
+H.F.A...
+A.AKTIV.
+..L.E...
+..LENIN.
+........
+#SCRAMBLED
+RNENETT.
+I.A.O...
+R.LIIBE.
+H.F.T...
+A.AMKAV.
+..A.E...
+..LEMLN.
+........
+#END
+
+#CROSSWORD 65
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABLADEN.
+B..U..O.
+H..GRAT.
+A.....A.
+UNS...R.
+E.......
+NACHDEM.
+........
+#SCRAMBLED
+ABLNDAN.
+E..R..O.
+A..RUAT.
+A.....U.
+HNG...M.
+E.......
+BHCADES.
+........
+#END
+
+#CROSSWORD 66
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BOSNIEN.
+.R.O..I.
+.K.CISCO
+.A.H..H.
+.N.MOTTE
+...A....
+...LUDER
+........
+#SCRAMBLED
+BOTNCRH.
+.M.H..I.
+.K.OENIO
+.N.I..S.
+.A.LCOTE
+...A....
+...EUSRD
+........
+#END
+
+#CROSSWORD 67
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LIEFERN.
+.M.R..E.
+.MOOS.F.
+.E.N..F.
+.R.TEUER
+...A....
+...LESBE
+........
+#SCRAMBLED
+FIEERTN.
+.M.E..E.
+.MOFO.F.
+.E.R..E.
+.R.NESEU
+...R....
+...LLSBA
+........
+#END
+
+#CROSSWORD 68
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+APPETIT.
+.A..E...
+.Z..RUCK
+.I..R...
+.FARADAY
+.I..I...
+.KRANKEN
+........
+#SCRAMBLED
+APTEIIT.
+.Z..R...
+.N..NDKK
+.F..A...
+.PYCAUER
+.A..I...
+.KRAAREI
+........
+#END
+
+#CROSSWORD 69
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEROLLT.
+E..P..O.
+LUNTE.L.
+...I..L.
+...M..W.
+...A..U.
+...LUFT.
+........
+#SCRAMBLED
+GANLLTT.
+I..P..O.
+OMELW.L.
+...U..R.
+...T..E.
+...E..U.
+...LUFL.
+........
+#END
+
+#CROSSWORD 70
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWANDT.
+.M.B.R..
+.P.S.EKG
+.O.T.C..
+.R.A.KUH
+...N.I..
+...DEGEN
+........
+#SCRAMBLED
+GHIABDO.
+.T.E.R..
+.E.S.MWN
+.K.T.U..
+.R.A.KPE
+...N.C..
+...DGGEN
+........
+#END
+
+#CROSSWORD 71
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EROBERER
+.E..S.I.
+.V..SUSI
+.O....E.
+.LEHREN.
+.T......
+.EINLASS
+........
+#SCRAMBLED
+SESRRREE
+.R..S.I.
+.V..EUSL
+.O....E.
+.NBIOEI.
+.T......
+.ENLEASH
+........
+#END
+
+#CROSSWORD 72
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESCHICK
+E.T..N.O
+F.R..HIN
+O.O..A.T
+LAMA.B.A
+G....E.K
+TUCH.R.T
+........
+#SCRAMBLED
+GEMCHTIK
+A.O..C.T
+F.A..LEN
+O.H..R.H
+TASA.N.E
+G....I.K
+BUCO.R.T
+........
+#END
+
+#CROSSWORD 73
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WESWEGEN
+O.T..E.A
+C.A..P.S
+H.M..R.C
+ELM..O.H
+..E..B.E
+..SAFT.N
+........
+#SCRAMBLED
+OAWEOGSN
+L.T..E.A
+N.R..P.S
+H.S..E.C
+EAM..W.H
+..T..B.F
+..EEME.C
+........
+#END
+
+#CROSSWORD 74
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PFLANZE.
+U..N.U..
+N..B.TUN
+K..E.A..
+T..T.TOT
+...E....
+...NADEL
+........
+#SCRAMBLED
+PTBNUTK.
+E..N.N..
+T..T.AZU
+N..E.A..
+L..F.TOU
+...E....
+...ANDEL
+........
+#END
+
+#CROSSWORD 75
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NAGELNEU
+.N..E..M
+.D..TUCH
+.A..Z..E
+.C..TIER
+.H......
+.TEUFEL.
+........
+#SCRAMBLED
+DENCUNEU
+.E..T..M
+.U..LACL
+.T..E..E
+.E..ANTR
+.H......
+.IGZFEH.
+........
+#END
+
+#CROSSWORD 76
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GERICHTS
+.R.M..R.
+.B.MOMO.
+.A.U..J.
+.U.NOTAR
+.E......
+.NIPPEL.
+........
+#SCRAMBLED
+IMOLCHGA
+.P.E..R.
+.S.NOTI.
+.B.U..J.
+.U.TRRAM
+.E......
+.NORPEM.
+........
+#END
+
+#CROSSWORD 77
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+IDEALIST
+.A..E.T.
+.R..IHR.
+....N.E.
+....ERBE
+......E.
+......N.
+........
+#SCRAMBLED
+SINATNER
+.L..A.I.
+.E..RIE.
+....E.E.
+....HRDE
+......B.
+......T.
+........
+#END
+
+#CROSSWORD 78
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HALBLANG
+.U..A.A.
+.STAU.B.
+.F..T.E.
+.L..L.L.
+.U..O...
+.G..SEKT
+........
+#SCRAMBLED
+OALAABAT
+.U..F.L.
+.STSU.A.
+.K..H.G.
+.L..L.L.
+.U..E...
+.G..NBET
+........
+#END
+
+#CROSSWORD 79
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEWEISEN
+.M.C.T.E
+.P.H.ALM
+.F.E.M.E
+.A.L.M.S
+.H.O.E.I
+.LENIN.S
+........
+#SCRAMBLED
+BENMASLF
+.T.C.M.E
+.P.H.IEL
+.W.E.H.N
+.E.M.E.S
+.I.O.E.I
+.LEAMN.S
+........
+#END
+
+#CROSSWORD 80
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANLAGEN.
+L..N..U.
+L..TORTE
+Z..L..T.
+U..INNEN
+...T....
+...ZIEL.
+........
+#SCRAMBLED
+ONNALEE.
+T..N..T.
+N..TERLA
+Z..T..E.
+U..GULIN
+...L....
+...ZILN.
+........
+#END
+
+#CROSSWORD 81
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSAGEN.
+.I..R...
+.EURO...
+.D..U...
+.RUMPF..
+.I..I...
+.G..EGAL
+........
+#SCRAMBLED
+ENEADEG.
+.I..U...
+.SURG...
+.N..U...
+.IAMPF..
+.R..I...
+.R..OGAL
+........
+#END
+
+#CROSSWORD 82
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PFEFFER.
+.E..R.U.
+.DITO.M.
+.E..N.P.
+.R..TAFT
+....A...
+....LEIM
+........
+#SCRAMBLED
+FEFODER.
+.E..R.U.
+.INMP.M.
+.E..T.I.
+.T..EAFP
+....T...
+....ARFL
+........
+#END
+
+#CROSSWORD 83
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ALLSEITS
+U..A..R.
+S..ULKIG
+G..E..T.
+A..RAST.
+N..E....
+G..INTUS
+........
+#SCRAMBLED
+ATULTGSS
+U..A..T.
+S..RNKEG
+I..E..U.
+I..IAST.
+A..E....
+G..LRNLS
+........
+#END
+
+#CROSSWORD 84
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHNEIDE
+T.A.P.E.
+I.L.H.K.
+R.B...A.
+NUTTE.N.
+..O.....
+..T.....
+........
+#SCRAMBLED
+OTENPIDH
+T.E.L.N.
+I.A.H.K.
+S.T...U.
+NRCAE.B.
+..T.....
+..E.....
+........
+#END
+
+#CROSSWORD 85
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FREUNDEN
+.A..I.R.
+.MOSE.I.
+.P..R.C.
+.ESTE.H.
+........
+........
+........
+#SCRAMBLED
+UREAFDEN
+.S..I.O.
+.MCNE.R.
+.E..I.H.
+.ESTP.R.
+........
+........
+........
+#END
+
+#CROSSWORD 86
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSTEHEN
+N..A.E..
+B..U.RAD
+L..F.U..
+INGE.M..
+C.......
+KLAUSEL.
+........
+#SCRAMBLED
+KEUHGTLN
+E..A.C..
+E..F.ARS
+A..U.U..
+INNL.M..
+E.......
+NBADSEL.
+........
+#END
+
+#CROSSWORD 87
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KARSTEN.
+.N.A.K..
+.M.L.LOB
+.U.B.I..
+.T.E.GIB
+.I......
+.GRUB...
+........
+#SCRAMBLED
+GAESLKN.
+.R.B.B..
+.U.G.NMB
+.U.T.K..
+.T.E.IOB
+.I......
+.LRAI...
+........
+#END
+
+#CROSSWORD 88
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHAUKEL
+.R.C..R.
+.A.HOHL.
+.C.T..E.
+.K.ZIEGE
+.E.I..E.
+.REGNEN.
+........
+#SCRAMBLED
+EEHAUKHO
+.R.C..E.
+.A.KHGL.
+.C.T..E.
+.S.ZIEEE
+.L.I..E.
+.RNGNCR.
+........
+#END
+
+#CROSSWORD 89
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHMOREN
+C.O..E..
+HEFT.G..
+L....I..
+U....EID
+S....R..
+S....TUN
+........
+#SCRAMBLED
+RCHFEGER
+N.C..E..
+TOIL.U..
+E....I..
+U....SND
+H....S..
+S....TOM
+........
+#END
+
+#CROSSWORD 90
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CALIGULA
+.R.N..A.
+.METZ.U.
+.U.I....
+.T.MOHN.
+........
+........
+........
+#SCRAMBLED
+ACEMIULI
+.R.G..A.
+.ZLUO.T.
+.N.A....
+.T.HMNU.
+........
+........
+........
+#END
+
+#CROSSWORD 91
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INDISCH.
+.E..C...
+.F..HERA
+.F..W...
+.E..ABER
+....C...
+....HOLM
+........
+#SCRAMBLED
+FNWHBOM.
+.E..R...
+.F..CEIA
+.C..H...
+.S..AILR
+....H...
+....DEEC
+........
+#END
+
+#CROSSWORD 92
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BOSHEIT.
+.M..I.O.
+.A..NUR.
+....F.S.
+....AMOS
+....L...
+....LAU.
+........
+#SCRAMBLED
+BOIUSIF.
+.M..R.S.
+.H..ONA.
+....U.A.
+....ATEO
+....L...
+....MLS.
+........
+#END
+
+#CROSSWORD 93
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMISCHT
+E.I.O.A.
+GUNTHER.
+U.E.L.E.
+C.NEE.M.
+K.......
+TAUFEN..
+........
+#SCRAMBLED
+GGMEKTHN
+C.I.E.A.
+EUNTHFL.
+U.E.R.I.
+C.ETE.M.
+S.......
+EAUONE..
+........
+#END
+
+#CROSSWORD 94
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PUPILLEN
+.N.G.I.O
+.T.INPUT
+.E.T.P.E
+.RATTERN
+........
+........
+........
+#SCRAMBLED
+NLTIIUET
+.P.A.I.E
+.T.LNPUN
+.R.E.P.O
+.RNTTPGE
+........
+........
+........
+#END
+
+#CROSSWORD 95
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZAUBEREI
+.P.E..I.
+.O.ZWANG
+.S.O..W.
+.TAGS.A.
+.E.E..N.
+.L.NEID.
+........
+#SCRAMBLED
+ERESNELI
+.P.Z..I.
+.O.ZUAWB
+.A.O..N.
+.TWGE.A.
+.E.I..D.
+.A.SEGN.
+........
+#END
+
+#CROSSWORD 96
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESEGNET
+E.P.U..E
+L.E.LYON
+E.N.L..O
+N.D.Y..R
+K.E.....
+T.NANO..
+........
+#SCRAMBLED
+EKTEGGEO
+E.P.N..S
+N.E.YNON
+N.O.L..E
+U.D.Y..T
+E.L.....
+R.NALE..
+........
+#END
+
+#CROSSWORD 97
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NEGATIV.
+A..N..E.
+HAUPT.R.
+R..R..W.
+U..OHNE.
+N..B..S.
+G..ERST.
+........
+#SCRAMBLED
+TEGBART.
+N..N..R.
+AHUEE.I.
+A..R..W.
+U..ONRG.
+N..V..S.
+S..PHET.
+........
+#END
+
+#CROSSWORD 98
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOLONIE.
+E..M..I.
+RUHEN.L.
+O..G..E.
+S..ABEND
+I.......
+NAHEZU..
+........
+#SCRAMBLED
+KLNOEIE.
+I..E..U.
+OEHEN.E.
+R..G..O.
+S..LBAMD
+I.......
+ANHNZU..
+........
+#END
+
+#CROSSWORD 99
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GERAUBT.
+R..R.E..
+U..SALEM
+N..E.G..
+D..NEID.
+...A.E..
+...LARA.
+........
+#SCRAMBLED
+DTMRGBL.
+E..G.A..
+A..SULER
+U..E.N..
+A..EEIE.
+...A.N..
+...RRDA.
+........
+#END
+
+#CROSSWORD 100
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INTUITIV
+.O.R..N.
+.TAKT.D.
+.E.U..E.
+.NENN.M.
+...D....
+...ECKE.
+........
+#SCRAMBLED
+NINEATII
+.O.E..E.
+.UCKT.K.
+.R.U..N.
+.NVEN.M.
+...D....
+...ETDT.
+........
+#END
+
+#CROSSWORD 101
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DUKATEN.
+R..N..I.
+AMOR..M.
+H..E..M.
+T..DESTO
+...E....
+...NAHT.
+........
+#SCRAMBLED
+AHKATEI.
+T..N..T.
+NMER..M.
+H..D..S.
+T..UOMRE
+...D....
+...NAOE.
+........
+#END
+
+#CROSSWORD 102
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEBUMST.
+.R..A...
+.L..LAGE
+.E..E...
+.B..RITT
+.E..E...
+.N..ISST
+........
+#SCRAMBLED
+ERBEISU.
+.E..R...
+.M..AEGG
+.E..T...
+.B..TLTA
+.E..I...
+.N..LSST
+........
+#END
+
+#CROSSWORD 103
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELADEN.
+.R.B..E.
+.AURA.X.
+.H.A..U.
+.NETT.S.
+.E.E....
+.NONNE..
+........
+#SCRAMBLED
+GELATEO.
+.A.E..E.
+.TRUR.X.
+.N.N..U.
+.AEDN.S.
+.B.E....
+.HANNE..
+........
+#END
+
+#CROSSWORD 104
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HARDCORE
+.L..H..R
+.KOPIE.B
+.O..R..S
+.HALUNKE
+.O..R...
+.LUNGEN.
+........
+#SCRAMBLED
+CNLPHORK
+.L..E..O
+.KODHL.B
+.A..R..S
+.HAOUIEE
+.R..R...
+.RUNGEN.
+........
+#END
+
+#CROSSWORD 105
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WAHLLOS.
+.U.I..I.
+.SENF.G.
+.P.U..M.
+.U.SIOUX
+.F....N.
+.FAHR.D.
+........
+#SCRAMBLED
+OWIMAOS.
+.U.H..G.
+.HPSU.F.
+.E.U..L.
+.F.NDXIL
+.I....N.
+.UASR.F.
+........
+#END
+
+#CROSSWORD 106
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ENERGIE.
+.O.U..W.
+.RAND.A.
+.F.D..L.
+.OBER.D.
+.L......
+.KRUMM..
+........
+#SCRAMBLED
+EENDBID.
+.M.U..W.
+.LKDN.A.
+.O.E..O.
+.FEGL.R.
+.A......
+.RRUMR..
+........
+#END
+
+#CROSSWORD 107
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELANDET
+.I..A..E
+.ERNST.M
+.R..H..P
+.NANO..L
+....R..E
+....NARR
+........
+#SCRAMBLED
+AEEANRET
+.E..G..N
+.ERRMT.R
+.N..H..P
+.NADO..L
+....R..I
+....ALSN
+........
+#END
+
+#CROSSWORD 108
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STANFORD
+T..I.L.U
+AFFE.Y.O
+D....M..
+I....POL
+O.......
+NETZ....
+........
+#SCRAMBLED
+SYIOFNRD
+L..A.L.Z
+ATIE.D.O
+F....T..
+O....POU
+M.......
+NTEF....
+........
+#END
+
+#CROSSWORD 109
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GENETIK.
+E.I..N..
+MALI.D..
+O....E..
+B....REH
+B.......
+TANGER..
+........
+#SCRAMBLED
+GENEAMI.
+E.E..B..
+EKTG.D..
+T....B..
+I....RRN
+L.......
+HONAEI..
+........
+#END
+
+#CROSSWORD 110
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEBACKEN
+.I.N.U.A
+.N.T.B.C
+.F.O.U.K
+.A.N.S.T
+.L.I....
+.LEAR...
+........
+#SCRAMBLED
+LCAGFKEN
+.N.N.U.T
+.C.E.B.I
+.R.O.A.K
+.A.I.A.T
+.L.N....
+.BESU...
+........
+#END
+
+#CROSSWORD 111
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GAZELLE.
+A.U..E..
+L.SPESEN
+I.I..B..
+L.E..ENG
+E.H.....
+O.TEUFEL
+........
+#SCRAMBLED
+IOZELLE.
+I.E..F..
+T.SPESUA
+L.L..E..
+L.E..ENG
+E.H.....
+N.BEAEGU
+........
+#END
+
+#CROSSWORD 112
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PHOSPHOR
+R..A..R.
+ANAL..G.
+N..E..E.
+GUMMI.L.
+E.......
+RENNEN..
+........
+#SCRAMBLED
+EMNSGHIR
+R..A..E.
+UAOL..G.
+L..A..R.
+OEHME.N.
+P.......
+RNNEPN..
+........
+#END
+
+#CROSSWORD 113
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FANTASIE
+L..R..N.
+INGA..D.
+P..K..I.
+P..TORSO
+E.....C.
+RAMPE.H.
+........
+#SCRAMBLED
+RAITADIP
+S..I..A.
+ONLT..F.
+E..E..C.
+P..NGRAO
+E.....N.
+RSMPH.K.
+........
+#END
+
+#CROSSWORD 114
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSTEHEN
+B..O..R.
+A..KOCH.
+R..I..E.
+TIMO..B.
+I.....E.
+GABEL.N.
+........
+#SCRAMBLED
+HEMTIOEN
+I..H..R.
+O..KOBE.
+R..S..E.
+TNBI..B.
+A.....E.
+GACNL.A.
+........
+#END
+
+#CROSSWORD 115
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOSMETIK
+O.T..U..
+MIAU.R..
+B.T..N..
+I.TORI..
+..E..E..
+..NIEREN
+........
+#SCRAMBLED
+KORUERTS
+N.T..U..
+EITR.K..
+M.I..N..
+I.BOMI..
+..E..E..
+..NTEIAO
+........
+#END
+
+#CROSSWORD 116
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PANTHER.
+.R.O..A.
+.MARX.M.
+.I.N..P.
+.N.AIRES
+...D....
+...ODIN.
+........
+#SCRAMBLED
+DAOTPSR.
+.R.N..E.
+.MAAE.M.
+.I.R..P.
+.I.NIXHN
+...D....
+...OARN.
+........
+#END
+
+#CROSSWORD 117
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABLESEN.
+.I.M..O.
+.S.STARR
+.C....F.
+.HOLM.O.
+.O....L.
+.FIEL.K.
+........
+#SCRAMBLED
+MELISOM.
+.A.S..C.
+.S.ETBAR
+.O....N.
+.FOHF.O.
+.E....L.
+.LILK.R.
+........
+#END
+
+#CROSSWORD 118
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RESERVAT
+I.T..I..
+E.E..PEP
+S.C..E..
+E.K..RAU
+..E.....
+..RUF...
+........
+#SCRAMBLED
+REATPSEK
+E.E..I..
+E.E..TUP
+R.C..U..
+R.I..SAE
+..E.....
+..RVF...
+........
+#END
+
+#CROSSWORD 119
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSEHEN.
+U.P..I..
+F.A..NEU
+G.N..T..
+ARNE.R..
+B.E..A..
+E.RINGER
+........
+#SCRAMBLED
+NNSEGEU.
+I.P..I..
+F.B..NER
+N.A..R..
+ANNH.U..
+A.E..R..
+E.TGEREA
+........
+#END
+
+#CROSSWORD 120
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOMMODE.
+.R.A.I..
+.L.X.CDC
+.A.I.H..
+.N.MOTIV
+.D......
+.OLEG...
+........
+#SCRAMBLED
+KAMRLDE.
+.O.O.O..
+.C.I.GDM
+.C.X.I..
+.N.AVTLH
+.D......
+.OIEM...
+........
+#END
+
+#CROSSWORD 121
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPIONAGE
+.A..O..S
+.S..RISS
+.T..F...
+.ERWOGEN
+.T..L...
+.E..KIES
+........
+#SCRAMBLED
+IPELGIOE
+.E..O..S
+.S..NISK
+.T..R...
+.ERWNFSG
+.O..E...
+.T..SAAS
+........
+#END
+
+#CROSSWORD 122
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLINGONE
+.A..R.A.
+.C..ELCH
+.H..I.K.
+.EINSATZ
+........
+........
+........
+#SCRAMBLED
+ZLGNIONN
+.A..R.S.
+.C..KCLK
+.I..H.E.
+.HIEAETA
+........
+........
+........
+#END
+
+#CROSSWORD 123
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERKANNT.
+.U..A.R.
+.F..TRIO
+....U.E.
+....RABE
+........
+........
+........
+#SCRAMBLED
+NKETUAB.
+.O..U.R.
+.R..AFEI
+....N.R.
+....EATR
+........
+........
+........
+#END
+
+#CROSSWORD 124
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RICHTEN.
+E.H.O.I.
+G.A.DICH
+E.T.E.H.
+L.E.SATZ
+..A...I.
+..UHR.G.
+........
+#SCRAMBLED
+HICHTDN.
+E.E.I.R.
+H.G.EICH
+I.T.Z.G.
+E.L.SATE
+..A...O.
+..UAR.H.
+........
+#END
+
+#CROSSWORD 125
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESPUCKT
+.I.E..O.
+.N.GARN.
+.T.A..T.
+.O.SCHAM
+.P.U..K.
+.FEST.T.
+........
+#SCRAMBLED
+CGPKMPIT
+.K.A..T.
+.N.AARO.
+.T.G..H.
+.O.SCENU
+.S.U..E.
+.FEST.T.
+........
+#END
+
+#CROSSWORD 126
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TELEMACH
+O..I..I.
+A..NUSS.
+S.....C.
+TUSCH.O.
+E.......
+ROCKEN..
+........
+#SCRAMBLED
+OILETACH
+I..E..T.
+E..NASS.
+U.....H.
+OSSCC.E.
+U.......
+RMNCOK..
+........
+#END
+
+#CROSSWORD 127
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NONSTOP.
+U.I..F..
+TRET.T..
+T.M..M..
+ELAN.A..
+..N..L..
+..D..SEK
+........
+#SCRAMBLED
+OLEDPIT.
+E.N..E..
+TTUN.R..
+T.M..A..
+FLOT.N..
+..N..M..
+..S..SAK
+........
+#END
+
+#CROSSWORD 128
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MOSKAUER
+O.P..N.U
+N.EBER.B
+T.R..E.E
+AURA.C.L
+G....H..
+SALZ.T..
+........
+#SCRAMBLED
+MLSAZARP
+O.B..N.R
+U.EHRE.N
+C.U..E.E
+ATRA.U.B
+G....O..
+SELK.T..
+........
+#END
+
+#CROSSWORD 129
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZUGETAN.
+.N..O.O.
+.G..URNE
+.N..R.S.
+.AMIN.T.
+.D..E.O.
+.ENTE.P.
+........
+#SCRAMBLED
+AZGPOMS.
+.N..U.R.
+.G..UORE
+.N..N.N.
+.EEIN.A.
+.D..T.O.
+.TNTE.E.
+........
+#END
+
+#CROSSWORD 130
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZITRONE.
+.D..S...
+.ANTAT..
+.H..K...
+.OBDACH.
+........
+........
+........
+#SCRAMBLED
+NZTRAES.
+.I..T...
+.OKCTO..
+.H..A...
+.ADDNBH.
+........
+........
+........
+#END
+
+#CROSSWORD 131
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STEIGERN
+.S..E..A
+.U..K..C
+.N..A..K
+.A..PULT
+.M..P...
+.I..TIPP
+........
+#SCRAMBLED
+NTPEREGE
+.A..A..P
+.M..K..A
+.N..P..K
+.I..IUCL
+.U..P...
+.I..TSST
+........
+#END
+
+#CROSSWORD 132
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEFOHLEN
+E.E.I.R.
+KGB.R.A.
+A.R.N.H.
+NEU.T.N.
+N.A.O.E.
+T.RATEN.
+........
+#SCRAMBLED
+NKFANHEN
+E.A.L.R.
+EIB.R.E.
+O.R.B.H.
+NEA.O.N.
+R.A.T.N.
+T.GUTEE.
+........
+#END
+
+#CROSSWORD 133
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABMACHEN
+.E..E.M.
+.R..LESE
+.E..S...
+.ULRIKE.
+.E..U...
+.N..SVEN
+........
+#SCRAMBLED
+ABSAEULM
+.H..E.V.
+.M..NESN
+.E..R...
+.URSIEE.
+.C..E...
+.K..LEEN
+........
+#END
+
+#CROSSWORD 134
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RAUCHER.
+.N..U.U.
+.R..BND.
+.E..E.E.
+.G..RAR.
+.E......
+.NIKE...
+........
+#SCRAMBLED
+RHNCAER.
+.K..N.D.
+.E..RRE.
+.E..U.B.
+.G..UNU.
+.E......
+.RIAE...
+........
+#END
+
+#CROSSWORD 135
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PREISEN.
+A..N.T..
+LUFT.I..
+E..U.K..
+R..SEELE
+M....T..
+OHO..T..
+........
+#SCRAMBLED
+TPEIMEE.
+T..N.R..
+EUFT.I..
+S..O.E..
+R..LKESL
+H....A..
+ONU..T..
+........
+#END
+
+#CROSSWORD 136
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TOLERANT
+.Z..I.E.
+.E..SAU.
+.A..K.E.
+.N..AURA
+....N...
+....TAT.
+........
+#SCRAMBLED
+ELOTARNA
+.T..S.Z.
+.E..KTT.
+.A..U.E.
+.N..IAEA
+....N...
+....RAU.
+........
+#END
+
+#CROSSWORD 137
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABWESEND
+N..I..I.
+FERN..K.
+A..I..O.
+N..GRAL.
+G..E..A.
+S..NOTIZ
+........
+#SCRAMBLED
+EBNENNOS
+F..N..I.
+DARI..K.
+A..G..O.
+S..GEIA.
+A..R..Z.
+E..NWTIL
+........
+#END
+
+#CROSSWORD 138
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERWIESEN
+M..V..R.
+PHLOX.B.
+F.....E.
+ADEL..N.
+H.......
+LEAR....
+........
+#SCRAMBLED
+HNWHSVRI
+B..F..R.
+MLELX.P.
+N.....E.
+AEEE..L.
+E.......
+ODAR....
+........
+#END
+
+#CROSSWORD 139
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TAGELANG
+R..R..I.
+A..GEIER
+V..A..R.
+E..BLIES
+R.......
+SPANN...
+........
+#SCRAMBLED
+IAGPEGAG
+E..R..R.
+E..AAINS
+I..N..R.
+E..TLVLB
+R.......
+SEARN...
+........
+#END
+
+#CROSSWORD 140
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MALEREI.
+.N..O...
+.M..WITZ
+.U..D...
+.T..YOGI
+.I......
+.GROLLEN
+........
+#SCRAMBLED
+LZEIREI.
+.N..O...
+.M..UTLA
+.W..D...
+.T..YMNO
+.I......
+.GREILOG
+........
+#END
+
+#CROSSWORD 141
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BALLERN.
+.U.E..A.
+.SAU..M.
+...T..E.
+...EGON.
+........
+........
+........
+#SCRAMBLED
+LLAMERN.
+.A.E..U.
+.NUA..O.
+...E..T.
+...ESBG.
+........
+........
+........
+#END
+
+#CROSSWORD 142
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LANGSAM.
+.L..P...
+.FARADAY
+.O..R...
+.N..GERN
+.S..E...
+.O..LIMA
+........
+#SCRAMBLED
+ERNESAY.
+.L..R...
+.NALMDAG
+.G..P...
+.N..AOFR
+.S..L...
+.O..MIAA
+........
+#END
+
+#CROSSWORD 143
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGELEGT
+.A..I.E.
+.G..EPH.
+.E..S.A.
+.N..TAUB
+......E.
+......N.
+........
+#SCRAMBLED
+ANEELENN
+.G..I.B.
+.G..TEH.
+.A..P.T.
+.G..AAEE
+......U.
+......S.
+........
+#END
+
+#CROSSWORD 144
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DRUCKER.
+E.M.A.A.
+L.S.TAU.
+L.O.H.C.
+E.NUR.H.
+..S.I...
+..TANTE.
+........
+#SCRAMBLED
+DMECASH.
+H.R.T.S.
+O.E.TAK.
+L.U.R.C.
+E.NER.U.
+..U.I...
+..TANAL.
+........
+#END
+
+#CROSSWORD 145
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VORLEGEN
+.F..T.R.
+.T..HAHA
+....I.I.
+....KLEB
+......L.
+......T.
+........
+#SCRAMBLED
+NBTOTLEI
+.I..V.E.
+.T..RLHA
+....A.K.
+....HLEG
+......F.
+......R.
+........
+#END
+
+#CROSSWORD 146
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LEUTNANT
+E.M..V.U
+S.A..AUS
+B.R..N.C
+ELM..C.H
+..E..E..
+..N..NEU
+........
+#SCRAMBLED
+LENBACNT
+M.R..V.U
+S.A..AUS
+N.E..H.L
+EEM..T.E
+..C..U..
+..E..NUN
+........
+#END
+
+#CROSSWORD 147
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KRANICH.
+A.N.L...
+P.BIO...
+P.O.N...
+ERTRAG..
+........
+........
+........
+#SCRAMBLED
+ANPCENO.
+P.O.N...
+A.BRL...
+I.A.T...
+RIHRKG..
+........
+........
+........
+#END
+
+#CROSSWORD 148
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELEGEN.
+.N.I..E.
+.TUN..U.
+.W.I..E.
+.U.GIER.
+.R.E....
+.F.NELE.
+........
+#SCRAMBLED
+GEEEGEE.
+.E.I..U.
+.TEG..N.
+.I.R..L.
+.U.WIUR.
+.N.E....
+.F.NELN.
+........
+#END
+
+#CROSSWORD 149
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WEHGETAN
+O..E..P.
+HEINI.P.
+L..U..L.
+TRAG..A.
+A.....U.
+TENOR.S.
+........
+#SCRAMBLED
+WEHGUNAL
+P..P..O.
+HAIGA.E.
+U..N..T.
+TTAN..E.
+I.....R.
+REEOS.L.
+........
+#END
+
+#CROSSWORD 150
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RAPUNZEL
+I.F..I.E
+S.A..EIS
+O.R..G.E
+TOR..E.N
+T.E.....
+OHR.....
+........
+#SCRAMBLED
+RIPISUEH
+E.F..T.A
+S.N..EIN
+O.T..G.Z
+ORR..E.A
+E.E.....
+OLR.....
+........
+#END
+
+#CROSSWORD 151
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STRAFEN.
+.I..R...
+.BEGABT.
+.E..C...
+.T..KIES
+........
+........
+........
+#SCRAMBLED
+BTERIFN.
+.E..I...
+.EGKRST.
+.B..C...
+.T..ASAE
+........
+........
+........
+#END
+
+#CROSSWORD 152
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GRILLEN.
+.H.I..O.
+.EHER.N.
+.I.F..S.
+.NEE..T.
+...R..O.
+...N..P.
+........
+#SCRAMBLED
+EEHLLEO.
+.I.R..O.
+.GPTS.N.
+.I.N..N.
+.EER..R.
+...H..N.
+...F..I.
+........
+#END
+
+#CROSSWORD 153
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STAMMEN.
+.R..A.A.
+.ANBLICK
+.M..E.H.
+.PAAR.D.
+.E..E.E.
+.NAVI.M.
+........
+#SCRAMBLED
+NDIILES.
+.N..N.A.
+.KMMBMCE
+.E..A.E.
+.PAVR.E.
+.A..T.M.
+.RAHA.A.
+........
+#END
+
+#CROSSWORD 154
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMESSEN
+.R..I..A
+.HOLEN.H
+.E..H..R
+.BLATT.U
+.E.....N
+.NOTEN.G
+........
+#SCRAMBLED
+GETESEBE
+.E..I..L
+.HOSRR.H
+.A..N..E
+.TLANE.T
+.H.....N
+.GOUNN.M
+........
+#END
+
+#CROSSWORD 155
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PHYSIKER
+.E.C..M.
+.ICHS.P.
+.L.M..F.
+.BEISEIN
+.A.E..N.
+.RAD..G.
+........
+#SCRAMBLED
+PNMMCKER
+.E.I..B.
+.GLHR.P.
+.D.I..F.
+.IEYSESN
+.A.H..S.
+.IAC..E.
+........
+#END
+
+#CROSSWORD 156
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESPERRT
+E..F.E.R
+L..O.INA
+E..T.N.K
+E..E.KOT
+.....A.O
+.....MDR
+........
+#SCRAMBLED
+TESPRORM
+G..I.E.E
+E..A.RNK
+E..R.E.O
+E..N.KOA
+.....T.T
+.....LDF
+........
+#END
+
+#CROSSWORD 157
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABFALLEN
+.R.B.E.O
+.ACH.I.N
+.U.A.E.N
+.N.BIRNE
+...E....
+...NIZZA
+........
+#SCRAMBLED
+BZNALLIN
+.R.N.B.U
+.OAH.E.E
+.C.I.E.N
+.N.FIZBA
+...E....
+...ARNEA
+........
+#END
+
+#CROSSWORD 158
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FAULHEIT
+.L..E.N.
+.I..RAD.
+.A..U.E.
+.S..MARX
+........
+........
+........
+#SCRAMBLED
+MEANAUIA
+.L..E.F.
+.U..ERD.
+.H..S.L.
+.A..IRTX
+........
+........
+........
+#END
+
+#CROSSWORD 159
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STREUEN.
+T..R.R..
+I..INTUS
+F..K.R..
+T..A.AXT
+E....N..
+N....KUH
+........
+#SCRAMBLED
+ATRXUSU.
+K..R.R..
+I..INUEH
+F..S.R..
+T..K.NNT
+E....T..
+T....ANE
+........
+#END
+
+#CROSSWORD 160
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KRAWALL.
+R.N..A..
+EPH..K..
+U.E..E..
+Z.BIRNE.
+E.E.....
+N.NIVEAU
+........
+#SCRAMBLED
+KRAWNLL.
+N.R..V..
+PNH..R..
+U.E..E..
+E.BIUZK.
+A.E.....
+E.NIAEEA
+........
+#END
+
+#CROSSWORD 161
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINGEHEN
+.N.R..I.
+.AMIN.N.
+.K.M..S.
+.TAMARA.
+.I....T.
+.VORM.Z.
+........
+#SCRAMBLED
+RMRMEEMT
+.R.H..I.
+.AIMN.N.
+.K.V..A.
+.TGNANS.
+.E....N.
+.IOAI.Z.
+........
+#END
+
+#CROSSWORD 162
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STROPHE.
+C.A..O..
+H.STANGE
+E.S..I..
+U.ETAGEN
+........
+........
+........
+#SCRAMBLED
+STNSGPA.
+T.S..E..
+C.IENEGE
+T.O..E..
+A.OHUHAR
+........
+........
+........
+#END
+
+#CROSSWORD 163
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MICHAELA
+.N.I..I.
+.SAMT.B.
+.I.M..A.
+.DELFIN.
+.E.E..O.
+.RAR..N.
+........
+#SCRAMBLED
+BACEATMA
+.H.I..I.
+.SFRE.N.
+.I.I..I.
+.DLRALM.
+.E.N..E.
+.OAM..N.
+........
+#END
+
+#CROSSWORD 164
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABHAKEN.
+.E..A...
+.I..TAFF
+.D..J...
+.E..AUS.
+........
+........
+........
+#SCRAMBLED
+ENAFUTK.
+.E..I...
+.J..EAHS
+.D..F...
+.A..ABA.
+........
+........
+........
+#END
+
+#CROSSWORD 165
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NOTFALLS
+.L..R.A.
+.Y..TIMO
+.M..E.B.
+.P..RHEA
+.I..I.R.
+.ABSEITS
+........
+#SCRAMBLED
+RHARTAES
+.L..S.A.
+.Y..AIMO
+.F..E.T.
+.P..LIIR
+.I..B.N.
+.LTMEOBS
+........
+#END
+
+#CROSSWORD 166
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NIKOLAUS
+E.A.A.M.
+GENUG.H.
+A.Z.E.E.
+TAL.N.R.
+I.E.....
+V.RUF...
+........
+#SCRAMBLED
+RSANGNTI
+E.A.L.E.
+UEAUH.G.
+A.Z.A.E.
+UOL.N.K.
+I.E.....
+V.RMF...
+........
+#END
+
+#CROSSWORD 167
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHMIERE
+T..U.I..
+E..R.SRI
+W..M.I..
+A..EIGEN
+R..L....
+D..NIE..
+........
+#SCRAMBLED
+NCHSMEUI
+E..R.E..
+T..E.SDE
+W..I.I..
+A..EIGIN
+R..L....
+I..RRM..
+........
+#END
+
+#CROSSWORD 168
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESORGT.
+E.U..E..
+I.B..PUH
+D.J..A..
+E.E..RUF
+..K..K..
+..T..TAT
+........
+#SCRAMBLED
+BKEUTTS.
+E.E..U..
+I.D..OUH
+T.G..A..
+E.E..RJF
+..B..K..
+..T..PAR
+........
+#END
+
+#CROSSWORD 169
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PARASIT.
+O..B.N..
+L..W.NUR
+I..A.E..
+Z..SONJA
+E..C....
+IDAHO...
+........
+#SCRAMBLED
+JARASIR.
+N..B.N..
+L..E.ENO
+P..T.C..
+Z..SAUIA
+D..O....
+IHAWO...
+........
+#END
+
+#CROSSWORD 170
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MEMOIREN
+O.U.S..A
+KASPAR.C
+K.I.A..H
+A.K.KALT
+..E.....
+..REH...
+........
+#SCRAMBLED
+EKMOSARK
+I.A.R..A
+IASPNE.O
+K.C.E..L
+U.K.AEHA
+..T.....
+..RMH...
+........
+#END
+
+#CROSSWORD 171
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLASCHEN
+A..C..R.
+N..HARFE
+T..E..O.
+ABRUF.L.
+...N..G.
+...ECHSE
+........
+#SCRAMBLED
+FLAORSEH
+N..C..N.
+C..HERFT
+E..E..S.
+LBRUN.A.
+...C..E.
+...HGAAF
+........
+#END
+
+#CROSSWORD 172
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BORDELL.
+E..E..A.
+NARR..Z.
+A..B..A.
+N..Y..R.
+N.....U.
+TAFEL.S.
+........
+#SCRAMBLED
+AORFAZE.
+N..E..L.
+SADR..L.
+R..B..R.
+N..Y..N.
+A.....U.
+EABTL.E.
+........
+#END
+
+#CROSSWORD 173
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARLBORO
+A..U.N..
+F..N.KLO
+I..G.E..
+O..E.LOK
+S.......
+INTENSIV
+........
+#SCRAMBLED
+LOAOBNLG
+A..N.O..
+E..N.RRI
+S..M.T..
+O..E.LOK
+E.......
+IUFINSKV
+........
+#END
+
+#CROSSWORD 174
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STANFORD
+.R..A..A
+.AVIV..U
+.U..O..E
+.T..ROHR
+....I...
+....TEE.
+........
+#SCRAMBLED
+RTAHFOSR
+.R..U..T
+.AVAV..U
+.R..O..E
+.D..EOIT
+....I...
+....NAE.
+........
+#END
+
+#CROSSWORD 175
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEMERKEN
+O..I..I.
+T..TEILS
+...E..E.
+...LERN.
+........
+........
+........
+#SCRAMBLED
+BSIRREEN
+E..E..I.
+T..EKLIT
+...E..M.
+...LEON.
+........
+........
+........
+#END
+
+#CROSSWORD 176
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZITRONEN
+E.A.T..A
+I.NAHT.B
+G.G.E..E
+E.A.L..L
+....L...
+....ORAL
+........
+#SCRAMBLED
+ZAGHOETN
+L.E.A..A
+I.GLRT.B
+N.T.E..I
+E.A.A..L
+....E...
+....ORNL
+........
+#END
+
+#CROSSWORD 177
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINSATZ.
+R..A.R..
+FAUL.A..
+O..B.U..
+L..E.MDR
+G.......
+STREUEN.
+........
+#SCRAMBLED
+BIGTORZ.
+S..A.R..
+MEAL.D..
+R..U.S..
+L..N.FAU
+E.......
+UTAEREN.
+........
+#END
+
+#CROSSWORD 178
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUSDRUCK
+L.T.E..A
+B.A.DRAN
+E.L.L..N
+N.K.INGE
+..E.C...
+..NAHT..
+........
+#SCRAMBLED
+AECDRUAK
+B.T.L..A
+N.L.DRCN
+L.S.A..H
+U.K.ITGE
+..E.E...
+..NANN..
+........
+#END
+
+#CROSSWORD 179
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TIERISCH
+.R..N.E.
+.IOWA.L.
+.N..K.L.
+.ACHT.O.
+....I...
+....VOR.
+........
+#SCRAMBLED
+THNWAICT
+.R..O.H.
+.LNRV.S.
+.E..K.E.
+.ICAI.O.
+....I...
+....LOR.
+........
+#END
+
+#CROSSWORD 180
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERNUNFT
+E..O.O..
+R..RATTE
+F..B.A..
+ABWEHR..
+L..R....
+L..TYPEN
+........
+#SCRAMBLED
+LERNUNTT
+Y..O.R..
+R..BATET
+P..B.A..
+ARLHWR..
+V..E....
+E..FEOFN
+........
+#END
+
+#CROSSWORD 181
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MOHAMMED
+.K.N..X.
+.IOWA.A.
+.N.A..K.
+.AURA.T.
+.W......
+.ABITUR.
+........
+#SCRAMBLED
+TIHDMTEB
+.O.N..R.
+.KOIM.M.
+.A.U..K.
+.NAAA.A.
+.W......
+.AAWUXR.
+........
+#END
+
+#CROSSWORD 182
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TUNESIEN
+O.I..N..
+D.MITTAG
+E.M..R..
+SATZ.I..
+.....G..
+.....ESS
+........
+#SCRAMBLED
+INDZSIEN
+O.U..N..
+S.SGAEEE
+I.M..R..
+STAT.I..
+.....G..
+.....TMT
+........
+#END
+
+#CROSSWORD 183
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABDULLAH
+R..R..R.
+O..SALSA
+M..A..E.
+ARSCH.N.
+...H....
+...EID..
+........
+#SCRAMBLED
+DRSUNOAH
+A..R..B.
+S..RDLCA
+M..A..E.
+ARSHL.I.
+...E....
+...HLA..
+........
+#END
+
+#CROSSWORD 184
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABZIEHEN
+U..R..K.
+FORMELL.
+G..G..I.
+ALIAS.G.
+B..R....
+E..DUZEN
+........
+#SCRAMBLED
+ZBUEZHLN
+I..S..R.
+FORMIEL.
+G..E..U.
+ALIAR.G.
+A..K....
+E..DBGEN
+........
+#END
+
+#CROSSWORD 185
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TRAGISCH
+.E.E.Q..
+.N.S.UND
+.T.I.A..
+.I.N.WEM
+.E.N....
+.R.TEE..
+........
+#SCRAMBLED
+TICANSNN
+.I.E.A..
+.Q.E.UND
+.W.T.G..
+.S.E.RIM
+.E.H....
+.R.TEE..
+........
+#END
+
+#CROSSWORD 186
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINDURCH
+O.E.H..I
+D.GARN.N
+S.E.Z..T
+C.R.ENDE
+H...I..R
+ADE.T..M
+........
+#SCRAMBLED
+RECNAIUH
+D.I.N..G
+C.HARE.D
+I.D.N..T
+N.R.EHDE
+H...S..R
+ZOE.T..M
+........
+#END
+
+#CROSSWORD 187
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KREATIV.
+.E..E...
+.COLLIN.
+.H..E...
+.TAPFER.
+....O...
+....NELE
+........
+#SCRAMBLED
+KRIEAIP.
+.E..E...
+.COLEET.
+.R..E...
+.NTOFVL.
+....H...
+....NELA
+........
+#END
+
+#CROSSWORD 188
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEFREIEN
+.I.A..I.
+.N.SINN.
+...E....
+...RAUPE
+...E....
+...INDEX
+........
+#SCRAMBLED
+IEFINEIE
+.E.I..N.
+.A.RIED.
+...E....
+...NAPRN
+...U....
+...BSNEX
+........
+#END
+
+#CROSSWORD 189
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BOLIVIEN
+E.A..R..
+R.U..MIT
+A....G..
+T....ALM
+E....R..
+REN..D..
+........
+#SCRAMBLED
+AATGVIBO
+R.A..N..
+D.U..LIM
+E....I..
+L....TRM
+E....R..
+REE..N..
+........
+#END
+
+#CROSSWORD 190
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EIGENTUM
+.N..A.M.
+.N..SUSI
+.I..H.E.
+.GEMOCHT
+....R.E.
+....NANU
+........
+#SCRAMBLED
+INEEGEIN
+.I..A.M.
+.T..RTSE
+.N..H.O.
+.MUMNNHU
+....S.E.
+....GACU
+........
+#END
+
+#CROSSWORD 191
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEENDET.
+R..U.C..
+U..T.HEU
+N..T.S..
+D..E.ENG
+........
+........
+........
+#SCRAMBLED
+TECGUTN.
+S..E.R..
+E..E.HEG
+T..U.N..
+D..D.UNE
+........
+........
+........
+#END
+
+#CROSSWORD 192
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEFROREN
+.L.E..L.
+.E.INNE.
+.G.H..F.
+.A.ELIAS
+.N....N.
+.ZIG..T.
+........
+#SCRAMBLED
+GENROREG
+.H.L..N.
+.F.IENT.
+.E.E..F.
+.A.ELINS
+.L....Z.
+.AIN..G.
+........
+#END
+
+#CROSSWORD 193
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SATELLIT
+.B.R.E..
+.S.D.UNO
+.C.L.G..
+.H.I.NEU
+.E.N.E..
+.UMGANG.
+........
+#SCRAMBLED
+EOUELLHS
+.U.R.G..
+.L.N.UBE
+.A.T.C..
+.N.I.NEG
+.S.D.E..
+.TMIANG.
+........
+#END
+
+#CROSSWORD 194
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINLEGEN
+.D.E..R.
+.ESS..G.
+.E.B..E.
+.N.EUCH.
+......E.
+......N.
+........
+#SCRAMBLED
+UINLGHEN
+.D.N..E.
+.CER..N.
+.E.B..E.
+.G.SEEE.
+......S.
+......E.
+........
+#END
+
+#CROSSWORD 195
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SOMMERS.
+P..O..C.
+OPER..H.
+T..G..L.
+T..ARMIN
+E..N..E.
+NOTAR.F.
+........
+#SCRAMBLED
+LPMRORS.
+P..S..C.
+OMNE..A.
+T..G..N.
+T..ARMRN
+O..E..E.
+EOTIH.F.
+........
+#END
+
+#CROSSWORD 196
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHWUNG.
+K..E.E..
+E..D.BAI
+L..E.E..
+EUER.L..
+T.......
+TREIB...
+........
+#SCRAMBLED
+UBHEUEA.
+E..I.E..
+N..R.CGI
+L..E.T..
+KSTR.L..
+E.......
+EDEWB...
+........
+#END
+
+#CROSSWORD 197
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANRUFER.
+U..N.R..
+FOTO.B..
+T....A..
+ANGELUS.
+K....E..
+T....NEE
+........
+#SCRAMBLED
+ABEUFNS.
+N..R.F..
+RGTO.T..
+R....A..
+OTUELUN.
+N....E..
+E....EAK
+........
+#END
+
+#CROSSWORD 198
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CHEYENNE
+.Y..R..L
+.MUSST.I
+.N..T..X
+.E..MAMI
+....A..E
+....LEER
+........
+#SCRAMBLED
+TXEYANES
+.R..C..L
+.MNSET.I
+.N..Y..U
+.H..MAME
+....E..E
+....ILER
+........
+#END
+
+#CROSSWORD 199
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEHNTEL.
+E..I.T..
+N..L.HUB
+T....I..
+REHA.S..
+U....C..
+MAMI.H..
+........
+#SCRAMBLED
+ZNABTTE.
+E..T.H..
+I..N.EUR
+C....I..
+LMHH.M..
+U....H..
+LAEI.S..
+........
+#END
+
+#CROSSWORD 200
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GOEBBELS
+.K.L..A.
+.TRAT.K.
+.O.S..E.
+.B.EBENE
+.E......
+.RASSE..
+........
+#SCRAMBLED
+EEABBKEL
+.G.L..S.
+.BEAB.N.
+.O.S..S.
+.T.ETEKE
+.O......
+.RASRE..
+........
+#END
+
+#CROSSWORD 201
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KINDHEIT
+O.O.I..R
+M.MOND.A
+F.A.A..V
+O.D.BOTE
+R.E....R
+TANNEN.S
+........
+#SCRAMBLED
+KIRDHEIO
+O.N.I..N
+M.BOAD.T
+F.O.A..T
+A.A.NEVD
+R.E....M
+TENNOR.S
+........
+#END
+
+#CROSSWORD 202
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PISTOLE.
+O.E..E..
+S.U..ICH
+A.F..S..
+U.ZUDEM.
+N.E.....
+E.NAPALM
+........
+#SCRAMBLED
+ALSTEOC.
+H.N..E..
+S.U..IFI
+L.O..S..
+U.PUEEM.
+N.A.....
+E.APDZEM
+........
+#END
+
+#CROSSWORD 203
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEEINIGT
+U..L.S.R
+IMPORT.O
+D..N...T
+O..ANGST
+.......E
+.......L
+........
+#SCRAMBLED
+GTEENDPI
+U..L.S.T
+EMNLRS.A
+R..N...I
+O..TGGTO
+.......I
+.......O
+........
+#END
+
+#CROSSWORD 204
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LIEBLING
+.M..O.E.
+.M..BUB.
+.U..E.E.
+.N..NANO
+........
+........
+........
+#SCRAMBLED
+UEBENBOM
+.M..I.N.
+.O..BUL.
+.G..E.L.
+.N..EANI
+........
+........
+........
+#END
+
+#CROSSWORD 205
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEGINNEN
+.R..U..U
+.S..DEIN
+.C..E..M
+.H..LADE
+.U.....H
+.FROMM.R
+........
+#SCRAMBLED
+INGMECDU
+.R..E..D
+.U..ENBE
+.N..N..M
+.H..LAME
+.U.....H
+.FROIS.R
+........
+#END
+
+#CROSSWORD 206
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STUNDEN.
+.A..A...
+.L..LOGE
+.E..L...
+.R..IMAM
+........
+........
+........
+#SCRAMBLED
+NTENALL.
+.O..G...
+.U..MLRA
+.E..D...
+.A..SIEM
+........
+........
+........
+#END
+
+#CROSSWORD 207
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STRUKTUR
+P.E.L..A
+E.C.ARES
+N.H.P..C
+D.N.SIEH
+E.E.....
+NERVIG..
+........
+#SCRAMBLED
+STRNATUE
+E.P.L..E
+R.S.AUGK
+E.H.C..H
+D.N.PCIS
+N.E.....
+EERVIR..
+........
+#END
+
+#CROSSWORD 208
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HIERVON.
+O.N..H..
+D.GEBOXT
+S.E.....
+CHRISTI.
+H.......
+ARES....
+........
+#SCRAMBLED
+EBERNOE.
+O.S..H..
+D.GVOAET
+S.I.....
+CNRIHRH.
+X.......
+ITHS....
+........
+#END
+
+#CROSSWORD 209
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERMUTEN
+.R..N.N.
+.NETT.E.
+.A..E.R.
+.NEIN.G.
+.N....I.
+.TRAB.E.
+........
+#SCRAMBLED
+NERNNTTT
+.R..E.N.
+.NETN.E.
+.A..A.B.
+.IMEV.G.
+.E....I.
+.NRUR.E.
+........
+#END
+
+#CROSSWORD 210
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEKAPPT.
+.I..I.O.
+.N..KLAU
+.I....S.
+.GEHOLT.
+.E....E.
+.NENN.R.
+........
+#SCRAMBLED
+GENEPIP.
+.A..T.O.
+.E..KSAE
+.L....K.
+.HIGNLT.
+.I....O.
+.EUNN.R.
+........
+#END
+
+#CROSSWORD 211
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABGABEN.
+.I..R...
+.BERUFEN
+.E..C...
+.RECHNER
+........
+........
+........
+#SCRAMBLED
+BBGAEBN.
+.E..E...
+.CAURFEN
+.C..H...
+.IRRENER
+........
+........
+........
+#END
+
+#CROSSWORD 212
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLOSTER.
+L.H..N..
+A.R..TAL
+P....E..
+S....NEO
+........
+........
+........
+#SCRAMBLED
+OLORHTR.
+S.K..N..
+L.P..NEA
+A....T..
+S....EEL
+........
+........
+........
+#END
+
+#CROSSWORD 213
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EMPFING.
+.A.L.I..
+.S.A.CNN
+.K.M.K..
+.E.M.INA
+...E....
+...NIZZA
+........
+#SCRAMBLED
+ZMANAFM.
+.L.A.I..
+.S.N.NNI
+.K.A.C..
+.E.M.ENP
+...I....
+...EIZKG
+........
+#END
+
+#CROSSWORD 214
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLOSS.
+T.A.R.T.
+E.NIPPEL
+I.D.H.P.
+G.EHE.P.
+..L.U.E.
+..NASEN.
+........
+#SCRAMBLED
+SPHLLCN.
+T.A.R.T.
+E.PIDSEN
+I.P.H.S.
+U.EHE.P.
+..G.O.E.
+..NESAL.
+........
+#END
+
+#CROSSWORD 215
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ODYSSEUS
+.R.C.H.P
+.O.H.E.R
+.G.A.M.I
+.E.L.A.C
+...O.L.H
+...MUSST
+........
+#SCRAMBLED
+UUASSMDS
+.M.C.E.E
+.T.H.E.L
+.G.A.P.R
+.O.L.S.C
+...I.R.H
+...OOHYS
+........
+#END
+
+#CROSSWORD 216
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STRIPPEN
+.R..A..A
+.E..HEIM
+.P.....E
+.PUMA..N
+.E......
+.NELE...
+........
+#SCRAMBLED
+UIPRPNPA
+.R..A..A
+.P..HEIM
+.E.....E
+.ELME..N
+.E......
+.STEN...
+........
+#END
+
+#CROSSWORD 217
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GLOTZEN.
+.O..U...
+.C..MAMI
+.K..U...
+.ERSTER.
+.R..E...
+.NEUN...
+........
+#SCRAMBLED
+GESTUET.
+.O..C...
+.K..MUME
+.E..U...
+.INOAZR.
+.R..L...
+.RENN...
+........
+#END
+
+#CROSSWORD 218
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FRONTAL.
+.O.E..Y.
+.M.URIN.
+.A.E..C.
+.N.REIHE
+.Z....E.
+.EKEL.N.
+........
+#SCRAMBLED
+YRLNEZL.
+.O.E..E.
+.N.UREN.
+.A.O..A.
+.N.REIHE
+.C....F.
+.KMEI.T.
+........
+#END
+
+#CROSSWORD 219
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PREDIGEN
+A..O..R.
+R..SAHNE
+I..S..T.
+SPRIT.E.
+E..E....
+R..RUHE.
+........
+#SCRAMBLED
+PIENNTEG
+R..O..R.
+R..DAISR
+A..H..S.
+EPRIT.H.
+E..E....
+R..EUSE.
+........
+#END
+
+#CROSSWORD 220
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEDENKEN
+.I.L.O.A
+.N.INNIG
+.T.A.K.E
+.R.SAU.N
+.A...R..
+.GULASCH
+........
+#SCRAMBLED
+NKOSGKEN
+.I.U.A.A
+.N.UGNIN
+.T.A.G.A
+.R.SDE.I
+.A...R..
+.ELLNECH
+........
+#END
+
+#CROSSWORD 221
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPRECHER
+.U.R..R.
+.D.TRANK
+.E.R..T.
+.R.ACKER
+...N....
+...KUGEL
+........
+#SCRAMBLED
+LPSDKREA
+.U.R..R.
+.E.TNAEH
+.E.K..U.
+.R.RCRRK
+...N....
+...TRGEC
+........
+#END
+
+#CROSSWORD 222
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+REINIGEN
+.I.E.E..
+.S.OBHUT
+.K...E..
+.A...NIL
+.L......
+.TRAGE..
+........
+#SCRAMBLED
+IREAESGN
+.I.E.B..
+.E.GEHUN
+.K...T..
+.L...EIN
+.L......
+.TRAOI..
+........
+#END
+
+#CROSSWORD 223
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CHRYSLER
+A.A..E..
+R.S..SAU
+A.I..E..
+C.E..NIE
+A.R.....
+SITTEN..
+........
+#SCRAMBLED
+EHAECECI
+S.A..E..
+R.A..SRU
+R.E..L..
+T.E..NRY
+A.A.....
+SISTNI..
+........
+#END
+
+#CROSSWORD 224
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SEPARAT.
+E.A..P..
+KENN.P..
+..T..E..
+..H..TAL
+..E..I..
+..RASTER
+........
+#SCRAMBLED
+ERIPTAR.
+H.T..P..
+KNNS.S..
+..A..R..
+..P..EAL
+..E..A..
+..TAETEE
+........
+#END
+
+#CROSSWORD 225
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WANDELN.
+I..U.I..
+D..TUCH.
+E..Z.H..
+R..E.TUN
+...N.E..
+...D.NEU
+........
+#SCRAMBLED
+ENNHUDR.
+I..D.E..
+N..EUTN.
+E..Z.H..
+C..A.TUL
+...D.E..
+...N.IWU
+........
+#END
+
+#CROSSWORD 226
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BASIEREN
+I..N..I.
+S..FEHL.
+L..E..I.
+A..ROUGE
+N..N....
+GEZOGEN.
+........
+#SCRAMBLED
+GENFEAOS
+I..R..H.
+S..IENL.
+E..U..O.
+A..BIRGE
+N..N....
+GEZLIEN.
+........
+#END
+
+#CROSSWORD 227
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERSCHUF.
+.E..I...
+.LEONIE.
+.A..F...
+.TENOR..
+.I..R...
+.V..TORI
+........
+#SCRAMBLED
+ERSCEUR.
+.T..E...
+.LINNIA.
+.R..F...
+.ETIOR..
+.I..V...
+.H..EOFO
+........
+#END
+
+#CROSSWORD 228
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABWEISEN
+.E..B..E
+.REIM..B
+.E.....E
+.DUNG..N
+.E.....A
+.NASCHEN
+........
+#SCRAMBLED
+ABIENNGI
+.S..B..E
+.REDM..E
+.B.....N
+.EUNE..W
+.E.....A
+.NASCEHE
+........
+#END
+
+#CROSSWORD 229
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VATIKAN.
+.M.N.U..
+.T.AIDA.
+.L.K.I..
+.I.T.EKG
+.C.I.N..
+.H.VIZE.
+........
+#SCRAMBLED
+IIEKKTN.
+.M.Z.U..
+.T.VKLT.
+.D.N.A..
+.I.V.AAG
+.C.I.N..
+.H.AIEI.
+........
+#END
+
+#CROSSWORD 230
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZENTRALE
+.N.I..O.
+.K.TURM.
+.E.T..B.
+.LIEF.A.
+......R.
+......D.
+........
+#SCRAMBLED
+ZLNOTAER
+.T.L..E.
+.B.RUKM.
+.E.T..N.
+.IFIR.E.
+......A.
+......D.
+........
+#END
+
+#CROSSWORD 231
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PFIRSICH
+O.N.E..Y
+N.A.PIEP
+T...A..N
+IMPORT.O
+A...A..S
+COYOTE.E
+........
+#SCRAMBLED
+PFTOSIPH
+E.N.P..Y
+N.M.RITP
+E...A..R
+CAYONI.T
+A...A..S
+EOIOCE.O
+........
+#END
+
+#CROSSWORD 232
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARLENE.
+A.A.R...
+G.DONNER
+E...A...
+R...NAHM
+....N...
+....TIER
+........
+#SCRAMBLED
+MRRLNNG.
+A.E.N...
+N.AOANER
+D...H...
+R...EAAM
+....E...
+....TIER
+........
+#END
+
+#CROSSWORD 233
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TROMPETE
+E.R.E.A.
+E.TYP.T.
+....S.J.
+....IPAD
+......N.
+......A.
+........
+#SCRAMBLED
+TMTPAYOR
+E.R.E.T.
+P.TED.E.
+....A.E.
+....IPAJ
+......S.
+......N.
+........
+#END
+
+#CROSSWORD 234
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WESHALB.
+E..I.A..
+R..N.NIE
+T..W.D..
+LUPE.E..
+O..I....
+S..SCHAM
+........
+#SCRAMBLED
+SEDHATB.
+E..R.A..
+O..W.III
+E..L.S..
+LUNE.E..
+W..P....
+H..SCANM
+........
+#END
+
+#CROSSWORD 235
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+REIZEND.
+A..W..R.
+U..INTIM
+C..E..T.
+HAUBE.T.
+E..E....
+R..LINN.
+........
+#SCRAMBLED
+ZERMWNR.
+I..E..A.
+U..IIAIN
+C..E..N.
+ELTBE.T.
+T..E....
+R..HDUN.
+........
+#END
+
+#CROSSWORD 236
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINGEBEN
+.S..C.R.
+.TREU.G.
+....A.A.
+....D.B.
+....O...
+....R...
+........
+#SCRAMBLED
+EGNRBRUB
+.E..C.E.
+.RSNT.I.
+....A.A.
+....E.G.
+....O...
+....D...
+........
+#END
+
+#CROSSWORD 237
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEGEGNEN
+U..R.E.A
+BERG.U.H
+E..E.E.R
+N..H.RAU
+...E...N
+...NEO.G
+........
+#SCRAMBLED
+BEGHRGEN
+N..G.R.A
+BUEG.U.R
+N..O.N.E
+N..R.EAU
+...E...E
+...EEH.E
+........
+#END
+
+#CROSSWORD 238
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERLERNEN
+R..N..L.
+SIEG..I.
+C..E..S.
+H..REGEL
+U.......
+FAUL....
+........
+#SCRAMBLED
+ERILRIRN
+R..N..L.
+EHSE..F.
+C..L..E.
+S..EGGNE
+U.......
+EUAL....
+........
+#END
+
+#CROSSWORD 239
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KONFLIKT
+L..A..R.
+I..COCA.
+M..K..N.
+A..EXAKT
+...L....
+...NETZ.
+........
+#SCRAMBLED
+ZOKTKIKO
+A..A..R.
+I..LTNC.
+M..L..F.
+A..NXAKT
+...L....
+...NEEC.
+........
+#END
+
+#CROSSWORD 240
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FORSCHEN
+.S.O..K.
+.ANLASS.
+.K.C..T.
+.A.HINAB
+......S.
+......E.
+........
+#SCRAMBLED
+COAENHEN
+.A.B..K.
+.SNLSFA.
+.K.S..S.
+.A.HITRO
+......S.
+......C.
+........
+#END
+
+#CROSSWORD 241
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WICHSEN.
+.V.I..U.
+.ODER.D.
+...R..E.
+...MAHL.
+...I....
+...THETA
+........
+#SCRAMBLED
+HRIHTSN.
+.E.E..C.
+.OIAI.R.
+...U..E.
+...MHWL.
+...A....
+...DTDVE
+........
+#END
+
+#CROSSWORD 242
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEIFALL.
+.H.E..E.
+.REIM.U.
+.L.N..C.
+.I.DICHT
+.C.E..T.
+.HIN..E.
+........
+#SCRAMBLED
+BUHELLI.
+.H.E..I.
+.RFEM.E.
+.C.L..N.
+.C.IIIHT
+.N.E..T.
+.CAD..E.
+........
+#END
+
+#CROSSWORD 243
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLARTEXT
+.A.I....
+.D.EBAY.
+.E.G....
+.NIETEN.
+...L....
+...NAHM.
+........
+#SCRAMBLED
+KAERNEET
+.L.X....
+.D.TBEH.
+.A.G....
+.NAITAN.
+...L....
+...IEMY.
+........
+#END
+
+#CROSSWORD 244
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEHNTEL.
+A.I.A.O.
+N.N.V.G.
+G.F.E.I.
+E.OHR.S.
+..R.N.C.
+..T.ECHT
+........
+#SCRAMBLED
+ZHANTIH.
+N.I.A.O.
+R.N.E.G.
+G.F.E.E.
+L.COR.S.
+..N.V.E.
+..T.ECHT
+........
+#END
+
+#CROSSWORD 245
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERZIEHEN
+.A.N..I.
+.T.DIRNE
+.E.E..H.
+.NOMADEN
+......I.
+......T.
+........
+#SCRAMBLED
+EMENNHEE
+.A.T..I.
+.N.REEDO
+.I.N..I.
+.NREADIH
+......Z.
+......T.
+........
+#END
+
+#CROSSWORD 246
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINTRITT
+.L.U.R..
+.O.NEID.
+.N.T.N..
+.ADE.A..
+........
+........
+........
+#SCRAMBLED
+AIETEIED
+.L.N.I..
+.T.NTUN.
+.R.A.O..
+.DRN.T..
+........
+........
+........
+#END
+
+#CROSSWORD 247
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FOLTERN.
+R..E.A..
+E..X.SRI
+U..A.E..
+DONNERN.
+E..E.E..
+N..REIN.
+........
+#SCRAMBLED
+RTLEENE.
+R..E.U..
+N..O.SOA
+F..I.X..
+NRANERN.
+E..N.D..
+E..REIE.
+........
+#END
+
+#CROSSWORD 248
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MITGEBEN
+A.O.I.X.
+T.L.LEAR
+E.L.I.K.
+R.WOG.T.
+I.U.....
+E.TURNEN
+........
+#SCRAMBLED
+AITLEBRL
+M.O.I.U.
+I.E.GNRT
+T.L.K.I.
+R.WOG.N.
+N.X.....
+E.EUATEE
+........
+#END
+
+#CROSSWORD 249
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEISTERN
+E..C.I..
+R..HUNDE
+A..W.F..
+U..I.ABT
+B..M.L..
+T..M.LUX
+........
+#SCRAMBLED
+NLIITRRC
+B..T.B..
+A..HGNDE
+A..W.F..
+U..E.MET
+U..S.I..
+U..M.LEX
+........
+#END
+
+#CROSSWORD 250
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABTRETEN
+.I..N..I
+.SATZ..C
+....Y..H
+....MONT
+.......I
+.......G
+........
+#SCRAMBLED
+STNEORHB
+.I..Y..I
+.ANTM..A
+....C..T
+....ZTNE
+.......I
+.......G
+........
+#END
+
+#CROSSWORD 251
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOSMETIK
+O.K..Y.G
+N.A..P.B
+Z.L.....
+E.PUDEL.
+R.......
+NACHT...
+........
+#SCRAMBLED
+YTSURKTP
+A.E..C.G
+O.A..P.B
+Z.L.....
+E.NODKL.
+E.......
+NIMHK...
+........
+#END
+
+#CROSSWORD 252
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SORGSAM.
+.M.E..A.
+.ANZEIGE
+...O..I.
+...GALEN
+...E....
+...NIMMT
+........
+#SCRAMBLED
+NNLGSAM.
+.E.G..A.
+.MMZEIEO
+...O..I.
+...GNERI
+...E....
+...AASMT
+........
+#END
+
+#CROSSWORD 253
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUSREDEN
+B.P.H..A
+G.ESRA.T
+E.E.E..A
+H.R.NULL
+E......I
+NACH...A
+........
+#SCRAMBLED
+AUNPEUEG
+B.E.E..S
+S.EAEA.D
+H.N.E..A
+R.R.TRLI
+H......L
+NACH...A
+........
+#END
+
+#CROSSWORD 254
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GULLIVER
+.S.A..L.
+.CDS..E.
+.H.A..N.
+.INGE.D.
+...N....
+...EURO.
+........
+#SCRAMBLED
+GUSNSVIL
+.E.A..R.
+.NEI..D.
+.U.A..R.
+.DCGE.L.
+...L....
+...EHNO.
+........
+#END
+
+#CROSSWORD 255
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PAARMAL.
+I.M.A...
+L.INNERN
+A...G...
+TURBO...
+U.......
+STALKEN.
+........
+#SCRAMBLED
+RAANGAL.
+I.T.A...
+E.UTEBRM
+A...L...
+NUROI...
+A.......
+SNPLNMK.
+........
+#END
+
+#CROSSWORD 256
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TROSTLOS
+A.R..E.C
+LOGO.G.H
+O.E..E.M
+NULLEN.I
+.......S
+.......S
+........
+#SCRAMBLED
+TREANROS
+I.S..E.C
+OLMS.N.S
+O.E..G.H
+LULLEO.G
+.......T
+.......O
+........
+#END
+
+#CROSSWORD 257
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WALDEMAR
+U..E.E.A
+ROHR.T.K
+D..B.H.E
+E..Y.OFT
+.....D.E
+.....EIN
+........
+#SCRAMBLED
+RHMAYEEW
+U..E.E.K
+RLDR.O.A
+D..B.H.F
+T..I.DET
+.....A.O
+.....EEN
+........
+#END
+
+#CROSSWORD 258
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FESTUNG.
+A.E.R.R.
+U.HOSPIZ
+S.E.A.P.
+TUN.C.S.
+....H...
+....EULE
+........
+#SCRAMBLED
+FESGUHT.
+A.P.R.R.
+I.ENSEUZ
+S.L.S.P.
+THN.O.E.
+....C...
+....AUUE
+........
+#END
+
+#CROSSWORD 259
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHAFOTT
+I..U.T..
+E..TITEL
+B..O.E..
+Z..RAR..
+I..E....
+G..NEFFE
+........
+#SCRAMBLED
+TUHLTOEE
+A..C.F..
+E..FITEI
+F..B.T..
+S..RAZ..
+R..E....
+N..GTEOI
+........
+#END
+
+#CROSSWORD 260
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANNAHME.
+.E..E...
+.P..RICA
+.A..M...
+.LIBANON
+....N...
+....NIKE
+........
+#SCRAMBLED
+ANNAKHE.
+.E..N...
+.E..NMBM
+.P..A...
+.OCIAREN
+....A...
+....NIIL
+........
+#END
+
+#CROSSWORD 261
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PROZESS.
+.E..I...
+.I..NERZ
+.Z..T...
+.B..OST.
+.A..P...
+.ROLF...
+........
+#SCRAMBLED
+FROTZPS.
+.T..B...
+.I..ELRZ
+.S..E...
+.N..SIO.
+.O..Z...
+.RAEP...
+........
+#END
+
+#CROSSWORD 262
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KONZERN.
+O.A..E..
+DICH.K..
+E.K..L..
+X.T..ABC
+.....M..
+.....ENG
+........
+#SCRAMBLED
+EZDERON.
+I.A..E..
+OBMH.T..
+E.K..A..
+X.C..LKK
+.....N..
+.....CNG
+........
+#END
+
+#CROSSWORD 263
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FRAGEREI
+O.N.T.R.
+LAG.H.L.
+I.E.I.E.
+E.BIS.B.
+..O.C.E.
+..T.HING
+........
+#SCRAMBLED
+FRLGENEI
+I.R.A.G.
+NOA.E.L.
+H.H.T.E.
+E.IIE.B.
+..O.C.S.
+..G.BITR
+........
+#END
+
+#CROSSWORD 264
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPEICHER
+.I..O.R.
+.LEER.S.
+.L..I.T.
+.ELAN.M.
+....N.A.
+....EULE
+........
+#SCRAMBLED
+TPEICEEA
+.S..I.M.
+.LEHE.L.
+.E..I.N.
+.ELRA.R.
+....S.N.
+....RULO
+........
+#END
+
+#CROSSWORD 265
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PARKETT.
+.N..I.U.
+.G..NORD
+.E..L.N.
+.HERA.I.
+.E..U.E.
+.N..FERN
+........
+#SCRAMBLED
+PDAKEEO.
+.E..I.R.
+.N..NERN
+.F..L.T.
+.AURR.H.
+.E..U.N.
+.T..EGIN
+........
+#END
+
+#CROSSWORD 266
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SAMMLER.
+.N.A..E.
+.TURNEN.
+.W.K..A.
+.O.OBHUT
+.R....L.
+.TURM.T.
+........
+#SCRAMBLED
+SATMKRT.
+.H.L..E.
+.RAENEN.
+.W.R..L.
+.U.NROUO
+.B....T.
+.MUMT.A.
+........
+#END
+
+#CROSSWORD 267
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NEBENBEI
+.L.S..R.
+.FASS.W.
+.E.E..I.
+.N.X..N.
+........
+........
+........
+#SCRAMBLED
+SEBERIXE
+.L.N..B.
+.NASS.W.
+.N.E..N.
+.F.E..I.
+........
+........
+........
+#END
+
+#CROSSWORD 268
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PROSTATA
+.A.O.C.N
+.STROH.K
+.E.G.T.U
+.N.L.ZEN
+...O.I.F
+...SOG.T
+........
+#SCRAMBLED
+PROETCSA
+.O.K.A.N
+.STOOH.T
+.L.N.T.A
+.R.F.ZET
+...O.I.N
+...SUG.G
+........
+#END
+
+#CROSSWORD 269
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BURSCHE.
+U..P..R.
+R..ROCH.
+M..A..O.
+ARSCH.B.
+...H..E.
+...EGON.
+........
+#SCRAMBLED
+OEPSCMS.
+U..R..N.
+R..CERA.
+H..A..O.
+HRBGH.R.
+...H..E.
+...CBOU.
+........
+#END
+
+#CROSSWORD 270
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESUNGEN
+E..P.A.A
+R..GIB.R
+T..R...K
+R..AMT.O
+U..D...S
+D..EIS.E
+........
+#SCRAMBLED
+RMPSSGBG
+E..U.A.A
+G..NIE.R
+E..N...T
+O..AKT.S
+U..D...R
+D..EIR.E
+........
+#END
+
+#CROSSWORD 271
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WILHELM.
+A..E..O.
+N..RITT.
+N..U..T.
+E..MEYER
+........
+........
+........
+#SCRAMBLED
+WILRONL.
+E..R..E.
+N..EUTT.
+E..M..T.
+I..MHYEA
+........
+........
+........
+#END
+
+#CROSSWORD 272
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABDRUCK.
+.E.E..R.
+.V.GENAU
+.O.I..T.
+.RIEF.Z.
+......E.
+......R.
+........
+#SCRAMBLED
+RIVFURC.
+.G.E..E.
+.D.IRNAE
+.O.B..T.
+.EAEU.Z.
+......K.
+......R.
+........
+#END
+
+#CROSSWORD 273
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFRUFEN
+U..U..I.
+SECHS.N.
+W..E..T.
+ASYL..R.
+H..O..A.
+LIEST.T.
+........
+#SCRAMBLED
+ALEFUALN
+T..U..H.
+FSCIS.I.
+U..E..T.
+WSYE..R.
+U..O..A.
+RNEST.H.
+........
+#END
+
+#CROSSWORD 274
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEACHTET
+E..H.R..
+HERA.O..
+E..P.C..
+NULL.K..
+...I.E..
+...N.NEU
+........
+#SCRAMBLED
+EEONHTRN
+K..G.U..
+AAEU.H..
+E..P.C..
+EELL.E..
+...I.H..
+...N.TCR
+........
+#END
+
+#CROSSWORD 275
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SYBILLE.
+.O..U.R.
+.U..I.B.
+.T..G.S.
+.U..IKEA
+.B......
+.EGAL...
+........
+#SCRAMBLED
+LEBILYE.
+.I..U.R.
+.B..U.S.
+.T..O.S.
+.G..GAEK
+.B......
+.IUAL...
+........
+#END
+
+#CROSSWORD 276
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LEGENDE.
+O.L..A..
+S.ATEM..
+E.U..P..
+N.B..F..
+..E..E..
+..N..NIE
+........
+#SCRAMBLED
+MGEEFBE.
+O.L..S..
+A.NNDL..
+E.I..E..
+E.A..N..
+..E..U..
+..P..NET
+........
+#END
+
+#CROSSWORD 277
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABGEHAKT
+U.E..R.R
+FINK.S.E
+T.E..E.F
+RASTEN.F
+A.E.....
+G.NAGELN
+........
+#SCRAMBLED
+AEGEIGKS
+R.A..A.R
+FEEK.T.U
+E.H..E.A
+RASTBN.E
+N.E.....
+T.NFFNLG
+........
+#END
+
+#CROSSWORD 278
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLEIDER.
+.E..I.E.
+.TAGS.V.
+.Z..K.O.
+.TIMO.L.
+......T.
+......E.
+........
+#SCRAMBLED
+KELIRTK.
+.S..I.T.
+.EOLE.V.
+.A..M.O.
+.DTEE.Z.
+......G.
+......I.
+........
+#END
+
+#CROSSWORD 279
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ENTLANG.
+.A..N.E.
+.S..TUCH
+.C..E.K.
+.H..NEO.
+.E..N...
+.N..ELFE
+........
+#SCRAMBLED
+NNTLKOH.
+.A..L.E.
+.N..THCU
+.C..S.A.
+.F..NEE.
+.G..N...
+.E..EENE
+........
+#END
+
+#CROSSWORD 280
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERNEUERN
+.A.T.I..
+.D.A.NEU
+...G.S..
+...ELAN.
+.....T..
+.....ZDF
+........
+#SCRAMBLED
+ERNEUENN
+.A.F.R..
+.D.D.GAZ
+...U.N..
+...ELAE.
+.....S..
+.....TIT
+........
+#END
+
+#CROSSWORD 281
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VITAMIN.
+.C..I...
+.HEILIG.
+....D...
+....EBAY
+....R...
+....NATO
+........
+#SCRAMBLED
+EIAHMTN.
+.Y..I...
+.AVILAG.
+....R...
+....EDNC
+....I...
+....ITBO
+........
+#END
+
+#CROSSWORD 282
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEWIRBT.
+.M..I...
+.P..CHOR
+.F..H...
+.ABITUR.
+.N..I...
+.GINGE..
+........
+#SCRAMBLED
+IHWFRBR.
+.R..M...
+.P..CNTO
+.I..E...
+.TGIBAN.
+.H..U...
+.IIBGE..
+........
+#END
+
+#CROSSWORD 283
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TRAMPELN
+E..A.N..
+L..G.TYP
+E..I.L..
+F..ELEND
+O....I..
+NEE..N..
+........
+#SCRAMBLED
+LTAMPEGP
+N..A.N..
+D..R.LNL
+I..N.L..
+E..EIFYE
+O....E..
+EET..N..
+........
+#END
+
+#CROSSWORD 284
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMURMEL
+E.A..A..
+WETT.O..
+E.R.....
+S.OBER..
+E.S.....
+NIESEN..
+........
+#SCRAMBLED
+GEENRTRL
+E.A..U..
+WSEM.B..
+N.S.....
+O.SAER..
+E.M.....
+TIEEOE..
+........
+#END
+
+#CROSSWORD 285
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ENTHOBEN
+.A..M..I
+.HUREN.C
+.E..L..H
+.NIKE..T
+....T...
+....TRET
+........
+#SCRAMBLED
+HNRHKTEN
+.A..H..I
+.TBRIN.C
+.E..L..M
+.NEOE..U
+....T...
+....ETET
+........
+#END
+
+#CROSSWORD 286
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EROBERN.
+I.K..A..
+N.I..MUH
+W.N..B..
+A.A..ORT
+N.W.....
+D.ARCHIV
+........
+#SCRAMBLED
+NRNOERT.
+W.K..A..
+N.N..MBR
+U.W..H..
+C.A..VHI
+B.R.....
+D.AIAEIO
+........
+#END
+
+#CROSSWORD 287
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZIGEUNER
+U..M.I.U
+MALI.C.H
+A..N.H..
+L..ENTE.
+...N.I..
+...ZIG..
+........
+#SCRAMBLED
+UIGZNZER
+N..U.I.U
+CALI.H.E
+N..E.H..
+L..MMTE.
+...G.I..
+...IAN..
+........
+#END
+
+#CROSSWORD 288
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OMELETT.
+.U.A.A..
+.S.U.SRI
+.K...S..
+.ELM.E..
+.T......
+.EFFEKT.
+........
+#SCRAMBLED
+MUETFTS.
+.S.A.U..
+.K.A.KRT
+.M...T..
+.LFE.E..
+.E......
+.OEESLI.
+........
+#END
+
+#CROSSWORD 289
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GARDINEN
+E..E..R.
+D..GRUBE
+E..E..I.
+C..NEIN.
+K.......
+TEUFEL..
+........
+#SCRAMBLED
+EIRDINGR
+E..E..D.
+R..KAUGE
+B..E..N.
+C..EEIE.
+N.......
+NEUFTL..
+........
+#END
+
+#CROSSWORD 290
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DILEMMA.
+.N.T..N.
+.S.HELGE
+.I.I..E.
+.DASS.B.
+.E.C..O.
+.RUH..T.
+........
+#SCRAMBLED
+DIIEMTT.
+.H.S..N.
+.M.SELGI
+.S.L..A.
+.OECD.H.
+.E.B..E.
+.RUN..A.
+........
+#END
+
+#CROSSWORD 291
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPARSAM.
+.O.E.N..
+.L.GERN.
+.I.E.E..
+.T.N.GEL
+.I...E..
+.K...NIE
+........
+#SCRAMBLED
+SPAERAE.
+.N.G.N..
+.L.ERMO.
+.I.E.I..
+.S.N.NTL
+.I...E..
+.K...EGE
+........
+#END
+
+#CROSSWORD 292
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JENSEITS
+O..K..R.
+ALPEN.E.
+C..L..F.
+HAKEN.F.
+I..T..E.
+MOTTE.N.
+........
+#SCRAMBLED
+JETSNITS
+F..O..E.
+ACEPN.R.
+A..L..I.
+MLTTN.E.
+O..H..E.
+KKFEE.N.
+........
+#END
+
+#CROSSWORD 293
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MAKRELE.
+A.L..O..
+GRATIS..
+E.R..G..
+R.ORGIE.
+.....N..
+.....GIB
+........
+#SCRAMBLED
+RARMELO.
+E.L..K..
+GIAEIG..
+R.T..G..
+A.OSERN.
+.....R..
+.....GIB
+........
+#END
+
+#CROSSWORD 294
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOMPLOTT
+L..U..R.
+A..NATO.
+U..K..P.
+SEKT..F.
+U.......
+RAPPEN..
+........
+#SCRAMBLED
+OOKPSMKP
+L..A..R.
+R..AKPO.
+U..T..P.
+LFTU..E.
+U.......
+ANTTEN..
+........
+#END
+
+#CROSSWORD 295
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABZOCKEN
+.E.R.O..
+.L.GERN.
+.E.E.R..
+.GEL.U..
+.E...P..
+.N...TAT
+........
+#SCRAMBLED
+GPNZEETN
+.E.K.O..
+.L.UCRL.
+.O.E.R..
+.AET.B..
+.E...G..
+.N...RAE
+........
+#END
+
+#CROSSWORD 296
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERFAULT
+.N.I.N..
+.T.SAFT.
+.L.C.U..
+.ACH.G..
+.N.E....
+.G.ROLEX
+........
+#SCRAMBLED
+FTNVAALT
+.F.C.G..
+.L.EURS.
+.L.I.E..
+.AOT.G..
+.N.U....
+.N.RCXEH
+........
+#END
+
+#CROSSWORD 297
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RIVIERA.
+.V..U.U.
+.ORAL.S.
+....E.S.
+....N.A.
+......G.
+......E.
+........
+#SCRAMBLED
+REVLARA.
+.S..U.A.
+.VOSG.U.
+....E.I.
+....N.R.
+......I.
+......E.
+........
+#END
+
+#CROSSWORD 298
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PINKELN.
+.N.E..E.
+.D.UNFUG
+.I.L....
+.Z.ERNTE
+........
+........
+........
+#SCRAMBLED
+ERNNUGN.
+.E.K..E.
+.N.LFIUI
+.N.L....
+.Z.EPDTE
+........
+........
+........
+#END
+
+#CROSSWORD 299
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BENIMMT.
+O..N..E.
+X..SUMME
+E..A..P.
+NESS..O.
+...S....
+...ENGEN
+........
+#SCRAMBLED
+MEPISGA.
+O..E..M.
+M..OUBEX
+E..N..N.
+SENE..N.
+...S....
+...STMEN
+........
+#END
+
+#CROSSWORD 300
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHULZE.
+.I..O...
+.R..MILZ
+.C..B...
+.AURA...
+....R...
+....DEPP
+........
+#SCRAMBLED
+SCPHCZA.
+.M..R...
+.R..EZAL
+.B..E...
+.LURI...
+....U...
+....DOIP
+........
+#END
+
+#CROSSWORD 301
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELOCKT.
+E..F..O.
+S..FAHR.
+T..E..H.
+A..NEBEN
+N.....I.
+KRIPO.T.
+........
+#SCRAMBLED
+NELTHKT.
+A..F..T.
+A..EKSG.
+E..E..H.
+O..NPBEO
+N.....I.
+RRICO.F.
+........
+#END
+
+#CROSSWORD 302
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FOLGLICH
+.H..E.R.
+.O..BLAS
+....E.C.
+....NIKE
+......E.
+......R.
+........
+#SCRAMBLED
+OOEHLEER
+.H..B.N.
+.R..GLAI
+....E.C.
+....CILF
+......S.
+......K.
+........
+#END
+
+#CROSSWORD 303
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANMALEN.
+G..N..I.
+IBIZA.M.
+E..U..M.
+R..TITTE
+E..U....
+N..NOBEL
+........
+#SCRAMBLED
+MBAALEE.
+I..N..M.
+IBGTE.M.
+U..T..E.
+R..ZITNN
+E..U....
+N..AONIL
+........
+#END
+
+#CROSSWORD 304
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLAGGEN.
+.U.R..A.
+.DRAN.C.
+...U..H.
+...SAMBA
+...A..A.
+...MEHR.
+........
+#SCRAMBLED
+ANMFGEN.
+.U.H..A.
+.URMA.A.
+...A..E.
+...SABCA
+...G..L.
+...DRHR.
+........
+#END
+
+#CROSSWORD 305
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEKLAGEN
+E..A.E.O
+RENN.H.C
+A..D.O.H
+TOTE.F.M
+E....F.A
+NULL.T.L
+........
+#SCRAMBLED
+GEEOARND
+K..A.E.T
+NTNE.H.O
+A..T.L.H
+LOME.B.E
+E....F.A
+NUFC.L.L
+........
+#END
+
+#CROSSWORD 306
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PRALLEN.
+I..A..A.
+STAUB.C.
+T.....H.
+OHO...D.
+L.....E.
+ERBSE.M.
+........
+#SCRAMBLED
+ERBAITN.
+T..H..A.
+SSAUB.C.
+A.....L.
+OEO...D.
+L.....P.
+EHRLE.M.
+........
+#END
+
+#CROSSWORD 307
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZITTERN.
+W..I..A.
+ERST..H.
+C..A..R.
+KRANZ.U.
+...I..N.
+...C..G.
+........
+#SCRAMBLED
+ZIUTHRN.
+W..C..N.
+AEKT..E.
+A..S..N.
+ARCTG.R.
+...R..I.
+...I..Z.
+........
+#END
+
+#CROSSWORD 308
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RUDOLPH.
+E.U.O.A.
+GEN.S.L.
+I.K.E.L.
+E.E.NEO.
+R.L.....
+T.NACKT.
+........
+#SCRAMBLED
+EONRUEH.
+L.E.K.A.
+ORN.T.L.
+T.K.L.U.
+L.P.NEE.
+G.E.....
+S.DACOI.
+........
+#END
+
+#CROSSWORD 309
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GLAUBEN.
+A.U..V..
+L.FAXEN.
+A.F..R..
+X.IRREN.
+I.E..S..
+S.L..TYP
+........
+#SCRAMBLED
+GBIUALN.
+Y.U..R..
+E.FFEAN.
+L.S..A..
+X.ISRET.
+N.P..R..
+L.E..VAX
+........
+#END
+
+#CROSSWORD 310
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DIALEKT.
+U..A..A.
+N..URALT
+K..T....
+E..LSD..
+L..O....
+NASSAU..
+........
+#SCRAMBLED
+TIADUTU.
+L..A..A.
+N..NRTEK
+K..L....
+E..AOA..
+D..L....
+LASSSU..
+........
+#END
+
+#CROSSWORD 311
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESONNEN
+.I..O.I.
+.N..BANN
+.E..E.K.
+.NULL.A.
+......U.
+......F.
+........
+#SCRAMBLED
+OLUNNIEE
+.N..U.B.
+.B..NANN
+.I..N.K.
+.EALE.O.
+......S.
+......F.
+........
+#END
+
+#CROSSWORD 312
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KITZLIG.
+O.O.E.E.
+R.AMI.F.
+R.S.E.O.
+U.T.RALF
+P.E...G.
+T.RUF.T.
+........
+#SCRAMBLED
+TTTZLOE.
+F.I.G.R.
+S.AEI.P.
+A.F.M.O.
+U.T.OELR
+E.R...G.
+K.RUF.I.
+........
+#END
+
+#CROSSWORD 313
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+COLLIER.
+E..I..U.
+L..EINS.
+S..F..S.
+I..ENTEN
+U..R....
+S..NETT.
+........
+#SCRAMBLED
+OEELCEU.
+L..N..S.
+N..UIRR.
+S..S..E.
+I..EITEN
+N..F....
+S..ILTT.
+........
+#END
+
+#CROSSWORD 314
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DISTRIKT
+.D..U.R.
+.E..DEIN
+.E..O.E.
+.N..LAGE
+....P.E.
+....HIN.
+........
+#SCRAMBLED
+DIETRLKT
+.G..R.N.
+.D..DEIN
+.E..E.I.
+.U..HASP
+....E.E.
+....OIN.
+........
+#END
+
+#CROSSWORD 315
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFRUFEN
+U..O.E..
+G..L.IHR
+U..E.E..
+S..X.ROH
+T.......
+AUKTION.
+........
+#SCRAMBLED
+FEAOLKUH
+E..A.E..
+U..U.HNR
+O..E.T..
+T..S.RRI
+F.......
+OUNUIGX.
+........
+#END
+
+#CROSSWORD 316
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JOACHIM.
+A.B.O.A.
+C.R.BENZ
+H.E...U.
+T.IRANER
+..S...L.
+..ERHALT
+........
+#SCRAMBLED
+JTHCAIO.
+A.I.O.M.
+R.E.AHNZ
+N.E...T.
+E.CRALER
+..S...L.
+..RUABHB
+........
+#END
+
+#CROSSWORD 317
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KARRIERE
+.L.A..E.
+.GAUL.V.
+.E.C..O.
+.NAHM.L.
+...E..T.
+...NEBEL
+........
+#SCRAMBLED
+KARRIAHM
+.A.E..E.
+.LLLG.V.
+.E.C..U.
+.NETA.N.
+...R..B.
+...LEEEO
+........
+#END
+
+#CROSSWORD 318
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WIRKSAM.
+.N.I.L..
+.T.S.BUB
+.R.T.A..
+.I.ERNST
+.G...E..
+.ELVIRA.
+........
+#SCRAMBLED
+UIIRSTM.
+.W.I.L..
+.T.L.EER
+.S.B.B..
+.R.NSTAA
+.K...E..
+.NRVIGA.
+........
+#END
+
+#CROSSWORD 319
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERSETZEN
+I.E.R.U.
+L.R.OSLO
+E.I.T.E.
+NIE.Z.N.
+....E...
+....NAHM
+........
+#SCRAMBLED
+UREEEZTS
+N.E.Z.L.
+T.R.RNEO
+S.I.L.E.
+NIH.M.O.
+....E...
+....NAEI
+........
+#END
+
+#CROSSWORD 320
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TUNESIEN
+.S..T.M.
+.C..E.P.
+.H..C.O.
+.I..HERA
+....E...
+....REN.
+........
+#SCRAMBLED
+CUTAESEN
+.S..E.M.
+.N..E.I.
+.H..R.N.
+.I..HECO
+....E...
+....RTP.
+........
+#END
+
+#CROSSWORD 321
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SEITENS.
+A..O.O..
+U..M.RAR
+E..A.F..
+R..TROPF
+...E.L..
+...NIKE.
+........
+#SCRAMBLED
+EOOTRKT.
+A..E.S..
+P..M.EAS
+E..R.N..
+O..RRIFF
+...A.L..
+...INUE.
+........
+#END
+
+#CROSSWORD 322
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OLDTIMER
+.O.R..R.
+.SAAT.O.
+.G.U..B.
+.I.REDE.
+.N.I..R.
+.GOGH.N.
+........
+#SCRAMBLED
+ORLTEAMR
+.O.B..N.
+.GRDE.A.
+.G.U..I.
+.I.RTDE.
+.N.I..G.
+.SORH.O.
+........
+#END
+
+#CROSSWORD 323
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEWERFEN
+.R..A..I
+.LAUS..A
+.E..S..G
+.GEBET.A
+.E.....R
+.NOBEL.A
+........
+#SCRAMBLED
+BOUIWFSA
+.R..E..E
+.LSNG..A
+.E..A..G
+.EERNE.A
+.B.....R
+.TEBEL.A
+........
+#END
+
+#CROSSWORD 324
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+METHADON
+.R.I.U..
+.R.N.KLO
+.E.D.A..
+.G.I.TOT
+.E......
+.NAHRUNG
+........
+#SCRAMBLED
+MTGRANHI
+.R.I.L..
+.R.G.TUO
+.K.D.A..
+.O.N.ENT
+.D......
+.EAOHUNE
+........
+#END
+
+#CROSSWORD 325
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERZEHR.
+.I.U.I..
+.T.T.EKG
+.E.U.R..
+.L.NAHEN
+.....I..
+.....NUR
+........
+#SCRAMBLED
+KERUTUE.
+.I.H.R..
+.I.G.RVH
+.N.U.R..
+.A.NLIEE
+.....T..
+.....NZE
+........
+#END
+
+#CROSSWORD 326
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MITGEBEN
+.N.E..N.
+.PALAST.
+.U.A..L.
+.T.DERER
+...E..I.
+...NENN.
+........
+#SCRAMBLED
+ERTGAUAS
+.B.E..N.
+.PLMENA.
+.N.I..I.
+.T.TNEER
+...D..L.
+...NEEN.
+........
+#END
+
+#CROSSWORD 327
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DURCHAUS
+U..A..D.
+R..SISSI
+C..S..S.
+HONIG.R.
+...U....
+...SEHEN
+........
+#SCRAMBLED
+CURAHSUD
+U..S..D.
+I..SHISN
+R..E..S.
+SOGIS.A.
+...U....
+...REHCN
+........
+#END
+
+#CROSSWORD 328
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GARNISON
+.N.I.I..
+.K.E.GIB
+.A.T.M..
+.M.E.UNI
+.....N..
+.....DEM
+........
+#SCRAMBLED
+SIREINKU
+.N.G.M..
+.T.A.GNB
+.M.I.M..
+.O.I.ENI
+.....N..
+.....DEA
+........
+#END
+
+#CROSSWORD 329
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEPPELIN
+W.H..A..
+ELAN.U..
+I.L.....
+MAAT....
+A.N.....
+LEXIKON.
+........
+#SCRAMBLED
+NEPLLZIL
+N.H..A..
+NNTU.E..
+E.P.....
+OALA....
+A.I.....
+WMXIKEA.
+........
+#END
+
+#CROSSWORD 330
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VOREILIG
+.M.R.O..
+.A.H.MUH
+.H.O.B..
+.ALLTAG.
+...E.R..
+...N.DTV
+........
+#SCRAMBLED
+OTOERLIG
+.H.A.R..
+.I.H.AMV
+.H.O.B..
+.LDVUMG.
+...E.R..
+...N.ATL
+........
+#END
+
+#CROSSWORD 331
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WIKINGER
+.H.N.E..
+.N.F.MUH
+...E.O..
+...RECHT
+...N.H..
+...O.TOR
+........
+#SCRAMBLED
+WNKHEGEN
+.N.H.H..
+.C.F.MUR
+...T.R..
+...REEOI
+...T.H..
+...I.NOO
+........
+#END
+
+#CROSSWORD 332
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ATTENTAT
+D..I..N.
+R..NAHT.
+I..E..I.
+ABEND.K.
+........
+........
+........
+#SCRAMBLED
+NNAETAIE
+I..A..D.
+R..NNDT.
+I..T..T.
+HBETA.K.
+........
+........
+........
+#END
+
+#CROSSWORD 333
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GRENZEN.
+.O..E.O.
+.D..RABE
+.I..F.E.
+.N..A.L.
+....L...
+....LIRA
+........
+#SCRAMBLED
+GRONLAE.
+.O..N.L.
+.D..IBIE
+.R..E.F.
+.N..E.L.
+....Z...
+....AERA
+........
+#END
+
+#CROSSWORD 334
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEGIERDE
+.N..T..R
+.G..HOPP
+.E..I..I
+.LENK..C
+.......H
+.......T
+........
+#SCRAMBLED
+IECEGKRI
+.N..T..B
+.R..HOPP
+.D..G..E
+.HENT..E
+.......I
+.......L
+........
+#END
+
+#CROSSWORD 335
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LAMBERT.
+.B..S.R.
+.HASS.A.
+.O....U.
+.LEIM.M.
+.E......
+.NOCH...
+........
+#SCRAMBLED
+HESSOLT.
+.M..L.R.
+.MUBB.A.
+.N....A.
+.REOA.E.
+.H......
+.IMCS...
+........
+#END
+
+#CROSSWORD 336
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SEKUNDE.
+T..D..M.
+O..SUPPE
+L..S..O.
+ZWAR..R.
+........
+........
+........
+#SCRAMBLED
+LSKAUUE.
+P..D..M.
+E..SPSWO
+D..R..O.
+ENRT..Z.
+........
+........
+........
+#END
+
+#CROSSWORD 337
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEGRABEN
+A..U.E.A
+IPAD.R.T
+U..O.I.U
+STIL.C.R
+...P.H..
+...H.TAL
+........
+#SCRAMBLED
+TETABLUN
+R..I.E.A
+SPAD.R.G
+A..I.L.U
+IOET.C.U
+...P.H..
+...H.GRA
+........
+#END
+
+#CROSSWORD 338
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HIERBEI.
+.N..E.N.
+.DVDS.D.
+.E..O.E.
+.MOOR.X.
+....G...
+....TRAB
+........
+#SCRAMBLED
+DIEMRRI.
+.O..E.N.
+.TDDB.B.
+.E..N.E.
+.EOOG.X.
+....V...
+....SHAR
+........
+#END
+
+#CROSSWORD 339
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MICHAIL.
+D.L..B..
+RIEF.I..
+..M..Z..
+..E..ADE
+..N.....
+..SALSA.
+........
+#SCRAMBLED
+MIANHIR.
+L.D..D..
+BCIF.E..
+..M..A..
+..E..SSE
+..Z.....
+..ALILA.
+........
+#END
+
+#CROSSWORD 340
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BOSHEIT.
+.S.I..O.
+.TRET.L.
+...R..S.
+...ACHT.
+...U..O.
+...SARI.
+........
+#SCRAMBLED
+SOCHUOT.
+.E.I..I.
+.ORAT.L.
+...R..T.
+...SSHB.
+...T..A.
+...RESI.
+........
+#END
+
+#CROSSWORD 341
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STELLEN.
+C.I..R..
+H.N..RAD
+W.H..E..
+I.AUSGAB
+M.L..E..
+M.TRINK.
+........
+#SCRAMBLED
+KERLCEN.
+N.E..L..
+U.N..RAE
+G.H..D..
+I.AHSIAB
+M.L..W..
+M.TRITS.
+........
+#END
+
+#CROSSWORD 342
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FRACHTER
+.A..U..I
+.K..REIS
+.E..E..O
+.TRANK.T
+.E.....T
+.NATO..O
+........
+#SCRAMBLED
+AEAOETER
+.A..T..I
+.T..UCIT
+.E..E..H
+.RRFNT.N
+.R.....K
+.SAKO..O
+........
+#END
+
+#CROSSWORD 343
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DREIZACK
+.E..O.O.
+.N..NUR.
+.T..E.S.
+.E..NEO.
+........
+........
+........
+#SCRAMBLED
+DNEKZEAT
+.E..O.O.
+.S..EUR.
+.O..C.R.
+.N..EIN.
+........
+........
+........
+#END
+
+#CROSSWORD 344
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PIZZERIA
+.N..T..R
+.A..ACHT
+.K..G..E
+.T..EBER
+.I.....I
+.VIREN.E
+........
+#SCRAMBLED
+TREZEIEN
+.N..A..R
+.R..AIPT
+.K..I..A
+.G..EBHE
+.I.....T
+.VERZC.I
+........
+#END
+
+#CROSSWORD 345
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHWEFEL
+.R..V.I.
+.EBBE.N.
+.M..R.E.
+.ENTERN.
+....S...
+....TOR.
+........
+#SCRAMBLED
+TFBBTCEL
+.E..V.E.
+.EWHR.N.
+.M..I.E.
+.RNSSRN.
+....E...
+....EOR.
+........
+#END
+
+#CROSSWORD 346
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ASPHALT.
+R.U..A..
+INMITTEN
+E.P..T..
+R.ENDEN.
+........
+........
+........
+#SCRAMBLED
+AESHANT.
+E.N..N..
+INMTTELR
+P.P..R..
+U.ATEID.
+........
+........
+........
+#END
+
+#CROSSWORD 347
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GETAUFT.
+E..R..A.
+P..TAFF.
+U..I..E.
+MENGE.L.
+P.......
+TARNEN..
+........
+#SCRAMBLED
+AETGUET.
+I..R..R.
+P..TEGF.
+U..N..E.
+MFFAL.N.
+P.......
+TAEEAN..
+........
+#END
+
+#CROSSWORD 348
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERMONT.
+.R.O..O.
+.GARN.M.
+.E.G..A.
+.BAI..T.
+.E.G..E.
+.NIEREN.
+........
+#SCRAMBLED
+GERNBAT.
+.N.E..O.
+.OEAN.M.
+.E.O..M.
+.TII..G.
+.E.G..E.
+.VRRRAN.
+........
+#END
+
+#CROSSWORD 349
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERWEGEN
+.R..R..E
+.S..SARG
+.T..T..E
+.ETWA..R
+.N..C...
+.SECHST.
+........
+#SCRAMBLED
+GEHSNGES
+.R..E..R
+.W..SARV
+.N..T..E
+.TETR..R
+.E..C...
+.ETCSAW.
+........
+#END
+
+#CROSSWORD 350
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LESBISCH
+E..E.T..
+HAAR.A..
+M..U.U..
+A..FABER
+N....I..
+N....GAR
+........
+#SCRAMBLED
+TLSFISHA
+E..R.R..
+BEUN.G..
+M..A.U..
+A..BEAEA
+N....I..
+C....AHR
+........
+#END
+
+#CROSSWORD 351
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LEXIKON.
+.M.N..O.
+.P.PLUMP
+.F.U..A.
+.ASTRID.
+.N....E.
+.DIRK.N.
+........
+#SCRAMBLED
+RIXPKFD.
+.I.N..O.
+.E.PIUSP
+.O.R..K.
+.AMTLMN.
+.A....E.
+.NLUD.N.
+........
+#END
+
+#CROSSWORD 352
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LOCKERN.
+.H.L.A..
+.OPOSSUM
+...T.C..
+...ZAHM.
+........
+........
+........
+#SCRAMBLED
+TCZPRUO.
+.H.K.L..
+.OLSEANS
+...H.O..
+...AMCM.
+........
+........
+........
+#END
+
+#CROSSWORD 353
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANNEHMEN
+.O.I..M.
+.T.NASS.
+.A.I....
+.R.GRETE
+........
+........
+........
+#SCRAMBLED
+NOESENEM
+.E.I..A.
+.T.RNHS.
+.A.G....
+.R.NATMI
+........
+........
+........
+#END
+
+#CROSSWORD 354
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BELGRAD.
+.R..A.R.
+.NANU.U.
+.E....C.
+.SAUG.K.
+.T......
+.OPA....
+........
+#SCRAMBLED
+TUEGSAD.
+.R..U.G.
+.URNL.A.
+.P....C.
+.RAEO.K.
+.A......
+.BNA....
+........
+#END
+
+#CROSSWORD 355
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMELDET
+E.A..A..
+T.U..MAO
+U.E..I..
+E.RETTER
+........
+........
+........
+#SCRAMBLED
+TRAETIER
+A.M..D..
+L.T..UAU
+O.E..E..
+E.GEEMET
+........
+........
+........
+#END
+
+#CROSSWORD 356
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INFOLGE.
+N..L..I.
+S..YVES.
+T..M..E.
+A..PRINZ
+N.......
+ZART....
+........
+#SCRAMBLED
+INAOLST.
+Z..R..P.
+T..YVEF.
+S..R..E.
+A..NNLNZ
+I.......
+EGMI....
+........
+#END
+
+#CROSSWORD 357
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZWINGEND
+A..E..O.
+N..FAHRT
+G..F..F.
+E..ERGO.
+......L.
+......K.
+........
+#SCRAMBLED
+WFIZGELD
+A..E..O.
+T..FNHOA
+N..G..E.
+K..RRNE.
+......F.
+......G.
+........
+#END
+
+#CROSSWORD 358
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KAROTTE.
+L..R..N.
+A..TANGA
+R..E....
+O..NERZ.
+........
+........
+........
+#SCRAMBLED
+OTAEOAN.
+R..T..K.
+A..TANLG
+R..E....
+R..NERZ.
+........
+........
+........
+#END
+
+#CROSSWORD 359
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BLEICHEN
+A.H..E..
+S.ERTRAG
+T....A..
+I....BIS
+A.......
+NIEMAND.
+........
+#SCRAMBLED
+ILNIEHBN
+S.T..A..
+S.ERBREM
+C....A..
+I....GTD
+A.......
+AIEHANE.
+........
+#END
+
+#CROSSWORD 360
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DIALYSE.
+.N..O.H.
+.STEUERN
+.E..T.L.
+.L..URI.
+....B.C.
+....ECHT
+........
+#SCRAMBLED
+LOHSESE.
+.R..I.N.
+.EIEUTND
+.E..T.U.
+.R..LYH.
+....C.C.
+....LABT
+........
+#END
+
+#CROSSWORD 361
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NIEMALS.
+.N..I.T.
+.SPARSAM
+.E..E.S.
+.L..SEIL
+........
+........
+........
+#SCRAMBLED
+SSAARLI.
+.N..N.A.
+.SPMIEEM
+.I..E.S.
+.L..SELT
+........
+........
+........
+#END
+
+#CROSSWORD 362
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABMARSCH
+N.A.A.H.
+G.P.SARI
+E.P.C.I.
+H.E.HASS
+E.....T.
+NICKI.A.
+........
+#SCRAMBLED
+NBCAHACS
+I.A.A.H.
+I.A.SAPI
+H.P.C.N.
+R.H.EISS
+E.....T.
+MEAKR.G.
+........
+#END
+
+#CROSSWORD 363
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERNANNTE
+R.I..U.V
+B.ZWAR.E
+L.Z....R
+IRANER.E
+C......S
+HERRJE.T
+........
+#SCRAMBLED
+RRSAZNNE
+T.I..U.I
+R.JRVW.E
+E.Z....A
+LRNNER.E
+C......R
+HTREAE.B
+........
+#END
+
+#CROSSWORD 364
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERSTACH.
+I.O..R..
+G.N..ABT
+E.N..S..
+N.T..SAH
+..A..U..
+..GEISEL
+........
+#SCRAMBLED
+ERITARH.
+T.B..S..
+G.A..SOT
+E.C..N..
+A.U..NAN
+..S..E..
+..GEIHSL
+........
+#END
+
+#CROSSWORD 365
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KRANKEN.
+.I.E.I..
+.C.FALK.
+.H.F.I..
+.TEE.G..
+.E......
+.RAMSES.
+........
+#SCRAMBLED
+KRANKEM.
+.C.S.I..
+.H.FTLE.
+.I.F.I..
+.SGA.E..
+.E......
+.ARNEKE.
+........
+#END
+
+#CROSSWORD 366
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEFLOHEN
+E.A..U..
+N.MOHN..
+A.I..D..
+U.L..EPH
+..I.....
+..EUER..
+........
+#SCRAMBLED
+EEOPNHEO
+N.A..U..
+L.MUIN..
+A.F..R..
+U.L..IEH
+..G.....
+..EEHD..
+........
+#END
+
+#CROSSWORD 367
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHWILLT
+I.O.N..R
+C.NESS.I
+H.I.T..P
+T.GRAL.P
+....N..E
+....ZWAR
+........
+#SCRAMBLED
+NHHTIOLA
+R.I.N..R
+L.NSSR.C
+C.L.T..P
+T.PEEI.G
+....S..I
+....ZWAW
+........
+#END
+
+#CROSSWORD 368
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BETRIEB.
+.T.E.T..
+.H.DAHER
+.I.L.I..
+.K.I.KAM
+...C....
+...HELM.
+........
+#SCRAMBLED
+BETRKHI.
+.E.M.H..
+.A.DAETR
+.I.L.B..
+.I.I.KTM
+...C....
+...HELE.
+........
+#END
+
+#CROSSWORD 369
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLEIFE
+.L..L.R.
+.E..I.U.
+.M..A.S.
+.E..SATT
+.N......
+.SEITDEM
+........
+#SCRAMBLED
+SCHTEEFI
+.A..D.L.
+.A..N.U.
+.I..E.S.
+.I..ELST
+.E......
+.SMETLRM
+........
+#END
+
+#CROSSWORD 370
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEFORMT.
+.M.P.U..
+.P.AHNEN
+.F...S..
+.A...TJA
+.N...E..
+.DAUERN.
+........
+#SCRAMBLED
+FUAORPT.
+.F.G.E..
+.U.DNHNT
+.M...N..
+.A...EJA
+.S...E..
+.APEMRN.
+........
+#END
+
+#CROSSWORD 371
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEKONNT.
+.P..A.R.
+.H..C.A.
+....H.P.
+....D.P.
+....E.E.
+....MIR.
+........
+#SCRAMBLED
+RENKDPP.
+.T..N.P.
+.H..I.H.
+....A.R.
+....A.C.
+....M.E.
+....EOG.
+........
+#END
+
+#CROSSWORD 372
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLETTERN
+N.R.O..E
+A.Z.C..M
+B...H..E
+ERNST..S
+....E..I
+....RAUS
+........
+#SCRAMBLED
+KTEAREEN
+N.R.Z..T
+L.E.T..M
+B...O..R
+CHNSE..S
+....E..I
+....RAUS
+........
+#END
+
+#CROSSWORD 373
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DAVIDSON
+.R..A..O
+.O..MEIN
+.M..P..S
+.A..FIAT
+....E..O
+....R..P
+........
+#SCRAMBLED
+DOVIFRAO
+.O..I..M
+.R..MEON
+.N..P..I
+.A..DTAS
+....E..A
+....S..P
+........
+#END
+
+#CROSSWORD 374
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESELLEN
+.S.I..M.
+.SANK.P.
+...L..F.
+...ANTAT
+...U..N.
+...FAND.
+........
+#SCRAMBLED
+GEFULAEN
+.M.I..S.
+.ALSN.P.
+...S..A.
+...FNTAT
+...E..N.
+...DNLK.
+........
+#END
+
+#CROSSWORD 375
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KROKODIL
+.O..K.G.
+.B..ISIS
+.E..N.T.
+.R..AKT.
+.T..W...
+.A..AST.
+........
+#SCRAMBLED
+DWOKIKTL
+.N..K.G.
+.B..EOOT
+.T..A.I.
+.R..AKT.
+.S..R...
+.S..ASI.
+........
+#END
+
+#CROSSWORD 376
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPEICHER
+.A..D..A
+.RASCH.T
+.A.....H
+.STANK.A
+.I.....U
+.TILLY.S
+........
+#SCRAMBLED
+SPEICHIL
+.A..D..T
+.RASCH.L
+.A.....H
+.ATSRS.A
+.I.....U
+.ETNKY.A
+........
+#END
+
+#CROSSWORD 377
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BERICHT.
+A.E.H.O.
+D.H.ALT.
+E...P.E.
+R...LENK
+....I...
+....NESS
+........
+#SCRAMBLED
+BHTILCE.
+P.E.O.H.
+T.L.HER.
+N...D.E.
+A...AESK
+....I...
+....RESN
+........
+#END
+
+#CROSSWORD 378
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZULEGEN.
+.M..E...
+.B..WEIN
+.A..U...
+.UDSSR..
+....S...
+....TEER
+........
+#SCRAMBLED
+WSREUEE.
+.M..B...
+.N..AEIG
+.R..N...
+.USZSU..
+....E...
+....TLDE
+........
+#END
+
+#CROSSWORD 379
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPRITZEN
+.O.L..R.
+.KLON.W.
+.A.N..O.
+.LEAR.G.
+......E.
+......N.
+........
+#SCRAMBLED
+SNOEEZNN
+.O.O..L.
+.KGTR.I.
+.A.L..L.
+.RAER.N.
+......P.
+......W.
+........
+#END
+
+#CROSSWORD 380
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RELIQUIE
+.C.R.N.M
+.UHR.I.I
+.A.E...N
+.DANK..E
+.O.....N
+.RUSSE.Z
+........
+#SCRAMBLED
+ARKIQUIR
+.U.S.N.N
+.UHE.I.R
+.I.E...E
+.DANC..E
+.O.....N
+.ESRLM.Z
+........
+#END
+
+#CROSSWORD 381
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ARTERIE.
+N..R..C.
+G..WOCHE
+E..I..E.
+TRANK.L.
+A.....O.
+NOBEL.N.
+........
+#SCRAMBLED
+KCTEROE.
+G..L..N.
+H..WERNO
+B..I..R.
+TELCA.O.
+A.....A.
+NIEER.N.
+........
+#END
+
+#CROSSWORD 382
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINGRIFF
+R..L..I.
+NOTIZ.D.
+E..E..E.
+SIND..L.
+T..E....
+OBERHALB
+........
+#SCRAMBLED
+IDNEREFI
+N..L..L.
+TOTIO.D.
+E..S..E.
+IIRH..L.
+N..E....
+BEZRFAGB
+........
+#END
+
+#CROSSWORD 383
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOMPLOTT
+.M..E..O
+.ELCH..N
+.G..M..N
+.ALBA..E
+....N...
+....NEIN
+........
+#SCRAMBLED
+EEMHLOTN
+.N..E..O
+.NPLL..N
+.G..I..O
+.ECBA..A
+....N...
+....KMMT
+........
+#END
+
+#CROSSWORD 384
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PISTOLEN
+.R.H.O..
+.R.Y.BMW
+.E.M....
+.N.INGE.
+...A....
+...NAMEN
+........
+#SCRAMBLED
+GANTOLEY
+.A.S.R..
+.O.H.EMN
+.N.E....
+.M.IWPB.
+...R....
+...INMNE
+........
+#END
+
+#CROSSWORD 385
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEFECHT.
+.I.H..O.
+.LORE.T.
+.E.G....
+.N.ELFEN
+...I....
+...ZWECK
+........
+#SCRAMBLED
+ECZCNHT.
+.E.G..O.
+.LORW.F.
+.E.G....
+.H.IEFLE
+...I....
+...KEENT
+........
+#END
+
+#CROSSWORD 386
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DISTANZ.
+R.A.P...
+E.APPELL
+I.T.E...
+E.G.TRUG
+C.U.I...
+K.TITAN.
+........
+#SCRAMBLED
+RCSGAZN.
+R.A.L...
+E.PPPELE
+T.T.E...
+T.A.TGII
+U.A.I...
+K.UITDN.
+........
+#END
+
+#CROSSWORD 387
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESITZEN
+E.T..I..
+R.A..F..
+T.N..F..
+AUG..E..
+..E..R..
+..N..NIL
+........
+#SCRAMBLED
+LENFZRTN
+I.E..T..
+B.R..E..
+G.N..I..
+EUI..F..
+..A..T..
+..S..NEA
+........
+#END
+
+#CROSSWORD 388
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BENEDIKT
+E.A..M..
+G.RAHMEN
+R.K..E..
+I.O..RUH
+F.S..Z..
+FIEL.U..
+........
+#SCRAMBLED
+FDTMRIKG
+E.R..B..
+R.EAHMIN
+F.K..E..
+I.E..LUH
+O.A..Z..
+SEEN.U..
+........
+#END
+
+#CROSSWORD 389
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BENENNEN
+I..R..V.
+N..RUHE.
+D..E..R.
+ENTGEGEN
+...E..S.
+...NETT.
+........
+#SCRAMBLED
+RNEENNGE
+T..V..E.
+N..BUHN.
+D..T..R.
+ESTEEREI
+...E..N.
+...NNGE.
+........
+#END
+
+#CROSSWORD 390
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEWEGEND
+L..I.L.I
+AMIN.S.C
+T..H.B.H
+THEA.E.T
+...L.T..
+...T.HIN
+........
+#SCRAMBLED
+HECLHEND
+M..I.T.I
+ANHL.G.W
+S..I.I.B
+THEA.E.T
+...L.T..
+...T.BEN
+........
+#END
+
+#CROSSWORD 391
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BAHAMAS.
+.B..A...
+.L..GEL.
+.E..D...
+.B..ALBA
+.E......
+.NAGELN.
+........
+#SCRAMBLED
+LGAAMGB.
+.B..L...
+.L..ANL.
+.S..E...
+.E..ADEB
+.E......
+.AAABHN.
+........
+#END
+
+#CROSSWORD 392
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RENTIER.
+O..S..A.
+STAU..S.
+I..N..E.
+GALA..N.
+...M....
+...ILSE.
+........
+#SCRAMBLED
+AEESNAR.
+M..S..A.
+SILT..R.
+E..I..N.
+GTLA..I.
+...O....
+...UENS.
+........
+#END
+
+#CROSSWORD 393
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BLINKER.
+A..I..E.
+UMKAM.G.
+E..G..I.
+NEPAL.E.
+...R..R.
+...ACHT.
+........
+#SCRAMBLED
+AEIGNER.
+I..T..E.
+BMERM.G.
+E..N..A.
+KUACL.K.
+...A..R.
+...LPHI.
+........
+#END
+
+#CROSSWORD 394
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWEHRT.
+E..R.E..
+K..REGEL
+O..E.E..
+C..GENIE
+H..E....
+T..RASEN
+........
+#SCRAMBLED
+RLWECRT.
+E..R.E..
+K..EGEEA
+T..E.E..
+E..GEONR
+H..E....
+I..EHSGN
+........
+#END
+
+#CROSSWORD 395
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLINGEL.
+O.N.E.I.
+R.D.LOCH
+A.I.E.H.
+N.S.ROTZ
+..C.N.E.
+..H.TANZ
+........
+#SCRAMBLED
+HOINGDL.
+O.N.A.O.
+E.N.LTCK
+E.I.T.N.
+H.I.RSLZ
+..C.N.E.
+..H.ERAZ
+........
+#END
+
+#CROSSWORD 396
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VORGIBT.
+.R.A.A..
+.T.INNE.
+.E.U.A..
+.N.SELIG
+........
+........
+........
+#SCRAMBLED
+VALETBI.
+.R.I.S..
+.T.UGRO.
+.E.A.I..
+.N.GNENA
+........
+........
+........
+#END
+
+#CROSSWORD 397
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LONDONER
+.K..S..A
+.T..AKKU
+.O..K..S
+.BASAR.K
+.E.....A
+.RUH...M
+........
+#SCRAMBLED
+LONDHRNR
+.A..K..B
+.T..EKAU
+.O..A..S
+.RKEAM.K
+.S.....A
+.SOU...K
+........
+#END
+
+#CROSSWORD 398
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SALAZAR.
+.B.U..U.
+.S.GOGH.
+.A.U..I.
+.GESANG.
+.E.T....
+.N.EBEN.
+........
+#SCRAMBLED
+SANAZSR.
+.N.L..B.
+.A.GOBH.
+.N.G..U.
+.UEEATG.
+.A.I....
+.E.UGES.
+........
+#END
+
+#CROSSWORD 399
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESAGEN.
+.L..O.O.
+.F..MARX
+.E..E.B.
+.NETZ.E.
+......R.
+......T.
+........
+#SCRAMBLED
+BLSXBGN.
+.E..M.E.
+.A..EARR
+.F..E.O.
+.NETZ.O.
+......E.
+......T.
+........
+#END
+
+#CROSSWORD 400
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SAKRILEG
+C..E.O.A
+H..GAB.L
+R..I.E.L
+O..EIN.I
+T......E
+TAGAUS.R
+........
+#SCRAMBLED
+HILGOREG
+C..S.O.B
+K..RAA.L
+E..A.E.L
+I..UIN.I
+T......S
+TAEAEG.R
+........
+#END
+
+#CROSSWORD 401
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ROCHELLE
+.D.E.O.R
+.Y.I.B.L
+.S.M.E.E
+.S.K.N.B
+.E.A...E
+.ELM...N
+........
+#SCRAMBLED
+ROBHOLLE
+.A.C.Y.E
+.E.L.B.M
+.S.L.I.D
+.S.K.N.E
+.E.R...E
+.EEM...N
+........
+#END
+
+#CROSSWORD 402
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MITUNTER
+.S.S.R.I
+.T.C.U.V
+...H.H.I
+...IRE.E
+.......R
+.......A
+........
+#SCRAMBLED
+RHTUNTEH
+.S.M.E.R
+.E.A.U.I
+...I.I.R
+...ICT.V
+.......S
+.......R
+........
+#END
+
+#CROSSWORD 403
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TERRAIN.
+.R..N.I.
+.D..MAGD
+.L..U.E.
+.ISST.R.
+.N..I.I.
+.G..GRAT
+........
+#SCRAMBLED
+TTRRMAN.
+.R..N.D.
+.I..GSIR
+.L..U.A.
+.AGST.E.
+.N..D.I.
+.G..EIIR
+........
+#END
+
+#CROSSWORD 404
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HELLWACH
+.I..U.H.
+.L..SARK
+.I..C.I.
+.GOGH.S.
+......T.
+......I.
+........
+#SCRAMBLED
+GEIHWGLH
+.H..U.A.
+.A..CHSK
+.O..R.L.
+.IICI.T.
+......L.
+......S.
+........
+#END
+
+#CROSSWORD 405
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESCHIRR
+.I.R.N.A
+.N.EMS.R
+.L.M.I..
+.A.E.DTV
+.U...E..
+.F...RAU
+........
+#SCRAMBLED
+CLSVHIER
+.U.S.N.I
+.I.EAG.R
+.D.R.A..
+.M.E.ETR
+.N...R..
+.F...AMU
+........
+#END
+
+#CROSSWORD 406
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSTIEG.
+.E..N...
+.BRUTUS.
+.E..R...
+.NOTIZ..
+....G...
+....EHER
+........
+#SCRAMBLED
+SNSTNRE.
+.I..G...
+.BRGIUE.
+.H..T...
+.NUREZ..
+....E...
+....OEAT
+........
+#END
+
+#CROSSWORD 407
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANKLAGEN
+N.E..E..
+S.RUGBY.
+T.S..O..
+A.TASTEN
+T.I..E..
+T.N..NIE
+........
+#SCRAMBLED
+ANKALEEB
+U.S..O..
+S.RNGEI.
+T.I..N..
+N.TAEYEA
+G.S..E..
+T.N..NTT
+........
+#END
+
+#CROSSWORD 408
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MICHAIL.
+.N..N.O.
+.D..GOTT
+.E..E.T.
+.R..BIO.
+....E...
+....NIL.
+........
+#SCRAMBLED
+LMCINIL.
+.A..N.O.
+.E..TEOT
+.H..I.G.
+.D..ETO.
+....B...
+....NRI.
+........
+#END
+
+#CROSSWORD 409
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANDENKEN
+.O..I..E
+.TRAGE.P
+.I..E..A
+.ZIER..L
+....I...
+....ADEL
+........
+#SCRAMBLED
+TIDAREEZ
+.E..N..E
+.IKAGN.N
+.A..E..P
+.LIER..L
+....I...
+....ADEO
+........
+#END
+
+#CROSSWORD 410
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABSTURZ.
+N..E..W.
+HAHN..A.
+A..D..N.
+T..EWIG.
+T..N....
+E..ZEN..
+........
+#SCRAMBLED
+NIZTUTB.
+E..N..W.
+HSWN..A.
+A..E..N.
+A..EHAE.
+T..Z....
+D..RNG..
+........
+#END
+
+#CROSSWORD 411
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AGIEREN.
+B..H.K..
+W..EULEN
+A....I..
+STALAG..
+C.......
+HIRTEN..
+........
+#SCRAMBLED
+AAIHRKN.
+B..E.R..
+W..EECEN
+L....I..
+TTAHGG..
+L.......
+SIEUAN..
+........
+#END
+
+#CROSSWORD 412
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JUNGENS.
+.R.R.O..
+.I.UNTEN
+...F.A..
+...THRON
+........
+........
+........
+#SCRAMBLED
+HTRGUNI.
+.R.R.F..
+.U.NNTNN
+...O.E..
+...AJSOE
+........
+........
+........
+#END
+
+#CROSSWORD 413
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STACHEL.
+.I.H..I.
+.T.RASCH
+.T.I..H.
+.ERST.T.
+...T....
+...ANBAU
+........
+#SCRAMBLED
+SBAENEI.
+.U.I..S.
+.T.RAICH
+.T.T..H.
+.TSHL.R.
+...T....
+...CTHAA
+........
+#END
+
+#CROSSWORD 414
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANKLAGEN
+.I.I..R.
+.MICH.P.
+.M.H..I.
+.TOTE.C.
+...E..H.
+...NAHT.
+........
+#SCRAMBLED
+RNAETNCI
+.E.I..H.
+.MTGA.P.
+.M.H..C.
+.TOLE.I.
+...K..H.
+...NAHI.
+........
+#END
+
+#CROSSWORD 415
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEPASST.
+E..B..R.
+D..SCHOB
+R..E..P.
+E..HARFE
+H..E....
+T..NIELS
+........
+#SCRAMBLED
+GLPOBST.
+E..R..N.
+D..ECHPE
+R..S..S.
+H..HARFE
+E..T....
+S..EIEAB
+........
+#END
+
+#CROSSWORD 416
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEHOBEN.
+.K.R.I..
+.G.GENUG
+...E.G..
+...LEAR.
+.....B..
+.....ELM
+........
+#SCRAMBLED
+NANGHME.
+.K.R.U..
+.G.GIEEE
+...B.E..
+...LORL.
+.....B..
+.....EBG
+........
+#END
+
+#CROSSWORD 417
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESUCHT.
+E.E..A..
+W.U..LUD
+E.C..B..
+H.H..TJA
+R.E..O..
+TANZ.T..
+........
+#SCRAMBLED
+ENSOURT.
+G.J..T..
+W.U..LUH
+E.C..E..
+H.H..TEE
+C.D..A..
+TABZ.A..
+........
+#END
+
+#CROSSWORD 418
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHNAUZE
+C.A..M..
+HASE.F..
+R.E..R..
+I.NOTAR.
+E....G..
+N....ESS
+........
+#SCRAMBLED
+AANCFUNE
+T.C..M..
+RASE.N..
+R.E..H..
+Z.SIESO.
+E....G..
+A....SRH
+........
+#END
+
+#CROSSWORD 419
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPIRITUS
+T.B..R.C
+ISIS.O.H
+E.Z..P.A
+HAAR.F.U
+L......E
+TROPEN.R
+........
+#SCRAMBLED
+TPPOICHS
+U.Z..R.F
+ISIL.O.S
+E.R..I.S
+EAAH.A.U
+R......E
+TRBPTN.R
+........
+#END
+
+#CROSSWORD 420
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DREIMAL.
+E..N.U..
+KIES.S..
+A..U.G..
+N..LEAR.
+...I.B..
+...N.EIS
+........
+#SCRAMBLED
+USEDMLG.
+E..N.U..
+BKEN.A..
+A..N.A..
+L..RSIS.
+...I.I..
+...E.EIR
+........
+#END
+
+#CROSSWORD 421
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KUTSCHEN
+O.I.A.R.
+HAB.B.G.
+L.E.A.E.
+E.TOR.B.
+....E.E.
+....TUN.
+........
+#SCRAMBLED
+EUNEHHEK
+G.I.A.R.
+TAB.B.O.
+L.E.A.O.
+E.TST.B.
+....E.C.
+....NRU.
+........
+#END
+
+#CROSSWORD 422
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWALTIG
+.T..A.N.
+.A..GOTT
+.G..E.U.
+.E..RISS
+........
+........
+........
+#SCRAMBLED
+RTGAGEAA
+.E..T.N.
+.I..LTIT
+.G..E.U.
+.S..GWSO
+........
+........
+........
+#END
+
+#CROSSWORD 423
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MEISTER.
+E..K.R..
+R..L.SEK
+K..A.T..
+M..V.ABT
+A..E.C..
+L..N.HAI
+........
+#SCRAMBLED
+METKNEK.
+A..V.R..
+S..K.BEI
+L..E.T..
+M..E.ATL
+A..S.A..
+R..R.HCI
+........
+#END
+
+#CROSSWORD 424
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERRATEN
+I.H..O..
+O.E..LAU
+L.I..L..
+INNE.W..
+N....U..
+ERBITTEN
+........
+#SCRAMBLED
+BEREETNN
+A.T..T..
+L.E..EOU
+L.I..R..
+IUAI.W..
+N....V..
+ERNIHOLN
+........
+#END
+
+#CROSSWORD 425
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DEFENSIV
+.R.M.C.O
+.N.SEH.M
+.A...R..
+.N...IST
+.N...E..
+.TAU.B..
+........
+#SCRAMBLED
+OSVENBIA
+.C.U.H.M
+.N.TES.S
+.A...R..
+.N...IET
+.D...M..
+.EFR.N..
+........
+#END
+
+#CROSSWORD 426
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINHALT.
+.N..D.R.
+.F..RHEA
+.A..E.F.
+.REIS.F.
+.K..S.E.
+.TOTE.N.
+........
+#SCRAMBLED
+EHNSNLE.
+.T..D.O.
+.F..RHEA
+.A..E.I.
+.REIR.F.
+.T..A.S.
+.TKNF.E.
+........
+#END
+
+#CROSSWORD 427
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VORGIBT.
+I.A..E..
+S.U..TUN
+U.C..O..
+M.HUHN..
+..E.....
+..RITT..
+........
+#SCRAMBLED
+UORUITA.
+O.B..E..
+S.I..EUC
+T.N..M..
+T.HNUG..
+..H.....
+..RIVT..
+........
+#END
+
+#CROSSWORD 428
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NORBERT.
+.Z..I...
+.E..NIE.
+.A..I...
+.N..GRAL
+........
+........
+........
+#SCRAMBLED
+ZRIEARO.
+.N..G...
+.E..IEN.
+.N..I...
+.R..BTAL
+........
+........
+........
+#END
+
+#CROSSWORD 429
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGEBER.
+.E.R..O.
+.X.SONST
+.U.T..E.
+.S.ALINA
+...C....
+...HEGEN
+........
+#SCRAMBLED
+ATXEBNR.
+.E.R..O.
+.N.ICASO
+.U.E..G.
+.S.NLHNA
+...T....
+...GESEE
+........
+#END
+
+#CROSSWORD 430
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SAKRILEG
+.U..N..A
+.GMBH..L
+....U..L
+....MOSE
+....A...
+....NEUN
+........
+#SCRAMBLED
+NIKRNLEG
+.L..N..U
+.EMLH..A
+....S..G
+....OMBU
+....A...
+....AEUS
+........
+#END
+
+#CROSSWORD 431
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLEIM.
+T..E.N..
+E..D.DAR
+L..E.I..
+L..ROSEN
+.....C..
+.....HAI
+........
+#SCRAMBLED
+NDHAELM.
+R..H.N..
+E..E.LTI
+E..C.S..
+I..LOSER
+.....C..
+.....DAI
+........
+#END
+
+#CROSSWORD 432
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ENTSANDT
+N..P..E.
+G..EUER.
+E..E..R.
+L..RUBIN
+......C.
+......K.
+........
+#SCRAMBLED
+ERSTUDKL
+R..P..E.
+G..NATE.
+E..N..I.
+E..URBEN
+......C.
+......N.
+........
+#END
+
+#CROSSWORD 433
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MUSKETE.
+I.P..R..
+N.OBDACH
+I.T..K..
+M.T..TJA
+A.E..O..
+L.NARR..
+........
+#SCRAMBLED
+JUSKLEE.
+I.P..A..
+D.ABTMKE
+I.T..R..
+M.A..TNO
+H.T..O..
+R.CANR..
+........
+#END
+
+#CROSSWORD 434
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LOTTERIE
+.S.O.I..
+.TEL.N..
+.E.S.D..
+.N.T.EIS
+...O....
+...INDEX
+........
+#SCRAMBLED
+LETENTOD
+.N.E.E..
+.IES.E..
+.I.L.S..
+.N.T.RID
+...T....
+...SOOIX
+........
+#END
+
+#CROSSWORD 435
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+APFELMUS
+B..N.O..
+L..G.TOT
+E....I..
+G....VOM
+E.......
+NIKOLAUS
+........
+#SCRAMBLED
+AOFULLUP
+B..S.K..
+M..N.TGT
+E....I..
+G....VOI
+E.......
+NOEMOALS
+........
+#END
+
+#CROSSWORD 436
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RAPPORT.
+A..L.E..
+Z..ANGST
+Z..T.I..
+I..OPER.
+E....R..
+N....TEL
+........
+#SCRAMBLED
+EOPZOET.
+A..T.T..
+Z..RGNRE
+P..S.I..
+I..ATLN.
+R....E..
+R....PAL
+........
+#END
+
+#CROSSWORD 437
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FRAGMENT
+.A..E..O
+.MODUL.R
+.P..T..H
+.E..ENDE
+.......I
+.......T
+........
+#SCRAMBLED
+ERAOTTEG
+.L..D..O
+.NMDUN.T
+.P..F..H
+.R..MAEE
+.......I
+.......E
+........
+#END
+
+#CROSSWORD 438
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+METZGER.
+O..U..E.
+N..SIEG.
+I..I..A.
+Q..EKEL.
+U..H....
+E..TANTE
+........
+#SCRAMBLED
+EIZTUTR.
+O..U..E.
+N..SGEE.
+H..N..G.
+Q..EMEI.
+L..I....
+E..KAETA
+........
+#END
+
+#CROSSWORD 439
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WERWOLF.
+.U.O..O.
+.G.VILLE
+.E.O..T.
+.N.REDE.
+......R.
+......N.
+........
+#SCRAMBLED
+NERWOLN.
+.U.O..O.
+.G.VWLLE
+.F.O..T.
+.R.RIED.
+......E.
+......E.
+........
+#END
+
+#CROSSWORD 440
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PRIMITIV
+R.N.B.G.
+E.F.MOIN
+I.O...T.
+SELBE.T.
+E.G.....
+N.ENGELS
+........
+#SCRAMBLED
+LRRMPFIG
+O.I.L.S.
+O.V.MGIN
+I.E...T.
+SENBE.E.
+B.N.....
+E.ENGTTI
+........
+#END
+
+#CROSSWORD 441
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PYRAMIDE
+F..G.N.N
+OHNE.A.O
+S..N...R
+TAFT...M
+E..U....
+NEBRASKA
+........
+#SCRAMBLED
+MYFIDUTO
+R..G.A.N
+MPNN.A.S
+N..N...R
+HATF...E
+E..B....
+EEORASKA
+........
+#END
+
+#CROSSWORD 442
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BENEIDEN
+E..L.A..
+GESINNT.
+A..X.D..
+B..I.YIN
+...E....
+...RUHEN
+........
+#SCRAMBLED
+IADEYEEN
+A..N.E..
+GENBNLB.
+S..D.N..
+X..I.IIN
+...E....
+...RUHTE
+........
+#END
+
+#CROSSWORD 443
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+URTEILEN
+N..I.E..
+SINN.U..
+E..W.G..
+REHA.N..
+...N.E..
+...D.NEE
+........
+#SCRAMBLED
+UUTIEIES
+N..A.E..
+NRED.I..
+N..W.L..
+REEG.N..
+...H.E..
+...N.NEN
+........
+#END
+
+#CROSSWORD 444
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERWORBEN
+.A.R..N.
+.TAGS.D.
+.T.E..L.
+.EULE.I.
+......C.
+......H.
+........
+#SCRAMBLED
+CHWOEBTN
+.R.A..N.
+.LAGS.D.
+.R.E..L.
+.TERU.I.
+......E.
+......E.
+........
+#END
+
+#CROSSWORD 445
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BELIEBT.
+E..H..I.
+L..MAAT.
+E.....T.
+GENRE.E.
+E.......
+NACKEN..
+........
+#SCRAMBLED
+CILIHBT.
+E..E..E.
+L..BAAT.
+A.....T.
+MEERE.G.
+E.......
+NKENNE..
+........
+#END
+
+#CROSSWORD 446
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEISTER.
+E.B..S..
+R.I..SIE
+E.Z..I..
+DIALOG..
+E.......
+TENDENZ.
+........
+#SCRAMBLED
+ZIISGER.
+Z.N..S..
+R.E..EII
+E.E..E..
+DSLBGT..
+E.......
+TINDEOA.
+........
+#END
+
+#CROSSWORD 447
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BASIEREN
+.K.R..X.
+.T.EINEN
+.I....M.
+.VOM..P.
+......E.
+......L.
+........
+#SCRAMBLED
+RNLEEMIN
+.K.B..E.
+.V.OXPEA
+.M....N.
+.TEI..R.
+......I.
+......S.
+........
+#END
+
+#CROSSWORD 448
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANMELDEN
+.O..O.R.
+.T..GEL.
+.E..I.E.
+.NUSS.G.
+......E.
+......N.
+........
+#SCRAMBLED
+NIELNETN
+.O..O.N.
+.L..GEA.
+.E..U.D.
+.EGSS.R.
+......E.
+......M.
+........
+#END
+
+#CROSSWORD 449
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JULIENNE
+A.E..I.R
+GEHEGE.R
+E.R..L.E
+N.EINS.G
+.......E
+.......N
+........
+#SCRAMBLED
+EUJEEEIN
+E.L..I.R
+GEHEEA.N
+E.N..L.G
+N.SING.R
+.......E
+.......R
+........
+#END
+
+#CROSSWORD 450
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TAUSCHEN
+.N..O.R.
+.N..RABE
+.I..S.E.
+.M..OHNE
+.M......
+.TOMATEN
+........
+#SCRAMBLED
+TAUEEOEN
+.N..A.R.
+.N..HABE
+.O..O.S.
+.M..STIE
+.M......
+.HRMCTNN
+........
+#END
+
+#CROSSWORD 451
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOPIERER
+E..N.U..
+G..T.HEU
+E..U.E..
+LAUS.L..
+.....O..
+.....SIE
+........
+#SCRAMBLED
+EIPHUEEI
+O..G.R..
+L..K.UNL
+R..E.E..
+UATS.E..
+.....O..
+.....SEU
+........
+#END
+
+#CROSSWORD 452
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ACHTZIG.
+B.I.A...
+R.N.MANN
+A.T.P...
+T.E.AUCH
+E.R.N...
+N.NEO...
+........
+#SCRAMBLED
+UCAMTAZ.
+N.I.E...
+R.B.GATN
+A.N.I...
+R.T.PHCH
+E.A.N...
+N.NEO...
+........
+#END
+
+#CROSSWORD 453
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEITLICH
+.T..U..A
+.IMAM..I
+.K..E..T
+.ELEND.I
+.T......
+.TULPE..
+........
+#SCRAMBLED
+UPETLICT
+.N..A..K
+.IMUM..I
+.I..E..I
+.ELTHD.T
+.E......
+.TLZEA..
+........
+#END
+
+#CROSSWORD 454
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SIEBTEN.
+.N.R..I.
+.TIEF.Z.
+.R.N..Z.
+.INNE.A.
+.G.E....
+.E.NUSS.
+........
+#SCRAMBLED
+NTNBTNE.
+.N.E..E.
+.EISF.Z.
+.R.I..Z.
+.INGE.A.
+.E.I....
+.R.NUSS.
+........
+#END
+
+#CROSSWORD 455
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANHIELT.
+P..N.O..
+POTT.R..
+L..R.E..
+AHOI.L..
+U..G.E..
+S..ELIAS
+........
+#SCRAMBLED
+EAHIASL.
+I..N.P..
+POTN.R..
+T..R.E..
+AHLI.O..
+E..G.U..
+T..ELOLS
+........
+#END
+
+#CROSSWORD 456
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EMINENZ.
+K..E.A..
+G..BUCH.
+...E.H..
+...NAHEN
+.....E..
+.....RUH
+........
+#SCRAMBLED
+HKIEEEU.
+N..E.A..
+G..MHZR.
+...C.H..
+...NABEN
+.....N..
+.....HEU
+........
+#END
+
+#CROSSWORD 457
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINGEBEN
+I..O..N.
+NULL..T.
+Z..E..L.
+U..MIRA.
+......N.
+......G.
+........
+#SCRAMBLED
+LNGAENIB
+I..O..N.
+NUIR..T.
+Z..E..E.
+M..ULHL.
+......G.
+......N.
+........
+#END
+
+#CROSSWORD 458
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EUPHORIE
+R.L.P.N.
+NEU.T.F.
+T.M.I.E.
+E.P.MDR.
+....A.N.
+....LYON
+........
+#SCRAMBLED
+NNPUPEIT
+R.L.E.E.
+NIH.R.N.
+T.M.E.O.
+A.U.MDR.
+....P.F.
+....LYOE
+........
+#END
+
+#CROSSWORD 459
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESENKT.
+.C.I.R..
+.H.N.IHN
+.E.H.P..
+.L.ENORM
+.O.I....
+.N.TURM.
+........
+#SCRAMBLED
+PRSOHHT.
+.I.G.L..
+.N.N.HNN
+.E.R.T..
+.E.INORM
+.E.I....
+.C.KUEM.
+........
+#END
+
+#CROSSWORD 460
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ROBERTA.
+.H..A...
+.R..SAMT
+.E..S...
+.N..INES
+....S...
+....TIER
+........
+#SCRAMBLED
+RRAASEB.
+.H..N...
+.N..EAET
+.T..R...
+.S..IRSE
+....S...
+....OIMT
+........
+#END
+
+#CROSSWORD 461
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FRIEDENS
+.A.R.M.C
+.V.L.ICH
+.I.E.N.W
+.O.G.E.A
+.L.E.N.C
+.IHN.Z.H
+........
+#SCRAMBLED
+NRVEDENS
+.H.R.A.A
+.C.L.ICO
+.M.E.C.W
+.H.G.E.F
+.L.E.N.N
+.IIH.Z.I
+........
+#END
+
+#CROSSWORD 462
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUDIENZ.
+H..N.U..
+N..PUTE.
+E..U.T..
+N..TREUE
+........
+........
+........
+#SCRAMBLED
+UUDZEUT.
+H..U.U..
+T..PNEE.
+E..T.E..
+N..NNARI
+........
+........
+........
+#END
+
+#CROSSWORD 463
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VEILCHEN
+O.R..O.I
+G.IWAN.L
+E.N..O..
+L.A..REN
+.....A..
+.....RAR
+........
+#SCRAMBLED
+EEAORHRN
+A.I..A.R
+G.LOLN.L
+V.N..O..
+R.I..EIW
+.....N..
+.....CAE
+........
+#END
+
+#CROSSWORD 464
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARTINA.
+.F.H.A..
+.FREITAG
+.E.M.U..
+.N.A.REH
+........
+........
+........
+#SCRAMBLED
+MNMIRHA.
+.A.A.F..
+.FNEITEG
+.R.H.A..
+.E.U.RTA
+........
+........
+........
+#END
+
+#CROSSWORD 465
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VIOLETTA
+A..E.O.U
+L..X.S.D
+E..I.K.I
+RUCK.A.E
+I..O.N.N
+AMIN.A.Z
+........
+#SCRAMBLED
+EIOLKDIV
+A..O.O.U
+L..X.S.N
+E..I.E.I
+RUNK.A.T
+N..M.Z.I
+TAAE.A.C
+........
+#END
+
+#CROSSWORD 466
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERNANNTE
+.E.M.A.I
+.I.T.HIN
+.Z...R.T
+.E...UHR
+.N...N.A
+.DIX.G.G
+........
+#SCRAMBLED
+ERNUTNDI
+.E.E.A.E
+.I.T.IRN
+.Z...H.M
+.N...AHA
+.N...N.R
+.TIX.G.G
+........
+#END
+
+#CROSSWORD 467
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BASTIAN.
+.N.R..I.
+.GEISTES
+.E.T....
+.H.TRAG.
+.E......
+.NEUN...
+........
+#SCRAMBLED
+IARUEAN.
+.E.R..G.
+.IESTAEN
+.B.N....
+.S.STIG.
+.H......
+.TENT...
+........
+#END
+
+#CROSSWORD 468
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BANANEN.
+I.U.I.A.
+R.R.EIS.
+G...R.C.
+TOD.E.H.
+......E.
+......N.
+........
+#SCRAMBLED
+HSCRETN.
+A.U.E.A.
+A.R.OIG.
+I...N.N.
+IND.E.B.
+......E.
+......R.
+........
+#END
+
+#CROSSWORD 469
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABSUCHEN
+N..M.O..
+S..S.LUD
+T..T.E..
+ARIADNE.
+T..N....
+T..DENIS
+........
+#SCRAMBLED
+HNSDEACN
+N..T.O..
+D..S.ASU
+T..E.S..
+IMIBNAT.
+T..U....
+R..LENDE
+........
+#END
+
+#CROSSWORD 470
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUSGIBT.
+U..E..H.
+T..FUHR.
+O..U..O.
+REIN..N.
+...K....
+...TEILS
+........
+#SCRAMBLED
+AISFSOU.
+E..E..H.
+G..TKHB.
+U..O..U.
+UERR..N.
+...I....
+...TINLT
+........
+#END
+
+#CROSSWORD 471
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESCHAH.
+.I..I...
+.N..NIL.
+.S..F...
+.A..OBER
+.T..R...
+.Z..TRAT
+........
+#SCRAMBLED
+THSTCRL.
+.B..I...
+.N..OIE.
+.E..R...
+.I..FANT
+.Z..R...
+.A..SHAG
+........
+#END
+
+#CROSSWORD 472
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+REIZVOLL
+I.D..S..
+SIE..T..
+I.E..E..
+K.NEIN..
+E.......
+NACH....
+........
+#SCRAMBLED
+IEZEVRNI
+H.D..S..
+EIL..L..
+E.E..I..
+T.EOKN..
+I.......
+SACN....
+........
+#END
+
+#CROSSWORD 473
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZERBRICH
+.L.E..D.
+.ELLE.C.
+.G.E....
+.A.GELEE
+.N......
+.ZWECKS.
+........
+#SCRAMBLED
+ZCRBRCEG
+.L.E..D.
+.LNEE.C.
+.K.L....
+.A.GIZES
+.L......
+.EEEEWH.
+........
+#END
+
+#CROSSWORD 474
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+UNZUCHT.
+D.W..A..
+SAAT.M..
+S.N..S..
+REGENT..
+.....E..
+.....RAU
+........
+#SCRAMBLED
+EAUUCNA.
+S.A..T..
+DHAS.G..
+E.N..S..
+TTUENR..
+.....Z..
+.....WRM
+........
+#END
+
+#CROSSWORD 475
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OFFENBAR
+T..N..N.
+HAFT..D.
+E..E..A.
+LEHNE.C.
+L.....H.
+OMA...T.
+........
+#SCRAMBLED
+ATEBTEEA
+A..L..N.
+MHOL..H.
+E..E..O.
+NDHNA.C.
+R.....N.
+FFT...F.
+........
+#END
+
+#CROSSWORD 476
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPOILER.
+.O..A...
+.L..SANK
+.I..A...
+.T..GIER
+.I..N...
+.K..EGON
+........
+#SCRAMBLED
+SGEIGOL.
+.O..A...
+.R..EARP
+.I..L...
+.I..AKEN
+.S..I...
+.K..NTON
+........
+#END
+
+#CROSSWORD 477
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+APPLAUS.
+.O.E..A.
+.S.IGEL.
+.I.C..E.
+.T.HOLM.
+.I.E....
+.VENEN..
+........
+#SCRAMBLED
+SALNPUN.
+.T.E..I.
+.S.AGEM.
+.I.C..I.
+.E.HOLP.
+.L.E....
+.VEOEA..
+........
+#END
+
+#CROSSWORD 478
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEITLICH
+.R..I..I
+.NONNE.E
+.S..I..R
+.T..ETWA
+.......U
+.......S
+........
+#SCRAMBLED
+ETSUZECH
+.R..I..N
+.WOLTR.E
+.I..I..I
+.S..EINA
+.......T
+.......N
+........
+#END
+
+#CROSSWORD 479
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NACHTEIL
+U..A..M.
+TITTE.M.
+Z..S..U.
+LYNCHEN.
+O..H....
+S..IHN..
+........
+#SCRAMBLED
+NANZTNIE
+U..M..M.
+TITTE.L.
+S..C..C.
+HHYAELN.
+S..U....
+O..IHH..
+........
+#END
+
+#CROSSWORD 480
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BARACKEN
+.L..H..I
+.KINO..E
+.O..L..M
+.H..ETWA
+.O..R..N
+.LIRA..D
+........
+#SCRAMBLED
+LHRACLEA
+.A..I..R
+.EKDK..N
+.O..L..E
+.I..MTAN
+.O..W..N
+.BIRO..H
+........
+#END
+
+#CROSSWORD 481
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DESSOUS.
+.R.O.M..
+.N.NEFFE
+.A.J.R..
+.N.AUA..
+.N...G..
+.T...ELM
+........
+#SCRAMBLED
+DLSSANS.
+.E.R.M..
+.N.EOAFE
+.U.J.E..
+.O.TNF..
+.N...G..
+.A...RUM
+........
+#END
+
+#CROSSWORD 482
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESAUGT.
+.B.N..A.
+.E.AMOK.
+.N.L..T.
+.E.Y..L.
+...S..O.
+...EINS.
+........
+#SCRAMBLED
+GENTUGT.
+.B.A..N.
+.E.SAOK.
+.S.Y..N.
+.O.L..L.
+...A..M.
+...EEIS.
+........
+#END
+
+#CROSSWORD 483
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JUNGFER.
+U..E..A.
+WETT..D.
+E..U..I.
+L..ERIKA
+E.....A.
+NICHT.L.
+........
+#SCRAMBLED
+EUNGJTR.
+U..E..A.
+TEWE..D.
+C..I..U.
+L..FEAKA
+L.....I.
+NIRHE.T.
+........
+#END
+
+#CROSSWORD 484
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERHABEN.
+H..L.I..
+R..F.SEI
+L..O.E..
+IWAN.N..
+C..S....
+HONORAR.
+........
+#SCRAMBLED
+ENHHORB.
+H..E.L..
+C..F.SII
+R..O.E..
+AWRS.E..
+A..N....
+AOLNRIN.
+........
+#END
+
+#CROSSWORD 485
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OFFENBAR
+S.R..E.E
+TEIL.G.I
+..S..R.S
+..E..IRE
+..U..F..
+..RIEF..
+........
+#SCRAMBLED
+SFRAGETR
+R.R..E.N
+EEIR.F.I
+..O..E.S
+..S..IEB
+..U..E..
+..FILF..
+........
+#END
+
+#CROSSWORD 486
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEGRENZT
+E.E..I..
+R.Z..KOT
+G.A..O..
+E.HORTEN
+..L..I..
+..T..NIE
+........
+#SCRAMBLED
+ITGZTNIO
+T.E..B..
+R.E..KET
+G.A..E..
+E.HENROR
+..N..I..
+..E..LZO
+........
+#END
+
+#CROSSWORD 487
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DYNAMIT.
+.I.B.L..
+.N.S.OPA
+...C.N..
+...H.ALM
+...E....
+...URI..
+........
+#SCRAMBLED
+DLBMAMS.
+.N.I.O..
+.N.A.IRE
+...C.N..
+...H.ILT
+...P....
+...UAY..
+........
+#END
+
+#CROSSWORD 488
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+UMDREHEN
+.E..K.I.
+.INNE.N.
+.S..L.I.
+.T..N.G.
+......E.
+......N.
+........
+#SCRAMBLED
+IEESUNEN
+.E..K.M.
+.HNRL.N.
+.D..E.I.
+.T..N.G.
+......N.
+......I.
+........
+#END
+
+#CROSSWORD 489
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GUNTHER.
+.R.O..H.
+.K.MEYER
+.U.A..I.
+.N.TEINT
+.D.E....
+.EINZUG.
+........
+#SCRAMBLED
+YKHHEER.
+.D.E..N.
+.G.IUREE
+.Z.U..I.
+.M.TUINT
+.R.O....
+.TNNEAG.
+........
+#END
+
+#CROSSWORD 490
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHNEIEN
+.O..N.R.
+.RAST.H.
+.S..W.E.
+.O..U.B.
+....R.E.
+....FUNK
+........
+#SCRAMBLED
+SNNSETEN
+.O..C.F.
+.HKSI.H.
+.R..B.E.
+.A..O.U.
+....R.E.
+....RUNW
+........
+#END
+
+#CROSSWORD 491
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESIEGT.
+.I.N.E..
+.S.DALLI
+.K.E.E..
+.ATMEN..
+.L...K..
+.T...TEX
+........
+#SCRAMBLED
+ELSEEMI.
+.T.T.E..
+.S.TALID
+.N.L.E..
+.EEGKN..
+.I...G..
+.T...AKX
+........
+#END
+
+#CROSSWORD 492
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMEINDE
+.I..M..R
+.N..MOIN
+.T..U..A
+.O..NEUN
+.P.....N
+.FEGEN.T
+........
+#SCRAMBLED
+GEETNNGE
+.I..E..U
+.N..POIN
+.M..R..A
+.E..NMUN
+.T.....N
+.DOMFI.E
+........
+#END
+
+#CROSSWORD 493
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHMUTZ.
+E..O..W.
+I..NOBEL
+F..A..C.
+EIER..K.
+...C....
+...HONDA
+........
+#SCRAMBLED
+ECLMETZ.
+I..O..A.
+I..NHWEC
+F..E..K.
+ODUR..B.
+...C....
+...HANSO
+........
+#END
+
+#CROSSWORD 494
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANTONIA.
+B.A.O...
+L.NUTZ..
+E.G.I...
+S.A.ZUG.
+E.......
+NIKE....
+........
+#SCRAMBLED
+OUETINA.
+E.N.K...
+A.NITL..
+Z.G.I...
+O.A.ZGU.
+B.......
+NASE....
+........
+#END
+
+#CROSSWORD 495
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERLEGEN
+I.A..L.O
+EMS..O.M
+R.E..C.A
+T.RUCK.D
+E.E..E.E
+LEIH.N.N
+........
+#SCRAMBLED
+VNUCNGDR
+I.A..L.O
+ENR..E.M
+S.E..L.E
+T.EECK.E
+E.E..E.M
+LAIH.R.O
+........
+#END
+
+#CROSSWORD 496
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEDUSCHT
+R.A.C..E
+IHN.H..X
+P.K.M...
+S.B.IBM.
+..A.E...
+..R.RAU.
+........
+#SCRAMBLED
+GERURHRD
+B.A.S..E
+MCH.T..A
+P.S.I...
+C.B.IHM.
+..A.E...
+..N.KXU.
+........
+#END
+
+#CROSSWORD 497
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HUSSEIN.
+A.C.R.E.
+BUH.H.U.
+..W.E.L.
+..A.BEIN
+..R.E.N.
+..M.N.G.
+........
+#SCRAMBLED
+ANSSGEN.
+A.U.H.M.
+BIH.C.U.
+..E.N.L.
+..W.BERU
+..I.E.H.
+..E.N.R.
+........
+#END
+
+#CROSSWORD 498
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOREANER
+O..X..I.
+M..EBENE
+I..M..I.
+K..PENG.
+...E....
+...LADE.
+........
+#SCRAMBLED
+PORGNIEI
+N..X..I.
+M..EBEDL
+A..E..R.
+E..MEEK.
+...K....
+...NAOE.
+........
+#END
+
+#CROSSWORD 499
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CHIRURG.
+.U.E..E.
+.B.VIEH.
+...U..O.
+...E..B.
+......E.
+......N.
+........
+#SCRAMBLED
+HUVRHIE.
+.U.I..E.
+.B.BREN.
+...O..C.
+...G..U.
+......E.
+......E.
+........
+#END
+
+#CROSSWORD 500
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+QUADRANT
+.M..O.I.
+.KAMM.K.
+.A..A.O.
+.MOIN.L.
+....Z.A.
+....EMIR
+........
+#SCRAMBLED
+NDTLRIMA
+.O..M.I.
+.KAKQ.M.
+.A..A.O.
+.MOIN.Z.
+....A.E.
+....UMAR
+........
+#END
+
+#CROSSWORD 501
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERJAGEN
+E..A.E..
+R..N.LKW
+S..E.E..
+U..IGEL.
+C..R.R..
+H..OFT..
+........
+#SCRAMBLED
+VARTULES
+E..R.E..
+J..N.WKF
+E..E.O..
+E..IGEH.
+A..C.R..
+L..NGR..
+........
+#END
+
+#CROSSWORD 502
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABNEHMEN
+N.O..O..
+K.TARNEN
+U.E..T..
+NANO.A..
+F....G..
+TANZ.S..
+........
+#SCRAMBLED
+NHTUZMSN
+A.O..N..
+K.ATROEN
+E.E..A..
+NANF.T..
+G....O..
+BAEN.N..
+........
+#END
+
+#CROSSWORD 503
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+THEORIE.
+A..K..N.
+G..IPAD.
+E..N..E.
+NOTAR.N.
+...W....
+...AMIN.
+........
+#SCRAMBLED
+EHMOIAT.
+I..K..N.
+G..EPON.
+E..A..D.
+NNRAI.N.
+...W....
+...RETA.
+........
+#END
+
+#CROSSWORD 504
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERWIESEN
+I..M..L.
+NAHM..I.
+G..U..S.
+A..NABEL
+B.......
+EINHORN.
+........
+#SCRAMBLED
+RAWBESEN
+L..N..I.
+IIHM..G.
+U..A..S.
+B..NHEEA
+L.......
+EINNORM.
+........
+#END
+
+#CROSSWORD 505
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESTAND.
+A.T..A..
+R.AUFGAB
+B.N..E..
+I.K..NEU
+E.......
+REIFEN..
+........
+#SCRAMBLED
+AUFTBND.
+A.T..A..
+R.ARFGAN
+B.I..E..
+K.E..UEE
+E.......
+IENSNB..
+........
+#END
+
+#CROSSWORD 506
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+REICHEN.
+I.H..K..
+S.RIEGEL
+I.......
+KLACKEN.
+E.......
+NEKTAR..
+........
+#SCRAMBLED
+LEICHNN.
+K.H..E..
+S.RTIAEE
+E.......
+ILACKEK.
+E.......
+RRKIGN..
+........
+#END
+
+#CROSSWORD 507
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOPFWEH.
+.T..A.I.
+.TAUCHEN
+.E..H.R.
+.ROMS.B.
+....E.E.
+....NAIV
+........
+#SCRAMBLED
+NHSTWFH.
+.K..A.O.
+.TAUCHEE
+.R..V.R.
+.EIIN.P.
+....O.E.
+....BAEM
+........
+#END
+
+#CROSSWORD 508
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DESASTER
+.I..P..E
+.NOTIZ.F
+.L..T..R
+.ALLZU.A
+.U..E..I
+.F..LOHN
+........
+#SCRAMBLED
+EEFASRSR
+.I..P..L
+.ATTIZ.I
+.T..U..E
+.NLLOU.A
+.O..H..E
+.F..LZDN
+........
+#END
+
+#CROSSWORD 509
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GERANNT.
+E.A.U.U.
+F.U.MOSE
+O.E.M.C.
+LANZE.H.
+G...R...
+T...NEE.
+........
+#SCRAMBLED
+MOGANNR.
+E.A.E.G.
+E.N.SETE
+O.C.U.U.
+LFZNU.H.
+R...M...
+T...EAE.
+........
+#END
+
+#CROSSWORD 510
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JANEIRO.
+.D..S...
+.E..AMOK
+....A...
+....KUND
+........
+........
+........
+#SCRAMBLED
+UDSANKA.
+.A..J...
+.E..MROE
+....O...
+....KNDI
+........
+........
+........
+#END
+
+#CROSSWORD 511
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABHAUEN.
+.E..N.A.
+.ISST.C.
+.L..E.K.
+.E..RITZ
+.I......
+.DESSOUS
+........
+#SCRAMBLED
+AHBASEZ.
+.E..U.A.
+.SEEN.D.
+.L..E.S.
+.I..CITN
+.I......
+.TSUSORK
+........
+#END
+
+#CROSSWORD 512
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HUNGERN.
+U..R..I.
+S..IMAM.
+S..N..M.
+E..SAAT.
+I..E....
+NEUN....
+........
+#SCRAMBLED
+HUUMNRI.
+N..M..S.
+G..INUR.
+A..N..M.
+E..NAAT.
+I..E....
+SESE....
+........
+#END
+
+#CROSSWORD 513
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HAMPTON.
+.R.F..I.
+.O.ETAGE
+.M.I..E.
+.A.LEAR.
+...E..I.
+...ROMA.
+........
+#SCRAMBLED
+HANPTOM.
+.R.A..I.
+.M.ALEOI
+.R.O..I.
+.E.GAFM.
+...E..E.
+...RTAE.
+........
+#END
+
+#CROSSWORD 514
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINBLICK
+R.A.E.O.
+W.S.DORA
+O.H.E.S.
+G.OHR.O.
+E.R.....
+N.NASE..
+........
+#SCRAMBLED
+ESCBREON
+R.A.E.S.
+W.N.IOLG
+O.H.E.A.
+H.OAR.O.
+S.R.....
+N.IKDE..
+........
+#END
+
+#CROSSWORD 515
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MITTWOCH
+.N.A.R..
+.P.LALA.
+.U.E.A..
+.TOR.N..
+.....D..
+.....OPA
+........
+#SCRAMBLED
+THETROIC
+.T.N.W..
+.P.ALLO.
+.U.O.N..
+.ARM.A..
+.....D..
+.....APA
+........
+#END
+
+#CROSSWORD 516
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELERNT.
+E..I.E..
+MOHN.G..
+A..L.A..
+I..ARTIG
+L..S.I..
+T..S.VOM
+........
+#SCRAMBLED
+AMLERTT.
+E..I.M..
+GOHL.G..
+E..A.I..
+N..VENRS
+L..I.I..
+T..S.AOG
+........
+#END
+
+#CROSSWORD 517
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INFERNO.
+.E..O...
+.URALT..
+.L..L...
+.I..EIN.
+.C......
+.HASTIG.
+........
+#SCRAMBLED
+IRIENEN.
+.E..R...
+.UCITT..
+.O..L...
+.H..AFN.
+.L......
+.LGSAIO.
+........
+#END
+
+#CROSSWORD 518
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TOLSTOI.
+R.A.I.N.
+U.BETRAG
+H.I.A.K.
+EULEN.T.
+....I.I.
+....C.V.
+........
+#SCRAMBLED
+VUNTUTI.
+E.A.I.L.
+A.BOLITG
+H.I.R.S.
+ARKEN.E.
+....I.O.
+....C.T.
+........
+#END
+
+#CROSSWORD 519
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SINGAPUR
+.N..R..A
+.S..SATZ
+.I..E..Z
+.D..NAVI
+.E.....E
+.RELAXEN
+........
+#SCRAMBLED
+SIPEEAZA
+.N..E..A
+.Z..SATI
+.N..X..G
+.D..EAVI
+.R.....R
+.RSLNUEN
+........
+#END
+
+#CROSSWORD 520
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERLEGER
+O.U.R..U
+RAD.D..D
+A.E.L..E
+BILLIG.L
+....N...
+....GELB
+........
+#SCRAMBLED
+GDRLEVEE
+E.R.R..L
+IOU.D..D
+A.E.L..N
+BRLAIG.L
+....L...
+....UBGE
+........
+#END
+
+#CROSSWORD 521
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WALROSS.
+U..U..C.
+NARBE.H.
+D..I..A.
+E..NIMMT
+R.......
+NARKOSE.
+........
+#SCRAMBLED
+WALRETS.
+A..U..S.
+NESNC.H.
+R..U..I.
+A..RIMKO
+N.......
+BARMDEO.
+........
+#END
+
+#CROSSWORD 522
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ARMSELIG
+B.A.V..L
+HORDE..E
+O.I.R..I
+L.N.EINS
+E...S...
+N...TOTE
+........
+#SCRAMBLED
+AREGELVS
+N.A.H..T
+ISLRE..E
+O.B.R..M
+L.N.EINO
+E...D...
+S...IOTI
+........
+#END
+
+#CROSSWORD 523
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSTALT.
+R.T.U.R.
+T.AUS.A.
+U.N.P.K.
+SOG.U.T.
+..E.F.O.
+..N.FERN
+........
+#SCRAMBLED
+TESTEUT.
+R.T.U.R.
+A.ASN.P.
+L.T.O.K.
+AUG.A.U.
+..O.N.F.
+..N.NSRF
+........
+#END
+
+#CROSSWORD 524
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WINNETOU
+A..U..L.
+LEAR..Y.
+R.....M.
+OSLO..P.
+S.......
+SAUER...
+........
+#SCRAMBLED
+ULNNETPU
+O..U..S.
+SOEA..Y.
+R.....E.
+LSIO..M.
+L.......
+ARWAR...
+........
+#END
+
+#CROSSWORD 525
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+THEODOR.
+R..L..A.
+I..YVES.
+N..M..E.
+KLAPP.N.
+........
+........
+........
+#SCRAMBLED
+THSEARO.
+E..L..A.
+I..KONL.
+E..M..D.
+YVNPP.R.
+........
+........
+........
+#END
+
+#CROSSWORD 526
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BAUMELN.
+.N..R...
+.S..LIMA
+.I..E...
+.E..GANS
+.H..E...
+.T..NATO
+........
+#SCRAMBLED
+MINASLR.
+.H..N...
+.U..LAAA
+.O..E...
+.E..GNNB
+.M..E...
+.E..TSTI
+........
+#END
+
+#CROSSWORD 527
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FAMILIEN
+.U.M.N..
+.G.M.DAR
+.E.E.E..
+.NUR.R..
+...Z....
+...UDSSR
+........
+#SCRAMBLED
+ADRSLREU
+.U.A.M..
+.G.N.EER
+.U.E.M..
+.NIF.R..
+...N....
+...ZDMIS
+........
+#END
+
+#CROSSWORD 528
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DALASSEN
+A..B.T..
+T..SAAT.
+E..P.D..
+N..A.TJA
+...N....
+...NUSS.
+........
+#SCRAMBLED
+DNTASUEE
+A..A.A..
+T..TLBJ.
+D..A.N..
+A..A.SPS
+...N....
+...NTSS.
+........
+#END
+
+#CROSSWORD 529
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BELGRAD.
+E.O.E.A.
+S.T.SARG
+T.T.P.T.
+ADE.E.S.
+N...K...
+D...TAUB
+........
+#SCRAMBLED
+BELASDD.
+E.O.R.T.
+B.U.SDRG
+T.T.P.A.
+ATE.E.G.
+N...K...
+A...TAES
+........
+#END
+
+#CROSSWORD 530
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ROMANTIK
+O..N..S.
+MERK..A.
+U..L..A.
+L..AMOK.
+U..G....
+S..ERIKA
+........
+#SCRAMBLED
+ROMUNUIK
+M..E..S.
+MAIA..L.
+S..L..E.
+A..AKNK.
+G..O....
+T..OARKR
+........
+#END
+
+#CROSSWORD 531
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+POLIEREN
+.R..X..I
+.A..ANKE
+.N..K..D
+.G..TIER
+.E.....I
+.NERV..G
+........
+#SCRAMBLED
+PONIENRA
+.R..E..X
+.A..DRKE
+.L..K..N
+.G..TEER
+.I.....I
+.NIEV..G
+........
+#END
+
+#CROSSWORD 532
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HURRIKAN
+.R..H.N.
+.I..MUSE
+......T.
+......U.
+......R.
+......M.
+........
+#SCRAMBLED
+NURIMATN
+.R..H.H.
+.M..IUSE
+......K.
+......U.
+......R.
+......R.
+........
+#END
+
+#CROSSWORD 533
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPRITZER
+.F.N..P.
+.E.DACHS
+.I.I....
+.LUZIFER
+........
+........
+........
+#SCRAMBLED
+EARIHZEE
+.S.U..F.
+.P.DISIL
+.T.I....
+.RFZPNCR
+........
+........
+........
+#END
+
+#CROSSWORD 534
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ROMULUS.
+.P.N.H..
+.E.K.RUH
+.R.R....
+.N.ALM..
+...U....
+...TORTE
+........
+#SCRAMBLED
+NRMUTES.
+.P.O.H..
+.E.K.OUH
+.R.R....
+.R.ALM..
+...U....
+...NURTL
+........
+#END
+
+#CROSSWORD 535
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+QUINTUS.
+U..O.M..
+ACHT.Z..
+R..E.U..
+T..NAGEN
+A.......
+LUND....
+........
+#SCRAMBLED
+DQOUCUZ.
+E..I.N..
+ATHE.S..
+M..U.U..
+T..NNGAN
+L.......
+TUAR....
+........
+#END
+
+#CROSSWORD 536
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VIERTEL.
+O..A..U.
+R..MUND.
+N..A..E.
+E..D..R.
+H..A....
+M..NETZ.
+........
+#SCRAMBLED
+EEELVTA.
+N..R..U.
+I..ZROD.
+E..A..T.
+H..D..M.
+U..A....
+R..NENM.
+........
+#END
+
+#CROSSWORD 537
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESORGT.
+.P.T..U.
+.H.TIER.
+...E..I.
+...REIN.
+........
+........
+........
+#SCRAMBLED
+GTSREGT.
+.P.R..O.
+.I.UTII.
+...E..N.
+...HREE.
+........
+........
+........
+#END
+
+#CROSSWORD 538
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HIERNACH
+A.R.I..O
+S.BIER.F
+E.E.M...
+N.N.ALFA
+....L...
+....SENF
+........
+#SCRAMBLED
+ENFMNHCA
+O.A.I..N
+B.FIFE.R
+S.E.R...
+R.N.ALEA
+....L...
+....SEIH
+........
+#END
+
+#CROSSWORD 539
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPALTEN.
+P.U.I...
+E.GOTT..
+E.U.A...
+R.S.NESS
+..T.....
+..ETHIK.
+........
+#SCRAMBLED
+PEELPTN.
+H.U.I...
+E.SSAA..
+E.U.T...
+R.S.ONEG
+..S.....
+..TTTIK.
+........
+#END
+
+#CROSSWORD 540
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GLEICHER
+.E.N.A..
+.K.DABEI
+.T.I.E..
+.I.Z.NEU
+.O......
+.NETT...
+........
+#SCRAMBLED
+GCEILHTZ
+.E.N.T..
+.K.DTNNR
+.A.E.E..
+.I.U.IEE
+.O......
+.AEBI...
+........
+#END
+
+#CROSSWORD 541
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CHARMEUR
+R..I..L.
+AMOS..K.
+S..O..I.
+SPOTT.G.
+U..T....
+SPION...
+........
+#SCRAMBLED
+CTHRMPTR
+A..I..O.
+AOOS..K.
+U..M..I.
+SPORG.L.
+S..T....
+SIEUN...
+........
+#END
+
+#CROSSWORD 542
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GALILEO.
+E.I..M..
+S.TEMPEL
+A.E..F..
+U.R..ARG
+G....N..
+TOR..G..
+........
+#SCRAMBLED
+GTLELAF.
+E.I..N..
+S.METEEL
+O.R..P..
+U.M..RRG
+G....A..
+IOA..G..
+........
+#END
+
+#CROSSWORD 543
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KOMPASS.
+A.A.L.P.
+N.LOTTO.
+T.A.E.T.
+I.RANNTE
+N.I.....
+E.ASYL..
+........
+#SCRAMBLED
+KOTEASS.
+A.O.N.P.
+P.OITAL.
+L.A.E.S.
+E.RANYNM
+T.I.....
+T.ATNL..
+........
+#END
+
+#CROSSWORD 544
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FAULHEIT
+.U.Y.R.O
+.F.R.BND
+.F.I.E.E
+.I.K.N.S
+.E......
+.LANKA..
+........
+#SCRAMBLED
+EFOFAKIT
+.U.Y.R.A
+.L.N.BLU
+.E.I.S.N
+.I.K.F.D
+.E......
+.RHANE..
+........
+#END
+
+#CROSSWORD 545
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BERKELEY
+.N.N..I.
+.T.AMIN.
+.L.C..F.
+.ECKE.A.
+.I.E..C.
+.NUNMEHR
+........
+#SCRAMBLED
+NIKNEEEY
+.N.B..I.
+.U.LMER.
+.R.C..A.
+.ACTE.F.
+.I.H..C.
+.NKNLEEM
+........
+#END
+
+#CROSSWORD 546
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+METAPHER
+A..N.U.O
+C..N.BIS
+K..A...A
+EICHE..L
+...M...I
+...ETAGE
+........
+#SCRAMBLED
+BHUAEHER
+A..N.I.E
+C..N.EIS
+K..E...A
+LTCOA..P
+...T...E
+...MIAGM
+........
+#END
+
+#CROSSWORD 547
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SOLDATEN
+T..A..M.
+AORTA.P.
+A..U..F.
+T..MAJA.
+E.....N.
+NUDEL.G.
+........
+#SCRAMBLED
+AEEDRAON
+A..A..P.
+JTMST.A.
+A..G..F.
+T..MUNA.
+E.....N.
+OUDLL.T.
+........
+#END
+
+#CROSSWORD 548
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GELOGEN.
+E..R..E.
+KARAT.B.
+I..N..E.
+L..GELL.
+L..E....
+T..NOTAR
+........
+#SCRAMBLED
+RIAONEE.
+E..E..R.
+KALAN.E.
+E..G..E.
+L..GBLL.
+G..T....
+T..NORLT
+........
+#END
+
+#CROSSWORD 549
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GOTTHEIT
+.L.E..S.
+.Y.U..T.
+.M.E....
+.P.RISS.
+.I......
+.ALGEBRA
+........
+#SCRAMBLED
+SELEHSSA
+.L.E..T.
+.E.I..M.
+.T.R....
+.P.OUGA.
+.I......
+.ITGTRBY
+........
+#END
+
+#CROSSWORD 550
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DAHINTER
+R..N..R.
+E..TASSE
+I..R..T.
+EKLIG.A.
+C..G..C.
+KOMET.H.
+........
+#SCRAMBLED
+DAAIAKTI
+I..N..G.
+E..ONSKE
+H..R..S.
+ETLRG.H.
+C..R..C.
+TRMET.E.
+........
+#END
+
+#CROSSWORD 551
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+NIKOLAUS
+.V..E..T
+.OLEG..A
+....E..U
+....N..B
+....D..I
+....E..G
+........
+#SCRAMBLED
+NLBOLAUU
+.T..E..E
+.OISN..A
+....E..E
+....G..K
+....D..V
+....I..G
+........
+#END
+
+#CROSSWORD 552
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESETZES
+I..C..L.
+A..ULKIG
+C..A..S.
+O..DEGEN
+M..O....
+OBERHALB
+........
+#SCRAMBLED
+AESETOED
+I..E..N.
+S..HLKIL
+B..M..A.
+O..AEGEC
+S..O....
+GBZRUGLC
+........
+#END
+
+#CROSSWORD 553
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BRENNEND
+.E.A..O.
+.G.IGITT
+.A.R..E.
+.LYON.N.
+...B....
+...IST..
+........
+#SCRAMBLED
+BRNNREEN
+.G.A..O.
+.G.IYOTS
+.T.B..E.
+.AEII.N.
+...L....
+...TND..
+........
+#END
+
+#CROSSWORD 554
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLASSEN.
+.O..Y...
+.BRANNTE
+.E..D...
+.N..ROCH
+....O...
+....MAJA
+........
+#SCRAMBLED
+KNADOET.
+.N..A...
+.BRLYSNE
+.A..O...
+.H..RNCA
+....S...
+....MOJE
+........
+#END
+
+#CROSSWORD 555
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEEIGNET
+.I.N.A.R
+.L.S.C.O
+.I.I.H.C
+.G.D.T.K
+...E...E
+...R...N
+........
+#SCRAMBLED
+IIOGGREE
+.E.N.E.G
+.L.T.C.T
+.H.I.I.S
+.D.R.N.K
+...E...C
+...N...A
+........
+#END
+
+#CROSSWORD 556
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERAHNEN.
+M..E..E.
+IGEL..B.
+T..I..E.
+T..X..N.
+E.......
+RASIER..
+........
+#SCRAMBLED
+XNATNEE.
+M..E..E.
+NGTS..R.
+E..R..E.
+H..A..B.
+R.......
+IELIEI..
+........
+#END
+
+#CROSSWORD 557
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GENAGELT
+.I.B.I.A
+.M.HECHT
+.E.A.H.J
+.R.B.E.A
+...E...N
+...NUR.A
+........
+#SCRAMBLED
+NRNGAALT
+.M.B.I.A
+.E.EECIH
+.R.H.T.J
+.H.B.A.N
+...E...G
+...EUE.A
+........
+#END
+
+#CROSSWORD 558
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHENKEN
+.H..A..E
+.ARSCH.E
+.T..H...
+.EXODUS.
+.A..E...
+.U..MAO.
+........
+#SCRAMBLED
+SEHSCKEN
+.H..A..C
+.AEROE.S
+.T..H...
+.EDOXEH.
+.A..N...
+.U..MAU.
+........
+#END
+
+#CROSSWORD 559
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MEMOIREN
+.R.M.E..
+.N.ERIKA
+.T.L.Z..
+.E.EUER.
+...T.N..
+...TADEL
+........
+#SCRAMBLED
+TEINMTNR
+.R.E.L..
+.N.ERIKE
+.L.O.A..
+.E.ZUMR.
+...E.E..
+...TADME
+........
+#END
+
+#CROSSWORD 560
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KATAPULT
+A..T.R.U
+R..L.A.R
+O..A.L.N
+TAGS.T.I
+T......E
+ENTZUG.R
+........
+#SCRAMBLED
+KAANPIST
+A..A.O.U
+R..U.A.G
+E..L.L.U
+TTTL.G.T
+T......R
+EATZNR.R
+........
+#END
+
+#CROSSWORD 561
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PROSPEKT
+L.L.A..R
+U.Y.STAU
+N.M.S..P
+D.PIEP.P
+E...N...
+RESIDENZ
+........
+#SCRAMBLED
+IRLPPEET
+L.P.N..R
+U.E.SDAU
+R.M.S..Z
+T.EAKP.P
+E...N...
+SYSIDNPO
+........
+#END
+
+#CROSSWORD 562
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEEHREN.
+.M.I..I.
+.PUMA.C.
+.F.M..H.
+.A.LAUT.
+.H.E..I.
+.LERN.G.
+........
+#SCRAMBLED
+NETHMUU.
+.R.I..I.
+.PBMA.A.
+.C.R..E.
+.E.LAHE.
+.H.E..F.
+.LMIN.G.
+........
+#END
+
+#CROSSWORD 563
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PHILIPS.
+.U..N.U.
+.PULS.C.
+.E..I.H.
+.NORD.T.
+....E...
+....RUTE
+........
+#SCRAMBLED
+EOESIPH.
+.T..U.U.
+.RULL.C.
+.I..N.P.
+.NRHS.T.
+....P...
+....DUIE
+........
+#END
+
+#CROSSWORD 564
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ARMINIUS
+.U..E.N.
+.BERG.F.
+.I..E.U.
+.NARR.G.
+........
+........
+........
+#SCRAMBLED
+AGABNIUF
+.R..I.E.
+.IRSR.M.
+.E..E.U.
+.URNN.G.
+........
+........
+........
+#END
+
+#CROSSWORD 565
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FAHRTEN.
+U.I..H..
+NIE..E..
+K.R.....
+ETAPPE..
+..U.....
+..SAUER.
+........
+#SCRAMBLED
+EAHTEEN.
+U.I..H..
+AIF..U..
+R.E.....
+RTPPKA..
+..E.....
+..ESUNR.
+........
+#END
+
+#CROSSWORD 566
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LIMONADE
+.N.R..U.
+.D.THORN
+.I.E..C.
+.S.NACHT
+.C......
+.HIPPIE.
+........
+#SCRAMBLED
+LIMHNOIE
+.N.S..U.
+.E.DHRRC
+.H.T..C.
+.A.PDAOT
+.C......
+.NIPNIE.
+........
+#END
+
+#CROSSWORD 567
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESTELLT
+.U..X..E
+.G..AMIN
+.E..K..D
+.N..TOTE
+.......N
+.......Z
+........
+#SCRAMBLED
+NOZKGLLE
+.E..X..I
+.G..AETN
+.E..T..D
+.E..UTTM
+.......N
+.......S
+........
+#END
+
+#CROSSWORD 568
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEIHILFE
+R.N.N.A.
+EID.D.B.
+I.I.I.E.
+T.Z.SARI
+E...C...
+NEO.H...
+........
+#SCRAMBLED
+OHEEELHB
+N.I.N.A.
+ZID.I.B.
+I.I.D.E.
+T.I.SARI
+E...R...
+NCE.F...
+........
+#END
+
+#CROSSWORD 569
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZEITLANG
+.R.O.N.E
+.BOT.W.S
+.A.E.A.E
+.U.NUR.H
+.E.....N
+.RAD...T
+........
+#SCRAMBLED
+EEAUNETO
+.T.R.N.O
+.BZS.L.W
+.A.T.A.I
+.U.NGR.H
+.E.....N
+.RAD...E
+........
+#END
+
+#CROSSWORD 570
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DOPAMIN.
+.R.R..E.
+.K.GROG.
+.A....A.
+.NASE.T.
+......I.
+......V.
+........
+#SCRAMBLED
+TRPENNR.
+.I.R..A.
+.E.GOOA.
+.A....A.
+.GMSD.K.
+......I.
+......V.
+........
+#END
+
+#CROSSWORD 571
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFRUFEN
+R.E.R.R.
+S.R.ACHT
+E.R.L.O.
+N.A.TAL.
+..R...E.
+..AKZENT
+........
+#SCRAMBLED
+NUFTUFRH
+K.E.R.R.
+A.E.ARNR
+R.E.L.A.
+A.S.OAC.
+..N...E.
+..TLEZRT
+........
+#END
+
+#CROSSWORD 572
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PAARMAL.
+A..E.U..
+N..C.F..
+T..H.T..
+H..T.AUG
+E....K..
+R....TJA
+........
+#SCRAMBLED
+PEAHRUH.
+A..A.C..
+E..A.J..
+A..M.T..
+L..G.AUT
+N....T..
+K....RFT
+........
+#END
+
+#CROSSWORD 573
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PFLAUMEN
+.L.L..P.
+.A.BACH.
+.I.E....
+.R.NATUR
+........
+........
+........
+#SCRAMBLED
+PUIAAMPN
+.F.E..E.
+.T.RACH.
+.R.B....
+.N.LUALL
+........
+........
+........
+#END
+
+#CROSSWORD 574
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STOLPERN
+.O..H.A.
+.DADA.U.
+.E..L.C.
+.S..ACH.
+....N.E.
+....X.R.
+........
+#SCRAMBLED
+SOATLLCA
+.N..H.H.
+.DADE.U.
+.N..C.S.
+.R..APE.
+....E.O.
+....X.R.
+........
+#END
+
+#CROSSWORD 575
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERLAUF.
+.N.A..R.
+.E.ROSEN
+.R.I..S.
+.GAST.S.
+.I.S....
+.E.AFFE.
+........
+#SCRAMBLED
+NEALFUA.
+.V.N..G.
+.E.RORIE
+.S.I..S.
+.AETS.S.
+.F.F....
+.E.ARSR.
+........
+#END
+
+#CROSSWORD 576
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLINGONE
+.A..R..K
+.TENOR.E
+.I..L..L
+.NULL..N
+.U..E...
+.M..NETT
+........
+#SCRAMBLED
+RNITGKEE
+.E..E..N
+.LNNER.A
+.K..L..L
+.NULL..I
+.U..T...
+.M..OOTN
+........
+#END
+
+#CROSSWORD 577
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCRABBLE
+I..B.A.R
+P..W.I.G
+P..A...E
+EINSAM.B
+...C...E
+...HAGEN
+........
+#SCRAMBLED
+ELRNBBAE
+H..B.A.I
+P..W.E.G
+P..I...E
+EIRSBM.S
+...C...A
+...CAGAN
+........
+#END
+
+#CROSSWORD 578
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PUPILLEN
+.M..U..E
+.LYON..M
+.E..G..E
+.GOLEM.S
+.E.....I
+.NATUR.S
+........
+#SCRAMBLED
+PUSIUREN
+.M..O..E
+.NYUL..M
+.L..E..E
+.GELES.O
+.I.....P
+.MATNL.G
+........
+#END
+
+#CROSSWORD 579
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MANDARIN
+.N.U..D.
+.H.ZUSAH
+.A.E..H.
+.B.NATO.
+.E......
+.NENN...
+........
+#SCRAMBLED
+NNNDARAN
+.E.I..D.
+.H.AZSAA
+.O.E..H.
+.B.NUTH.
+.E......
+.UNMN...
+........
+#END
+
+#CROSSWORD 580
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STRUMPF.
+A.A.U...
+L.TASTEN
+S.T.T...
+ADE.E...
+..R.R...
+..N.NEU.
+........
+#SCRAMBLED
+MNTUUPA.
+T.S.E...
+L.TASEAN
+A.R.R...
+SDE.E...
+..R.T...
+..T.UFN.
+........
+#END
+
+#CROSSWORD 581
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TEILCHEN
+O.N.N..A
+R.N.NORD
+H.I....E
+ENGE...L
+I.......
+TRAMPEL.
+........
+#SCRAMBLED
+TENNCHEA
+E.E.L..E
+R.R.NIPL
+H.I....N
+NONG...L
+I.......
+TRAMEOD.
+........
+#END
+
+#CROSSWORD 582
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KONVENT.
+N..E.A..
+A..R.IHR
+P..F.R..
+PARA.O..
+...L.B..
+...L.IBM
+........
+#SCRAMBLED
+NRLLENB.
+K..A.A..
+N..R.IHR
+O..B.A..
+PRPT.O..
+...E.V..
+...F.IAM
+........
+#END
+
+#CROSSWORD 583
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HERRLICH
+.C.U..H.
+.UNS..O.
+.A.S..L.
+.D.ESTE.
+.O....R.
+.ROST.A.
+........
+#SCRAMBLED
+ARRCLHOH
+.O.T..H.
+.TNA..S.
+.S.O..L.
+.D.ESIE.
+.C....R.
+.SURU.E.
+........
+#END
+
+#CROSSWORD 584
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHNEIEN
+.H..R.I.
+.REIN.M.
+.I..T.E.
+.S..EURO
+.T......
+.IST....
+........
+#SCRAMBLED
+TCHSEIER
+.N..H.U.
+.IEIM.O.
+.N..T.S.
+.S..EIIN
+.T......
+.RER....
+........
+#END
+
+#CROSSWORD 585
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RASCHELN
+.N.L..A.
+.RIESIG.
+.U.M..E.
+.FIEL.R.
+...N....
+...TOFU.
+........
+#SCRAMBLED
+RENCHGLE
+.N.S..R.
+.MEOAIF.
+.U.A..I.
+.LILE.R.
+...S....
+...NTFU.
+........
+#END
+
+#CROSSWORD 586
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCANNEN.
+.A..I.E.
+.R..KAUZ
+.D..O.L.
+.ISST.I.
+.F..I.C.
+.FERN.H.
+........
+#SCRAMBLED
+NCFSAEN.
+.A..H.E.
+.R..KNUD
+.Z..O.L.
+.SSIT.I.
+.N..I.C.
+.FEIR.A.
+........
+#END
+
+#CROSSWORD 587
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FESTLICH
+O.E.E.R.
+RAR.B.E.
+M.I.H.M.
+EHE.A.E.
+L...F...
+L...TURM
+........
+#SCRAMBLED
+EERTOHAH
+L.M.E.R.
+MFR.E.E.
+S.F.H.M.
+LIT.E.E.
+C...I...
+A...LURB
+........
+#END
+
+#CROSSWORD 588
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FAHRZEUG
+A..O.R.E
+C..SOG.M
+K..A.E.E
+EMIR.H.R
+L..I.E.K
+NATO.N.T
+........
+#SCRAMBLED
+SAEOZIUE
+A..O.R.G
+M..EAG.M
+K..E.F.A
+ECLR.T.R
+I..H.E.K
+NRTO.N.H
+........
+#END
+
+#CROSSWORD 589
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANRUFEN.
+.O.N..E.
+.M.GINGE
+.A.N..A.
+.D.ACHT.
+.E.D..I.
+.NIE..V.
+........
+#SCRAMBLED
+AENUFAN.
+.O.I..E.
+.N.ANRHN
+.D.E..G.
+.E.GCAV.
+.E.D..M.
+.NII..T.
+........
+#END
+
+#CROSSWORD 590
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERBITTEN
+.A.N..R.
+.S.NUTZ.
+.C.E....
+.HONDA..
+........
+........
+........
+#SCRAMBLED
+TZBENANT
+.N.E..A.
+.R.SREN.
+.C.I....
+.HOTUD..
+........
+........
+........
+#END
+
+#CROSSWORD 591
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MANCHMAL
+A.E..A.I
+G.PEIN.C
+I.A..G.H
+S.LISE.T
+C....L.E
+HEXE.S.N
+........
+#SCRAMBLED
+EANLAMAX
+S.C..G.I
+A.HSIM.C
+T.G..C.H
+P.LISL.I
+E....E.N
+EEAE.H.N
+........
+#END
+
+#CROSSWORD 592
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ALPTRAUM
+.I.H.F..
+.C.EIFER
+.H.M.E..
+.T.ARNE.
+........
+........
+........
+#SCRAMBLED
+FICPRFUN
+.L.E.A..
+.M.HTAHR
+.A.E.M..
+.T.ERIE.
+........
+........
+........
+#END
+
+#CROSSWORD 593
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RENTNER.
+.R..A...
+.N..CHIC
+.E..H...
+.SAFT...
+.T......
+.ORLANDO
+........
+#SCRAMBLED
+RHANNEA.
+.R..T...
+.I..ROEC
+.A..H...
+.SNCF...
+.T......
+.TRLONDE
+........
+#END
+
+#CROSSWORD 594
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLIPPEN.
+.E.O.T..
+.B.K.LUX
+.E.A.I..
+.N.LICHT
+.....H..
+.....ENG
+........
+#SCRAMBLED
+KLEEOPH.
+.B.E.N..
+.H.I.LAX
+.P.U.I..
+.E.LICNT
+.....T..
+.....FNG
+........
+#END
+
+#CROSSWORD 595
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MORPHIN.
+.P.L..E.
+.OLAF.G.
+.S.T..A.
+.S.ZART.
+.U....I.
+.MOLL.V.
+........
+#SCRAMBLED
+TSMPMZN.
+.P.L..O.
+.OLRA.G.
+.S.L..F.
+.I.ITOA.
+.E....V.
+.HALR.U.
+........
+#END
+
+#CROSSWORD 596
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KNUDDELN
+N..A..A.
+ABEND.S.
+S..D..S.
+T..Y..O.
+........
+........
+........
+#SCRAMBLED
+DAUESKTN
+N..D..A.
+SLYAE.N.
+S..D..N.
+B..D..O.
+........
+........
+........
+#END
+
+#CROSSWORD 597
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KALKUTTA
+.N.O.O.R
+.KUR.C.A
+.A.A.H.B
+.MONAT.I
+.....E.E
+.....REN
+........
+#SCRAMBLED
+OAEKRKAU
+.N.T.B.C
+.KUA.R.O
+.A.L.T.O
+.MHNAT.I
+.....E.N
+.....AER
+........
+#END
+
+#CROSSWORD 598
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+UNTERTAN
+.A.C.A.A
+.G.H.BUH
+.E.E.E.R
+.L.L.LAU
+...O.L.N
+...N.EKG
+........
+#SCRAMBLED
+NNOURLAE
+.U.C.N.L
+.G.U.BLL
+.E.A.E.R
+.T.A.HAH
+...E.T.A
+...N.EKG
+........
+#END
+
+#CROSSWORD 599
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ILLINOIS
+H..M..M.
+RAUM..H.
+...E..O.
+...RIET.
+...Z..E.
+...U..P.
+........
+#SCRAMBLED
+ELTUOIII
+R..O..M.
+HMLH..Z.
+...S..M.
+...UIEA.
+...N..R.
+...E..P.
+........
+#END
+
+#CROSSWORD 600
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANZEIGEN
+N..B.E.I
+BUDE.M.Z
+L..N.O.Z
+IDEE.C.A
+C....H..
+KOPF.T..
+........
+#SCRAMBLED
+BIZLEENN
+N..A.E.Z
+BZDI.M.P
+E..G.O.D
+UNCE.C.A
+E....H..
+KOIF.T..
+........
+#END
+
+#CROSSWORD 601
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGELINA
+P.E..N.N
+FEHL.D.B
+E.I..E.R
+L.LEER.U
+..F....C
+..EGON.H
+........
+#SCRAMBLED
+ENHELILB
+P.E..N.R
+ENGU.C.A
+E.I..R.N
+O.HAFL.E
+..F....D
+..EGNE.L
+........
+#END
+
+#CROSSWORD 602
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BOSHAFT.
+A.T.U...
+U.A.FLOP
+C.N.S...
+H.K.AFFE
+....T...
+....ZEHN
+........
+#SCRAMBLED
+LHSHOFT.
+O.T.U...
+C.A.SEPE
+U.F.A...
+A.F.FNKA
+....T...
+....ZBHN
+........
+#END
+
+#CROSSWORD 603
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUSGEHEN
+.M.E.I.E
+.HUI.M.U
+.E.E.M.L
+.RAR.L.I
+.....E.C
+.....RUH
+........
+#SCRAMBLED
+ULSUEHUN
+.E.M.E.E
+.IUI.L.M
+.H.E.E.H
+.RER.G.M
+.....A.C
+.....RAI
+........
+#END
+
+#CROSSWORD 604
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPIELEN.
+T.H.O.O.
+A.R.C.R.
+C...K.B.
+H...EBER
+E...R.R.
+L...NATO
+........
+#SCRAMBLED
+OEEPESH.
+T.C.O.O.
+E.A.R.E.
+C...K.B.
+R...RBNR
+L...I.L.
+H...NATR
+........
+#END
+
+#CROSSWORD 605
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OMELETT.
+.A.U..A.
+.GEIL.U.
+.E.G..F.
+.R.INDEM
+........
+........
+........
+#SCRAMBLED
+EUELETT.
+.O.A..N.
+.EIDR.U.
+.F.G..L.
+.G.EMIAM
+........
+........
+........
+#END
+
+#CROSSWORD 606
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEHALTEN
+U..L..W.
+D..IKEA.
+D..A..L.
+E..SIND.
+L.......
+NEID....
+........
+#SCRAMBLED
+ELHALAWN
+I..D..T.
+D..IIEU.
+L..D..L.
+N..SEBA.
+D.......
+NEKE....
+........
+#END
+
+#CROSSWORD 607
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VASELINE
+.U.R.N..
+.S.I.SEH
+.G.C.E..
+.A.H.LAG
+.N......
+.GELL...
+........
+#SCRAMBLED
+EASALINH
+.U.R.C..
+.L.G.EEH
+.S.S.L..
+.V.N.GEG
+.N......
+.EILA...
+........
+#END
+
+#CROSSWORD 608
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PFLEGER.
+A.A..U..
+H.N..LOK
+..D..E..
+..EGON..
+........
+........
+........
+#SCRAMBLED
+HRLEOEP.
+A.A..E..
+N.F..LDN
+..K..E..
+..UGOG..
+........
+........
+........
+#END
+
+#CROSSWORD 609
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINDERN.
+I.A..E..
+EUCH.F..
+R.K..E..
+V.T..RAD
+O....A..
+NEID.T..
+........
+#SCRAMBLED
+IENDKHF.
+A.R..E..
+UDOR.D..
+R.H..E..
+V.T..IAE
+C....A..
+NEIN.T..
+........
+#END
+
+#CROSSWORD 610
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHICHT.
+.A..A.H.
+.B..PIEP
+.A..R.R.
+.R..INES
+.E....S.
+.TROCKEN
+........
+#SCRAMBLED
+SCHKICH.
+.A..I.S.
+.R..PHEN
+.T..R.B.
+.R..SAEE
+.T....C.
+.PROANEI
+........
+#END
+
+#CROSSWORD 611
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STREBEN.
+A..I.L..
+B..SIEH.
+B....N..
+E....DIX
+R.......
+NOTFALLS
+........
+#SCRAMBLED
+RESNDTT.
+A..O.L..
+B..LNEH.
+B....I..
+E....FIN
+R.......
+XSEBASLI
+........
+#END
+
+#CROSSWORD 612
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INVESTOR
+R.I.T.H.
+E.O.IHN.
+..L.M.E.
+..ALM.H.
+....E.I.
+....NANO
+........
+#SCRAMBLED
+NANESTER
+E.M.H.N.
+H.L.IOV.
+..O.A.E.
+..INM.H.
+....T.I.
+....RLIO
+........
+#END
+
+#CROSSWORD 613
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HELLWACH
+.R..E.E.
+.RAVIOLI
+.E..T.L.
+.GOYA.O.
+.E..U...
+.N..STIL
+........
+#SCRAMBLED
+OSLIERTH
+.H..E.E.
+.YAVOLWI
+.E..A.R.
+.GEAC.O.
+.L..L...
+.N..LTIU
+........
+#END
+
+#CROSSWORD 614
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WERKZEUG
+.I..E.L.
+.SIEH.F.
+.K..N...
+.ARKTIS.
+.L..E...
+.T..NACH
+........
+#SCRAMBLED
+EEKILEWG
+.K..E.Z.
+.STEH.F.
+.U..N...
+.SNCIIA.
+.L..H...
+.T..KARR
+........
+#END
+
+#CROSSWORD 615
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INFERNO.
+.I..U.B.
+.EWIG.H.
+.L..B.U.
+.S..YETI
+........
+........
+........
+#SCRAMBLED
+IHNLRWO.
+.I..U.N.
+.UEEB.F.
+.I..I.S.
+.B..EGTY
+........
+........
+........
+#END
+
+#CROSSWORD 616
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SEITLICH
+Z..O..R.
+E..SCHAF
+N..K..C.
+ERGAB.K.
+...N..E.
+...AMOR.
+........
+#SCRAMBLED
+SNACLHEH
+Z..O..R.
+E..EKRKO
+C..T..C.
+IRGBS.A.
+...N..E.
+...AMFI.
+........
+#END
+
+#CROSSWORD 617
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEDAUERT
+E..U.R..
+NEIGEN..
+E....A..
+SPUREN..
+E....N..
+NORD.T..
+........
+#SCRAMBLED
+DTPEEREU
+A..N.R..
+TEIOEN..
+E....E..
+ADURUR..
+E....N..
+NGGS.N..
+........
+#END
+
+#CROSSWORD 618
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERGANGEN
+S..K..M.
+S..TOKIO
+I..I..T.
+G..ECHT.
+......E.
+......R.
+........
+#SCRAMBLED
+ERTOKGHN
+S..N..A.
+I..STEMG
+C..I..T.
+I..EORG.
+......E.
+......K.
+........
+#END
+
+#CROSSWORD 619
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESPENST
+.V.A..P.
+.E.POPEL
+.R.R..N.
+.E.IPAD.
+.S.K..E.
+.TRAB.N.
+........
+#SCRAMBLED
+TENPENSG
+.O.A..P.
+.E.PIPER
+.A.B..V.
+.E.RLRD.
+.S.K..P.
+.EATS.N.
+........
+#END
+
+#CROSSWORD 620
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMORDET
+.R..E.C.
+.NAVI.K.
+.T..S.E.
+.E..ERNA
+........
+........
+........
+#SCRAMBLED
+EEMGTRRA
+.S..E.C.
+.NOIR.K.
+.T..E.V.
+.A..EDNE
+........
+........
+........
+#END
+
+#CROSSWORD 621
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BESTIMMT
+.N..M.U.
+.GRAM.S.
+.E..U.K.
+.LEONIE.
+......T.
+......E.
+........
+#SCRAMBLED
+SMEIIEMT
+.M..M.B.
+.EGKN.A.
+.E..N.R.
+.LUOSTU.
+......T.
+......E.
+........
+#END
+
+#CROSSWORD 622
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSTALT.
+D..E..H.
+LOSLEGEN
+E..E..O.
+R..FELD.
+...O..O.
+...NIERE
+........
+#SCRAMBLED
+LTEFTNL.
+D..O..H.
+NOAEESSN
+E..E..L.
+R..AEOD.
+...O..E.
+...LIGRE
+........
+#END
+
+#CROSSWORD 623
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RASSIST.
+E..P..R.
+N..ORKAN
+T..T..K.
+N..TRAT.
+E..E..O.
+REIN..R.
+........
+#SCRAMBLED
+RATSTRT.
+K..K..A.
+R..REPIN
+T..N..I.
+N..RSAT.
+E..E..O.
+ESRN..O.
+........
+#END
+
+#CROSSWORD 624
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEKLAUEN
+O..A..L.
+X..NAVI.
+E..K..X.
+N..AKTIV
+......E.
+......R.
+........
+#SCRAMBLED
+BEEXAIVN
+X..A..N.
+U..LRVE.
+K..K..E.
+K..AOLIA
+......T.
+......N.
+........
+#END
+
+#CROSSWORD 625
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINGEHEN
+I..E.I..
+T..S.LSD
+Z..I.F..
+E..ESTE.
+...G....
+...TRAF.
+........
+#SCRAMBLED
+IIEGAHIN
+R..S.E..
+T..E.HFD
+Z..I.F..
+E..TSEL.
+...G....
+...SETN.
+........
+#END
+
+#CROSSWORD 626
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KANTINE.
+N..U..I.
+EIER..T.
+I..I..E.
+F..NIELS
+E.......
+NABEL...
+........
+#SCRAMBLED
+IANTISE.
+I..I..U.
+INEN..E.
+I..E..L.
+F..RTELK
+E.......
+ANBEN...
+........
+#END
+
+#CROSSWORD 627
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GOLIATH.
+.U.G.E..
+.TAILLE.
+.E.T.E..
+.N.TAFT.
+.....O..
+.....NEO
+........
+#SCRAMBLED
+GELOATA.
+.O.N.G..
+.TLINEE.
+.F.T.I..
+.L.TAET.
+.....H..
+.....UEO
+........
+#END
+
+#CROSSWORD 628
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABDRUCK.
+P.E..R..
+F.POKAL.
+E.O..C..
+LITT.K..
+.....E..
+.....RAU
+........
+#SCRAMBLED
+LBDAKCA.
+K.T..O..
+E.PKFAI.
+L.O..C..
+REET.U..
+.....P..
+.....RRU
+........
+#END
+
+#CROSSWORD 629
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLAUSEN.
+R..M..A.
+EUCH..S.
+M..A..E.
+D..URIN.
+...E....
+...NUR..
+........
+#SCRAMBLED
+FHNUSEN.
+U..R..A.
+EAMU..S.
+C..R..E.
+E..ULIN.
+...D....
+...MRA..
+........
+#END
+
+#CROSSWORD 630
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WISCHEN.
+.N.H..I.
+.HORT.L.
+.A.I....
+.BUSEN..
+.E.T....
+.R.ILSE.
+........
+#SCRAMBLED
+NRLCHIW.
+.B.H..O.
+.SETT.U.
+.S.I....
+.NSAIR..
+.E.H....
+.N.ILEE.
+........
+#END
+
+#CROSSWORD 631
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEKLOPFT
+E..A..E.
+HOHN..B.
+O..D..R.
+FILET.U.
+F.....A.
+TERRIER.
+........
+#SCRAMBLED
+GTILBAET
+L..A..E.
+HORN..O.
+R..D..O.
+PEIET.U.
+F.....F.
+FREHEKR.
+........
+#END
+
+#CROSSWORD 632
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGEHEN.
+.A..I...
+.C..NAIV
+.H..T...
+.HELENE.
+.E..R...
+.R..NIL.
+........
+#SCRAMBLED
+AIHEVNC.
+.T..I...
+.E..NEIH
+.H..N...
+.GELEAA.
+.E..R...
+.N..RNL.
+........
+#END
+
+#CROSSWORD 633
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WALKMAN.
+.B..I...
+.E..TRAB
+.N..T...
+.D..ELKE
+........
+........
+........
+#SCRAMBLED
+BEAEANR.
+.B..K...
+.M..TLDW
+.K..T...
+.L..NEAI
+........
+........
+........
+#END
+
+#CROSSWORD 634
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FUNDORT.
+.D.Y..R.
+.S.NABEL
+.S.A..F.
+.ROMA.F.
+...I....
+...KUBUS
+........
+#SCRAMBLED
+RUNDLUS.
+.I.Y..U.
+.B.AABEO
+.D.N..O.
+.RFFA.K.
+...T....
+...SMSRF
+........
+#END
+
+#CROSSWORD 635
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EIGENTUM
+.N..A..A
+.SPRIT.G
+.T..R..A
+.ANBOT.Z
+.N..B..I
+.ZIVIL.N
+........
+#SCRAMBLED
+EITNVGEB
+.T..I..N
+.SPMAL.N
+.T..R..A
+.AORGT.Z
+.N..I..I
+.ZBIUA.N
+........
+#END
+
+#CROSSWORD 636
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEISTERN
+E..T..I.
+K..UFOS.
+A..B..O.
+P..ECHT.
+P.....T.
+TAFEL.O.
+........
+#SCRAMBLED
+GTINELER
+E..E..O.
+O..UFTS.
+T..B..O.
+K..ECHT.
+S.....T.
+IAFAP.P.
+........
+#END
+
+#CROSSWORD 637
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEREICH.
+A.I.R...
+ZIELEN..
+O.C.....
+O.HERAB.
+K.E.....
+A.RATTEN
+........
+#SCRAMBLED
+CEAEAEH.
+Z.I.L...
+OIEANE..
+R.N.....
+R.HEOIT.
+T.R.....
+B.RAKCBE
+........
+#END
+
+#CROSSWORD 638
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZULASSEN
+I.E..K..
+ECKE.A..
+L.T..L..
+L.I..AUA
+O.O.....
+SINNVOLL
+........
+#SCRAMBLED
+LAIUSSNN
+I.V..L..
+ECTE.A..
+A.K..L..
+L.S..LEU
+O.E.....
+ZOINLOKA
+........
+#END
+
+#CROSSWORD 639
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+CADILLAC
+.N..I..A
+.Z..PULS
+.U..P..S
+.TEUER.I
+.U.....U
+.NASEN.S
+........
+#SCRAMBLED
+CLLNELAI
+.U..R..P
+.Z..ENUS
+.A..I..S
+.TNSAE.U
+.U.....D
+.PAUIC.S
+........
+#END
+
+#CROSSWORD 640
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HOCHGING
+U.O.A.E.
+B.C.LYON
+E.K.E...
+R.P.REUE
+..I.I...
+..TIEF..
+........
+#SCRAMBLED
+KOCHTUGI
+E.O.I.F.
+L.C.HYUN
+E.E.O...
+R.P.RIGI
+..A.N...
+..EEEB..
+........
+#END
+
+#CROSSWORD 641
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHARADE
+C.E.U..R
+H.RABE.H
+A.M.I..E
+M.IHN..B
+..N....E
+..EID..N
+........
+#SCRAMBLED
+SEHAIANE
+B.R.H..D
+E.RDBI.H
+A.N.U..E
+M.RMN..C
+..C....I
+..EEA..H
+........
+#END
+
+#CROSSWORD 642
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PATSCHE.
+E.H..A..
+R.E..BAI
+I.O..E..
+O.DRAN..
+D.O.....
+E.RITTER
+........
+#SCRAMBLED
+REIHCEA.
+D.O..B..
+E.E..TAA
+T.O..T..
+I.EROA..
+D.S.....
+R.RIHNEP
+........
+#END
+
+#CROSSWORD 643
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WALDEMAR
+E.A..O.A
+GAUL.S.M
+F.E..C.A
+U.ROCH.D
+H....E.A
+R....EIN
+........
+#SCRAMBLED
+WAAALIHA
+F.R..C.R
+ROUD.S.A
+E.E..C.A
+M.GMOL.D
+H....E.U
+A....EEN
+........
+#END
+
+#CROSSWORD 644
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DIAGRAMM
+I.N..U..
+CATO.G..
+H.E..E..
+T.NEUN..
+E.N.....
+R.EBENE.
+........
+#SCRAMBLED
+TINOCMEE
+R.N..D..
+MAER.G..
+H.T..E..
+G.UEUN..
+A.N.....
+I.ABENE.
+........
+#END
+
+#CROSSWORD 645
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BERATER.
+.I.P..E.
+.N.PRAG.
+.W.E..I.
+.A.TAGES
+.N.I..R.
+.DITO.T.
+........
+#SCRAMBLED
+WATPEAR.
+.D.P..E.
+.N.AIAG.
+.B.E..I.
+.E.TEGTS
+.R.I..I.
+.ROTR.N.
+........
+#END
+
+#CROSSWORD 646
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+OBJEKTIV
+F.U.I..I
+T.N.RUTE
+..G.S..R
+..E.TURM
+..N.E..A
+..SONY.L
+........
+#SCRAMBLED
+RUREKLTV
+F.I.I..Y
+M.N.RGTE
+..U.S..N
+..E.IBJT
+..U.E..A
+..OSON.T
+........
+#END
+
+#CROSSWORD 647
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+URKNALL.
+N..A..I.
+K..SAMEN
+R..H..S.
+AUTOR.T.
+U..R....
+T..NEO..
+........
+#SCRAMBLED
+TIRUNLT.
+S..A..K.
+K..UAMEN
+R..H..N.
+ARTUR.N.
+A..S....
+O..LEO..
+........
+#END
+
+#CROSSWORD 648
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KONFLIKT
+.K.A.H..
+.I.M.RUH
+.N.O....
+.A.SONJA
+.W......
+.AUSPUFF
+........
+#SCRAMBLED
+KFUFOIKU
+.A.K.A..
+.A.M.TJL
+.N.H....
+.A.FOHNN
+.W......
+.IUSPROS
+........
+#END
+
+#CROSSWORD 649
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MENSCHEN
+.S..O..O
+.STICH.T
+.E..K..A
+.X..PAAR
+....I...
+....TEX.
+........
+#SCRAMBLED
+MEACCHNI
+.S..O..O
+.TAIXA.X
+.E..K..H
+.E..PSTT
+....N...
+....RES.
+........
+#END
+
+#CROSSWORD 650
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWARTET
+.R.R..R.
+.SATT.P.
+.C.U..I.
+.H.SOLCH
+.U....H.
+.FLOP.T.
+........
+#SCRAMBLED
+HUWARTEP
+.R.R..C.
+.SROF.U.
+.C.T..I.
+.O.TPLSG
+.A....H.
+.LTHE.T.
+........
+#END
+
+#CROSSWORD 651
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEORTET.
+R.H..R..
+I.RUSSE.
+M.E..T..
+MONETEN.
+.....N..
+.....SAH
+........
+#SCRAMBLED
+ASSTNET.
+E.E..R..
+I.HNSRR.
+M.E..T..
+MOTEUER.
+.....N..
+.....OGH
+........
+#END
+
+#CROSSWORD 652
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEHETZT.
+.I..U.E.
+.FAHNEN.
+.E..T.O.
+.RUHE.R.
+........
+........
+........
+#SCRAMBLED
+EHHENZE.
+.E..E.H.
+.FAENOU.
+.R..T.G.
+.RITT.U.
+........
+........
+........
+#END
+
+#CROSSWORD 653
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFSATZ.
+D..E.R..
+REIN.E..
+E..A.P..
+S..T.PUR
+S....E..
+E....NIL
+........
+#SCRAMBLED
+AUFSATN.
+D..A.E..
+RSIP.U..
+E..E.R..
+E..P.ZSR
+T....E..
+E....NIL
+........
+#END
+
+#CROSSWORD 654
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLANGE
+.N.E.O.T
+.N.G.T.H
+...E.A.I
+...NUR.K
+........
+........
+........
+#SCRAMBLED
+RNHNNNGT
+.S.E.O.A
+.L.A.E.T
+...G.C.I
+...EUH.K
+........
+........
+........
+#END
+
+#CROSSWORD 655
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABHALTEN
+L.Y..S..
+L.D..UNO
+I.R..N..
+A.AIDA..
+N....M..
+Z....IHR
+........
+#SCRAMBLED
+IHIMRTBA
+L.N..S..
+L.A..UIO
+N.D..E..
+A.ZNDA..
+L....A..
+N....HYR
+........
+#END
+
+#CROSSWORD 656
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZUGESAGT
+O.R.I.E.
+G.I.GAST
+..N.M.E.
+..SAU.T.
+..E.N.Z.
+..N.DITO
+........
+#SCRAMBLED
+IZEGSGGT
+O.A.E.U.
+O.I.ZRST
+..N.G.E.
+..SAN.T.
+..E.U.D.
+..N.MITA
+........
+#END
+
+#CROSSWORD 657
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GERICHT.
+E..N..R.
+FRIST.O.
+E..E..C.
+H..LECK.
+L.....E.
+TOPF..N.
+........
+#SCRAMBLED
+GHTTOEI.
+C..H..P.
+FRIFR.O.
+E..L..E.
+N..ERSE.
+K.....N.
+TCEC..L.
+........
+#END
+
+#CROSSWORD 658
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEFURZT.
+.I..I.R.
+.S..SAAT
+....I.V.
+....KIES
+....E.R.
+....NASS
+........
+#SCRAMBLED
+ISZEEAT.
+.I..S.R.
+.S..SANT
+....I.V.
+....KARE
+....G.R.
+....UFSI
+........
+#END
+
+#CROSSWORD 659
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SKEPSIS.
+.A..T...
+.UNFALL.
+.T..A...
+.I..TJA.
+.O......
+.NUSS...
+........
+#SCRAMBLED
+AKAPSEI.
+.I..T...
+.NTFALL.
+.U..J...
+.S..STA.
+.O......
+.SUNS...
+........
+#END
+
+#CROSSWORD 660
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHARADE
+E.E..N..
+N.I..SAU
+I.M..E..
+LKW..H..
+..E..E..
+..HYMNE.
+........
+#SCRAMBLED
+SEHHNMWR
+A.E..A..
+D.E..ISE
+A.M..U..
+EKL..H..
+..C..E..
+..NYINE.
+........
+#END
+
+#CROSSWORD 661
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERLAUB.
+I..A.N..
+E..K.TUN
+R..E.E..
+T..NERZ.
+E.......
+LEUTNANT
+........
+#SCRAMBLED
+ERRKAEB.
+Z..U.T..
+L..E.NUN
+E..U.V..
+I..NEAN.
+E.......
+LEATTRNT
+........
+#END
+
+#CROSSWORD 662
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEBOHRT.
+.R.R.E..
+.BELEGEN
+.A.A.E..
+.U.N.LAU
+.E.D....
+.RHODOS.
+........
+#SCRAMBLED
+GEOBHLT.
+.B.R.R..
+.RGDAOEE
+.L.A.E..
+.E.E.RNU
+.A.D....
+.OHEUNS.
+........
+#END
+
+#CROSSWORD 663
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERBITTEN
+I.A.O.N.
+M.S.DITO
+E.T...L.
+RHEIN.E.
+..L...I.
+..NIL.N.
+........
+#SCRAMBLED
+TENTINEI
+L.A.N.B.
+M.S.DRTO
+L.I...I.
+RIEHN.E.
+..E...I.
+..OLT.N.
+........
+#END
+
+#CROSSWORD 664
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WANDERN.
+.L.I..I.
+.GOSS.C.
+.E.T..K.
+.BLAU.I.
+.R.N....
+.A.ZIVIL
+........
+#SCRAMBLED
+AWEDSIN.
+.A.K..I.
+.LOES.C.
+.N.L..U.
+.BIAR.I.
+.R.N....
+.T.ZGVIL
+........
+#END
+
+#CROSSWORD 665
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KORREKT.
+.U..R.R.
+.T..DIA.
+.E..E.U.
+.N..NETT
+........
+........
+........
+#SCRAMBLED
+UIOEKTR.
+.K..T.U.
+.R..DER.
+.E..E.T.
+.N..TARN
+........
+........
+........
+#END
+
+#CROSSWORD 666
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESINNT.
+.I..I.O.
+.N..KAM.
+.H..O.A.
+.O..LUTZ
+.R..A.E.
+.NAVI.N.
+........
+#SCRAMBLED
+GTOVENM.
+.U..I.S.
+.L..NTO.
+.A..A.O.
+.N..IAAZ
+.R..H.N.
+.NEII.K.
+........
+#END
+
+#CROSSWORD 667
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BRUNNEN.
+.E..O...
+.N..RABE
+.T..F...
+.I..OST.
+.E..L...
+.R..KIPP
+........
+#SCRAMBLED
+BBNPSAL.
+.E..U...
+.T..OEFP
+.N..R...
+.O..RIT.
+.R..E...
+.E..KINN
+........
+#END
+
+#CROSSWORD 668
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RAUCHER.
+.R.A..O.
+.E.BISS.
+.A.A..A.
+.LERN.R.
+...E..I.
+...TENOR
+........
+#SCRAMBLED
+NEACRIR.
+.R.A..E.
+.A.SHEB.
+.U.O..R.
+.LTAI.R.
+...S..E.
+...OERAN
+........
+#END
+
+#CROSSWORD 669
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GLIEDER.
+.E..I.A.
+.VERS.U.
+.I..K.C.
+.TOTO.H.
+.E....E.
+.NIEMAND
+........
+#SCRAMBLED
+GTIDIER.
+.H..K.A.
+.VESL.O.
+.I..E.C.
+.EUTN.R.
+.E....A.
+.OIEMEND
+........
+#END
+
+#CROSSWORD 670
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFSAGEN
+N..P..C.
+TOBEN.H.
+E..N..S.
+NORD..E.
+N..E....
+EPHRAIM.
+........
+#SCRAMBLED
+MFOPONEE
+G..P..C.
+EABTN.H.
+E..N..S.
+USRD..R.
+E..A....
+NNHNAIE.
+........
+#END
+
+#CROSSWORD 671
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BETREUEN
+A..U..T.
+M..HEIA.
+B..I..G.
+I..GEHEN
+........
+........
+........
+#SCRAMBLED
+RMETGUEH
+U..B..A.
+E..TIIA.
+E..E..G.
+I..HENBN
+........
+........
+........
+#END
+
+#CROSSWORD 672
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TORNADO.
+.L.A..M.
+.Y.MYRA.
+.M.E....
+.PINGUIN
+.I......
+.ASTA...
+........
+#SCRAMBLED
+ONAIAER.
+.L.U..N.
+.Y.ANTR.
+.M.D....
+.TSYGAIO
+.M......
+.AIMP...
+........
+#END
+
+#CROSSWORD 673
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+UMKEHREN
+.A..U.M.
+.UFOS.S.
+.E..S...
+.RAKETEN
+....I...
+....NIE.
+........
+#SCRAMBLED
+UKMESRSU
+.A..N.M.
+.UIEO.H.
+.E..E...
+.NARKTSN
+....F...
+....EIE.
+........
+#END
+
+#CROSSWORD 674
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+RAMADAN.
+A.A.E.A.
+P.N.MAGD
+P.F...E.
+O.RODIN.
+R.E.....
+T.DANZIG
+........
+#SCRAMBLED
+IMAADAN.
+M.A.E.A.
+A.N.PDZI
+A.F...E.
+P.RORRN.
+T.E.....
+D.ADNGOG
+........
+#END
+
+#CROSSWORD 675
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VENEDIG.
+.R..O.E.
+.H..LENK
+.I..C.E.
+.E..HAI.
+.L....G.
+.TAFT.T.
+........
+#SCRAMBLED
+IKNGFCE.
+.R..E.E.
+.H..AGNH
+.I..O.E.
+.T..VTI.
+.L....E.
+.TALE.D.
+........
+#END
+
+#CROSSWORD 676
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HINGEBEN
+.N..R.R.
+.TAGS.B.
+.I..C.L.
+.MICH.I.
+....U.C.
+....FUHR
+........
+#SCRAMBLED
+HUNSCULI
+.N..M.R.
+.REGB.H.
+.G..C.B.
+.ENAI.I.
+....I.C.
+....FHTR
+........
+#END
+
+#CROSSWORD 677
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEIFALL.
+.I.L.O..
+.ENORM..
+.R.T.B..
+.N.T.ALM
+.....R..
+.....DOW
+........
+#SCRAMBLED
+NERWALT.
+.F.D.O..
+.MLORA..
+.I.B.L..
+.N.B.MLO
+.....I..
+.....ETR
+........
+#END
+
+#CROSSWORD 678
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANKLAGEN
+N..E..R.
+FACH..B.
+R..N..A.
+AMPEL.U.
+G.....E.
+ENTE..R.
+........
+#SCRAMBLED
+RNKNBNEN
+L..G..C.
+FLAH..R.
+E..E..A.
+AAPNA.M.
+E.....T.
+UGEE..R.
+........
+#END
+
+#CROSSWORD 679
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VIERZIG.
+.M..E.E.
+.MAMI.L.
+.U..T.E.
+.NULLEN.
+....O.K.
+....SITZ
+........
+#SCRAMBLED
+EIEKSIT.
+.M..L.E.
+.ZRZA.M.
+.N..E.E.
+.UOLUTN.
+....L.I.
+....VMGI
+........
+#END
+
+#CROSSWORD 680
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FITNESS.
+R..I..T.
+U..KALI.
+S..O..C.
+TESLA.K.
+...A..I.
+...I..G.
+........
+#SCRAMBLED
+SRENOUS.
+G..I..K.
+A..TILI.
+S..T..C.
+TESLA.K.
+...A..I.
+...F..I.
+........
+#END
+
+#CROSSWORD 681
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERNUNFT
+.R..R..A
+.BOCK..T
+.A..N..J
+.ULLA..A
+.E..L..N
+.N..LULA
+........
+#SCRAMBLED
+KNORUNAT
+.L..A..N
+.BLCE..T
+.L..N..J
+.UAAR..L
+.N..R..E
+.F..LUVA
+........
+#END
+
+#CROSSWORD 682
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PARKETT.
+E.A..I..
+RUDI.N..
+F....T..
+E....EID
+K.......
+TIER....
+........
+#SCRAMBLED
+PIRDEIK.
+E.K..E..
+TUEI.N..
+F....T..
+R....RIT
+A.......
+TDEA....
+........
+#END
+
+#CROSSWORD 683
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STICKIG.
+T..E..E.
+EXIL..W.
+I..L..O.
+F..OMEGA
+E.....E.
+NIKOTIN.
+........
+#SCRAMBLED
+STIELIL.
+E..E..F.
+IOIE..W.
+E..T..O.
+K..KMGGA
+N.....T.
+NXOICIE.
+........
+#END
+
+#CROSSWORD 684
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWUSST.
+.L..C.A.
+.MIRA.U.
+....N...
+....NEUN
+....E...
+....NEIN
+........
+#SCRAMBLED
+NRUNSST.
+.L..C.U.
+.AIEE.N.
+....W...
+....EUIG
+....A...
+....NENM
+........
+#END
+
+#CROSSWORD 685
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VORLEGEN
+O..E..I.
+R..X..N.
+D..I..I.
+ERIKA.G.
+R..O....
+EIGNEN..
+........
+#SCRAMBLED
+NDILINOV
+O..A..N.
+R..X..R.
+E..I..K.
+EREEG.E.
+R..I....
+OGGIEN..
+........
+#END
+
+#CROSSWORD 686
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERLEGEN.
+.E..E...
+.DESSOUS
+.E..P...
+.NAPALM.
+....N...
+....NEE.
+........
+#SCRAMBLED
+ASLSMEU.
+.E..E...
+.DESGORE
+.E..E...
+.NENALP.
+....P...
+....NEN.
+........
+#END
+
+#CROSSWORD 687
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+LOTTERIE
+.N.R.U..
+.K.E.BIO
+.E.I.I..
+.LOBEN..
+...E....
+...NAHM.
+........
+#SCRAMBLED
+LEOIERBR
+.N.E.I..
+.T.E.BAO
+.E.U.I..
+.LTOHN..
+...E....
+...NKIM.
+........
+#END
+
+#CROSSWORD 688
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEGONNEN
+.N..E..I
+.GELB..E
+.E..E..R
+.N..NELE
+....A...
+....NASS
+........
+#SCRAMBLED
+BENOENSI
+.N..G..N
+.GNNE..R
+.L..E..E
+.B..EALE
+....N...
+....EAES
+........
+#END
+
+#CROSSWORD 689
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINKAUF.
+.N.O.N..
+.TEMPO..
+.U.P....
+.STAUNEN
+...S....
+...SUCHE
+........
+#SCRAMBLED
+KINEOUF.
+.S.A.U..
+.NEMPU..
+.H.P....
+.NTCUOAE
+...N....
+...SSETN
+........
+#END
+
+#CROSSWORD 690
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PISTOLEN
+.N.H..T.
+.S.RICA.
+.E.O..G.
+.LENK.E.
+........
+........
+........
+#SCRAMBLED
+PELINLNO
+.T.E..E.
+.S.RIHK.
+.O.S..A.
+.GNTC.E.
+........
+........
+........
+#END
+
+#CROSSWORD 691
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SPRENGEN
+C..R.U.O
+HOHL.S.T
+E..A.T.A
+U..G.OHR
+........
+........
+........
+#SCRAMBLED
+GPLSRSOU
+E..E.A.A
+EHNU.R.T
+H..O.T.R
+N..G.OCH
+........
+........
+........
+#END
+
+#CROSSWORD 692
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEFIEHLT
+.H..I.O.
+.R..NORD
+.E..T.E.
+.N..RALF
+....A.E.
+....GEIL
+........
+#SCRAMBLED
+IEFBIHLE
+.R..I.N.
+.R..EHRD
+.E..T.T.
+.A..LEFO
+....O.L.
+....GENA
+........
+#END
+
+#CROSSWORD 693
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEDACHT.
+E.R.D...
+L.UMSO..
+E.C.....
+GEKREUZT
+E.E.....
+N.NETT..
+........
+#SCRAMBLED
+CNNTBHT.
+E.G.D...
+E.OMSL..
+E.C.....
+RETETUZE
+D.E.....
+E.URAK..
+........
+#END
+
+#CROSSWORD 694
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WICHTIG.
+A.H..B..
+F.LYRIK.
+F.O..Z..
+ESRA.A..
+........
+........
+........
+#SCRAMBLED
+WAIZRIB.
+Y.H..F..
+R.IEFCK.
+L.O..G..
+ASHT.A..
+........
+........
+........
+#END
+
+#CROSSWORD 695
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+INTERPOL
+H.A.A.H.
+M.L.VORM
+..O.I.E.
+..N.OHNE
+....L...
+....IDEE
+........
+#SCRAMBLED
+INTEREIL
+H.A.O.O.
+E.N.VNRA
+..M.I.E.
+..E.LHOM
+....O...
+....LDPH
+........
+#END
+
+#CROSSWORD 696
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESTEIN.
+.P.I..O.
+.HASE.B.
+...C..E.
+...HOLLE
+........
+........
+........
+#SCRAMBLED
+OILBHNE.
+.E.I..E.
+.SOAP.T.
+...E..E.
+...HCLSG
+........
+........
+........
+#END
+
+#CROSSWORD 697
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SIEDLER.
+.N..I.I.
+.F..V.C.
+.E..I.H.
+.RHEA.T.
+.N....I.
+.OPA..G.
+........
+#SCRAMBLED
+SIPDHER.
+.G..I.E.
+.F..V.N.
+.E..L.A.
+.AHCI.T.
+.N....I.
+.OER..I.
+........
+#END
+
+#CROSSWORD 698
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWONNEN
+E.E.A..E
+T.NACH.E
+U.I.H...
+E.GIBT..
+....A...
+....RUCK
+........
+#SCRAMBLED
+AEHIWOGE
+E.E.E..E
+T.NAAN.K
+U.N.H...
+E.CTBN..
+....I...
+....RUCG
+........
+#END
+
+#CROSSWORD 699
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DOMINIK.
+.R.N.N..
+.G.D.DIX
+.I.E.E..
+.E.X.MUH
+........
+........
+........
+#SCRAMBLED
+NOMIHEK.
+.I.N.M..
+.X.D.UEI
+.I.E.X..
+.R.D.DNG
+........
+........
+........
+#END
+
+#CROSSWORD 700
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHWIMM.
+A..E.A..
+LOKI.R..
+V..T.L..
+E..EBEN.
+.....N..
+.....EIS
+........
+#SCRAMBLED
+VCNWIEM.
+A..L.A..
+MBES.R..
+I..H.O..
+E..LINK.
+.....E..
+.....ETS
+........
+#END
+
+#CROSSWORD 701
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERNENNEN
+H..I.O.A
+EIGNEN.C
+...K.S.H
+...AST.T
+...U.O..
+...F.PUH
+........
+#SCRAMBLED
+TRNENNOT
+U..N.H.H
+ESGANH.E
+...K.N.I
+...ASP.U
+...E.O..
+...F.ECI
+........
+#END
+
+#CROSSWORD 702
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANGETAN.
+M..N..A.
+I..GRAT.
+...E..A.
+...L..L.
+......I.
+......A.
+........
+#SCRAMBLED
+ENNAMIG.
+A..R..G.
+L..AANT.
+...L..A.
+...E..T.
+......I.
+......A.
+........
+#END
+
+#CROSSWORD 703
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FREILICH
+.A..I.H.
+.M..LEAR
+.P..I.P.
+.E..ELLE
+......I.
+......N.
+........
+#SCRAMBLED
+PAIIILER
+.L..E.R.
+.A..LCHH
+.F..E.P.
+.N..ILME
+......I.
+......E.
+........
+#END
+
+#CROSSWORD 704
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KASCHMIR
+A..A.A.A
+TIER.L.D
+J..D.H..
+AHOI.E..
+...F.U..
+...FERN.
+........
+#SCRAMBLED
+NJHRSMUF
+R..T.D.I
+AKEA.C.L
+A..D.H..
+IHOA.E..
+...I.A..
+...FEAR.
+........
+#END
+
+#CROSSWORD 705
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHIEBEN
+.I.H..I.
+.S.NEIN.
+.C....Z.
+.OVAL.E.
+......L.
+......N.
+........
+#SCRAMBLED
+HIVELICS
+.C.N..S.
+.N.EEIN.
+.N....Z.
+.IBLH.E.
+......O.
+......A.
+........
+#END
+
+#CROSSWORD 706
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STEFFEN.
+.R..R.I.
+.ETWA.L.
+.F..N...
+.FACKEL.
+....E...
+....NASE
+........
+#SCRAMBLED
+ATERAFE.
+.W..R.E.
+.ENFL.S.
+.C..N...
+.FKAFIL.
+....E...
+....NEST
+........
+#END
+
+#CROSSWORD 707
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFSCHUB
+.N.E..N.
+.SCHALT.
+......E.
+......N.
+........
+........
+........
+#SCRAMBLED
+EUNSFHET
+.A.L..A.
+.HCNBCN.
+......U.
+......S.
+........
+........
+........
+#END
+
+#CROSSWORD 708
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERBRACHT
+B..A..I.
+E..UFERN
+N..C..N.
+EUCH..T.
+...E..O.
+...NETT.
+........
+#SCRAMBLED
+UBORTCCB
+R..E..A.
+E..EEERT
+N..C..N.
+NUHH..T.
+...F..E.
+...TAIN.
+........
+#END
+
+#CROSSWORD 709
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MALAYSIA
+I..B.T..
+X..W.USS
+E..A.N..
+REIS.D..
+...C.E..
+...HING.
+........
+#SCRAMBLED
+MERXYCSE
+I..B.T..
+N..W.IAS
+H..A.N..
+IAUS.D..
+...E.S..
+...AILG.
+........
+#END
+
+#CROSSWORD 710
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GECHECKT
+E..E.R..
+F..X.EKG
+U..E.M..
+NARR.E..
+K..E....
+TREIB...
+........
+#SCRAMBLED
+IKKRECTE
+E..E.B..
+E..X.UEG
+A..E.M..
+EFRR.E..
+C..K....
+TRNGH...
+........
+#END
+
+#CROSSWORD 711
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABFAHRT.
+U..N.A..
+S..RUDER
+G..U....
+IMPFEN..
+B..E....
+T..NORD.
+........
+#SCRAMBLED
+GEOAFFM.
+R..N.A..
+R..HEDER
+A..U....
+UBTSTN..
+I..B....
+P..NURD.
+........
+#END
+
+#CROSSWORD 712
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FORTUNA.
+.P.E..B.
+.A.ISIS.
+...L..I.
+...ELEND
+......T.
+......H.
+........
+#SCRAMBLED
+FAOEINL.
+.N.A..B.
+.S.IUPT.
+...T..E.
+...RLEID
+......S.
+......H.
+........
+#END
+
+#CROSSWORD 713
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WILHELM.
+.N..N.O.
+.FAND.D.
+.O..L.U.
+.L..ILSE
+.G..C...
+.ELCH...
+........
+#SCRAMBLED
+CEFEELM.
+.N..A.N.
+.NGWD.D.
+.O..L.H.
+.L..ILSH
+.L..C...
+.ILOU...
+........
+#END
+
+#CROSSWORD 714
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EVEREST.
+.O..R.R.
+.LEAR.O.
+.V..E.L.
+.OLEG.L.
+....E...
+....NAHM
+........
+#SCRAMBLED
+OVRLEEA.
+.H..M.R.
+.LTER.E.
+.V..E.A.
+.LEOR.L.
+....E...
+....NOSG
+........
+#END
+
+#CROSSWORD 715
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINFALL.
+.N..K...
+.P..TEIL
+.U..I...
+.T..VORN
+........
+........
+........
+#SCRAMBLED
+UIEILFK.
+.O..A...
+.V..TENR
+.L..L...
+.I..PNTN
+........
+........
+........
+#END
+
+#CROSSWORD 716
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BLEIBEN.
+.A..A.U.
+.TRESOR.
+.I..T...
+.NADINE.
+.U..A...
+.MEIN...
+........
+#SCRAMBLED
+TLIIBON.
+.A..U.U.
+.EREATR.
+.D..A...
+.BAEENS.
+.I..N...
+.MEIN...
+........
+#END
+
+#CROSSWORD 717
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHWACH.
+.A..R...
+.STRAMM.
+.S..B...
+.I..INGA
+.U..E...
+.S..NULL
+........
+#SCRAMBLED
+SEHRNCW.
+.A..U...
+.ASHAUL.
+.S..T...
+.S..IMGA
+.R..C...
+.B..NMIL
+........
+#END
+
+#CROSSWORD 718
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KONSTANT
+.H..R..I
+.REMUS.T
+....P..T
+....PATE
+....E...
+....NANO
+........
+#SCRAMBLED
+KTTSNAUN
+.A..P..I
+.OEETS.R
+....N..H
+....RATN
+....M...
+....POET
+........
+#END
+
+#CROSSWORD 719
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHAUKEL
+.H..D.H.
+.E..OBER
+.C....M.
+.KAP..A.
+.E....L.
+.NACHTS.
+........
+#SCRAMBLED
+SRCAEHUL
+.N..T.H.
+.A..OBEA
+.K....M.
+.KEL..C.
+.E....A.
+.PDSHHC.
+........
+#END
+
+#CROSSWORD 720
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ZERBRICH
+.L..A..Y
+.S..MUMM
+.B..P..N
+.E..ENDE
+.T......
+.HASEN..
+........
+#SCRAMBLED
+ZMRRNIEH
+.N..A..Y
+.H..USMM
+.B..T..L
+.E..PEDA
+.C......
+.BSEEN..
+........
+#END
+
+#CROSSWORD 721
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KABINEN.
+.U..E...
+.F..EHER
+.S......
+.ANSTURM
+.T......
+.ZUWIDER
+........
+#SCRAMBLED
+KATNNEF.
+.U..N...
+.D..EHES
+.R......
+.WETMZBI
+.R......
+.UUAISER
+........
+#END
+
+#CROSSWORD 722
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VIERTEN.
+.N..E.I.
+.NARR.E.
+.E..R.L.
+.N..ALS.
+....I...
+....NERZ
+........
+#SCRAMBLED
+ERRNERA.
+.E..N.L.
+.LNVR.E.
+.A..R.N.
+.T..NIS.
+....I...
+....IEEZ
+........
+#END
+
+#CROSSWORD 723
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERWERBEN
+.I..E..I
+.NIMMT.A
+.D..U..G
+.E..SOJA
+.......R
+.......A
+........
+#SCRAMBLED
+JRTEMIEN
+.N..R..R
+.GISMU.B
+.D..W..E
+.E..AOEI
+.......A
+.......A
+........
+#END
+
+#CROSSWORD 724
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+HAVANNA.
+.B.B..B.
+.GABI.S.
+.A.R..O.
+.B.URALT
+.E.C..U.
+.N.HEUTE
+........
+#SCRAMBLED
+AVHAURA.
+.B.B..B.
+.GABI.S.
+.T.N..O.
+.B.HNAET
+.E.C..E.
+.N.LAURU
+........
+#END
+
+#CROSSWORD 725
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WEHZUTUN
+O.A..S.I
+GAR..U.C
+E.F..N.H
+G.ERHALT
+E....M..
+N....IHM
+........
+#SCRAMBLED
+EAIZUAUR
+O.H..S.H
+FTG..L.C
+N.W..E.R
+G.INHAUT
+N....M..
+E....EHM
+........
+#END
+
+#CROSSWORD 726
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FREQUENZ
+L..U.I..
+INNERN..
+E..R.Z..
+G..EKELN
+E....L..
+ROHR.N..
+........
+#SCRAMBLED
+REENUEHG
+L..E.I..
+NFNERU..
+N..R.Q..
+N..ELZLE
+N....K..
+ZOIR.R..
+........
+#END
+
+#CROSSWORD 727
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STUDIUM.
+.O..N.O.
+.ARZT.S.
+.S..R.C.
+.T..ICHS
+.E..G.E.
+.R..EKEL
+........
+#SCRAMBLED
+CNUGZUO.
+.T..D.E.
+.ARIT.S.
+.S..R.O.
+.E..CTKR
+.E..S.S.
+.M..IHEL
+........
+#END
+
+#CROSSWORD 728
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GIOVANNA
+.N..U..S
+.T..FASS
+.I.....A
+.MEKKA.D
+........
+........
+........
+#SCRAMBLED
+UNOAFVNN
+.A..G..S
+.T..AKKS
+.S.....E
+.DAIAM.I
+........
+........
+........
+#END
+
+#CROSSWORD 729
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EMINENZ.
+I.N.C...
+M.DAHIN.
+E.E.S...
+R.RIEGEL
+........
+........
+........
+#SCRAMBLED
+ERENNIZ.
+I.N.E...
+M.EMERN.
+E.H.I...
+C.GIASDL
+........
+........
+........
+#END
+
+#CROSSWORD 730
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VITRINE.
+I..E..R.
+ROMS..N.
+E..T..E.
+N..LINSE
+...O..T.
+...SODOM
+........
+#SCRAMBLED
+VTERIIS.
+I..T..E.
+OROR..N.
+E..I..E.
+N..SNNEL
+...O..M.
+...MODTS
+........
+#END
+
+#CROSSWORD 731
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FLICKEN.
+.I.H..A.
+.C.ELCH.
+.H.C..R.
+.T.KRAUT
+.E.E..N.
+.NENN.G.
+........
+#SCRAMBLED
+NCEIHEG.
+.E.N..A.
+.F.KLKH.
+.T.C..N.
+.H.CRAUT
+.I.N..N.
+.RELC.E.
+........
+#END
+
+#CROSSWORD 732
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VIELMALS
+E..I.P..
+RUTE.F..
+S..S.E..
+A..T.LUX
+N.......
+DARLEGEN
+........
+#SCRAMBLED
+VNNESMSI
+T..G.E..
+RUEE.F..
+S..D.E..
+T..A.LUX
+E.......
+AALLPILR
+........
+#END
+
+#CROSSWORD 733
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KIRSTEN.
+R..E.L..
+E..KNIE.
+U....S..
+ZUGABE..
+E.......
+RAZZIEN.
+........
+#SCRAMBLED
+AEARUZN.
+N..E.L..
+E..KEIS.
+T....S..
+RRIZUE..
+B.......
+EEGZIKN.
+........
+#END
+
+#CROSSWORD 734
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TROTZDEM
+.A..W.L.
+.S..AMI.
+.U..N.S.
+.R..GIER
+........
+........
+........
+#SCRAMBLED
+TMDTZRLA
+.O..W.I.
+.E..NMI.
+.U..S.R.
+.A..GRES
+........
+........
+........
+#END
+
+#CROSSWORD 735
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+JOHANNA.
+A..R..N.
+GUCCI.M.
+E..H..U.
+NASE..T.
+......I.
+......G.
+........
+#SCRAMBLED
+NTCIJUA.
+M..N..R.
+HHCOA.N.
+E..A..U.
+ENSG..I.
+......A.
+......G.
+........
+#END
+
+#CROSSWORD 736
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DAMPFER.
+A..I.T..
+REIN.A..
+T..G.G..
+SCHULE..
+...I....
+...NACKT
+........
+#SCRAMBLED
+DARPIES.
+A..A.G..
+GEIC.F..
+H..T.N..
+NCRALT..
+...K....
+...MUEIT
+........
+#END
+
+#CROSSWORD 737
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEDANKE.
+E.E..R..
+T.LIBYEN
+R.L..P..
+A.ERNTEN
+U....O..
+T....NIE
+........
+#SCRAMBLED
+KADNLIG.
+N.R..E..
+T.EEEBRT
+R.L..A..
+P.EENYEN
+U....O..
+T....NIE
+........
+#END
+
+#CROSSWORD 738
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESPIELT
+E.C.N..R
+H.H.THEA
+E.O.I..U
+N.BUMS.B
+.......E
+.......N
+........
+#SCRAMBLED
+GEAPIELS
+E.T.H..R
+H.H.INEE
+C.M.B..U
+N.TOUB.N
+.......S
+.......E
+........
+#END
+
+#CROSSWORD 739
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KREUZER.
+A..M.D..
+N..G.WEN
+O..E.I..
+N..BANDE
+E..E....
+NANNTE..
+........
+#SCRAMBLED
+ARNUNEE.
+A..M.D..
+E..A.OEN
+W..E.I..
+N..BRNDG
+E..E....
+NKZENT..
+........
+#END
+
+#CROSSWORD 740
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WURZELN.
+.N..N...
+.SEITE..
+.R..E...
+.EBEN...
+........
+........
+........
+#SCRAMBLED
+ESNEEIR.
+.N..B...
+.LRNUW..
+.T..E...
+.EENZ...
+........
+........
+........
+#END
+
+#CROSSWORD 741
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STRIPPEN
+C.O.A.I.
+HASEN.N.
+A.A.D.T.
+F.RHODOS
+..I.R.P.
+..OMA.F.
+........
+#SCRAMBLED
+STAAONEP
+R.O.I.I.
+RASEC.P.
+N.A.R.T.
+N.HHOPOS
+..I.F.D.
+..DMA.F.
+........
+#END
+
+#CROSSWORD 742
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERDULDEN
+R..M..R.
+LAUF..B.
+E..R..L.
+BEGAB.I.
+E..G..C.
+NAGEN.H.
+........
+#SCRAMBLED
+EEBUGDRN
+R..M..I.
+BUEF..A.
+L..R..E.
+LAGDB.R.
+E..A..C.
+NGLEN.H.
+........
+#END
+
+#CROSSWORD 743
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERWORBEN
+.I.T.O.I
+.EPH.G.K
+.C.E.E.O
+.H.L.NIL
+.E.L...A
+.RHODE.I
+........
+#SCRAMBLED
+IRENRNDO
+.E.O.H.O
+.EET.G.H
+.C.I.E.I
+.O.L.BEL
+.P.K...A
+.RHELW.I
+........
+#END
+
+#CROSSWORD 744
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWISCHT
+E..G..O.
+BREIT.N.
+A..T..D.
+R..TITAN
+........
+........
+........
+#SCRAMBLED
+NIARGINC
+E..D..T.
+BTTIA.H.
+T..E..G.
+S..REWTO
+........
+........
+........
+#END
+
+#CROSSWORD 745
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHICHT.
+Y..N.A..
+M..D.URI
+P..I.C..
+T..ZAHN.
+O.......
+MANFRED.
+........
+#SCRAMBLED
+SCCIHNT.
+A..F.A..
+I..D.UOI
+P..A.C..
+N..ZYHR.
+D.......
+MMRTHEN.
+........
+#END
+
+#CROSSWORD 746
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WICKELN.
+.R.E..U.
+.I.LUNTE
+.N.C..Z.
+.A.HOHL.
+......O.
+......S.
+........
+#SCRAMBLED
+NIELCHU.
+.R.E..U.
+.I.LKSNZ
+.L.C..N.
+.W.THAO.
+......O.
+......E.
+........
+#END
+
+#CROSSWORD 747
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+STECKEN.
+.A..A.E.
+.UFER.X.
+.F..T.U.
+.E..EMS.
+....L...
+....LOB.
+........
+#SCRAMBLED
+EETCKEF.
+.M..U.S.
+.EREA.X.
+.T..E.L.
+.B..LAS.
+....F...
+....UON.
+........
+#END
+
+#CROSSWORD 748
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VLADIMIR
+I.P..I..
+N.F..X..
+C.E..E..
+I.L..NUR
+........
+........
+........
+#SCRAMBLED
+CLLRIMDR
+I.N..I..
+N.I..X..
+P.A..U..
+E.V..FEI
+........
+........
+........
+#END
+
+#CROSSWORD 749
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KRITISCH
+O.N.N..E
+M.FOTO.U
+P.R.U...
+AUA.S...
+S.G.....
+S.EPH...
+........
+#SCRAMBLED
+KSFAISCH
+O.N.E..S
+M.TIOE.U
+P.G.U...
+HUT.P...
+O.N.....
+R.RSA...
+........
+#END
+
+#CROSSWORD 750
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABSCHLAG
+.A..I..E
+.S..NULL
+.T..G..E
+.E..ANUS
+.L..B..E
+.NAGEL.N
+........
+#SCRAMBLED
+ABSCSLGL
+.A..G..E
+.U..NLBA
+.T..E..N
+.A..LEUS
+.I..E..L
+.NAGEH.N
+........
+#END
+
+#CROSSWORD 751
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GITARREN
+E.R..A..
+Z.AMOS..
+O.U..C..
+G.ROCH..
+E.I.....
+NEGATIV.
+........
+#SCRAMBLED
+SCEARAGN
+A.I..I..
+G.EMOT..
+R.T..I..
+A.OORH..
+E.R.....
+NEZUGCV.
+........
+#END
+
+#CROSSWORD 752
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+TITANIC.
+.N..A.A.
+.SAUGER.
+.A..E.S.
+.S..NETT
+.S....E.
+.EULE.N.
+........
+#SCRAMBLED
+EIAANIU.
+.A..T.S.
+.SECRUE.
+.S..E.E.
+.S..LNNT
+.A....G.
+.ANTE.T.
+........
+#END
+
+#CROSSWORD 753
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANDEUTEN
+.A.R..R.
+.MEIN.G.
+.E.K..A.
+.N.A..B.
+........
+........
+........
+#SCRAMBLED
+DMBEKAEN
+.A.N..R.
+.NTIA.A.
+.E.N..U.
+.R.E..G.
+........
+........
+........
+#END
+
+#CROSSWORD 754
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BURSCHE.
+.M.T.O..
+.A.EIMER
+.R.M.M..
+.M.M.ALS
+.E.E.G..
+.N.NIE..
+........
+#SCRAMBLED
+UBEESLE.
+.M.T.O..
+.A.ECEMR
+.N.H.I..
+.M.M.SNA
+.R.E.G..
+.I.MRM..
+........
+#END
+
+#CROSSWORD 755
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KLAPPEN.
+.E.I.N..
+.U.C.DOS
+.G.A.E..
+.N.SANK.
+.E.S....
+.N.ODER.
+........
+#SCRAMBLED
+AELPAEN.
+.U.I.N..
+.G.E.DES
+.K.P.S..
+.K.DANO.
+.C.E....
+.N.NSOR.
+........
+#END
+
+#CROSSWORD 756
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHAUER.
+I..B..A.
+ERICH.S.
+H.....C.
+TRAUT.H.
+........
+........
+........
+#SCRAMBLED
+HHREREC.
+I..B..R.
+SATAH.A.
+U.....T.
+HCCUI.S.
+........
+........
+........
+#END
+
+#CROSSWORD 757
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANTONIA.
+P.E.A...
+R.X.GRAU
+O...E...
+P...NERV
+O.......
+SOVIEL..
+........
+#SCRAMBLED
+OEXALPN.
+P.G.A...
+V.T.ERRU
+N...V...
+I...AEAR
+O.......
+OSNIEO..
+........
+#END
+
+#CROSSWORD 758
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFRECHT
+U.O.L..I
+FERSE..T
+T.T.N..T
+A.UND..E
+K.N.....
+TRAKT...
+........
+#SCRAMBLED
+ATFREEFT
+U.O.L..A
+UNNSE..T
+A.T.N..E
+T.TKD..R
+K.C.....
+RUIHT...
+........
+#END
+
+#CROSSWORD 759
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+EINBRACH
+.N.E..L.
+.T.REUE.
+.I.U..M.
+.M.FILET
+...E..N.
+...NAHT.
+........
+#SCRAMBLED
+ETLEBUFR
+.N.R..L.
+.T.EHUI.
+.T.A..A.
+.N.IIEEC
+...N..N.
+...EMHM.
+........
+#END
+
+#CROSSWORD 760
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BEORDERT
+.K..A.A.
+.LAHM.U.
+.I..P.P.
+.GRAF.E.
+....E...
+....NAHM
+........
+#SCRAMBLED
+EERMEDAT
+.R..A.I.
+.LAHA.U.
+.B..N.P.
+.HKPF.G.
+....E...
+....AROM
+........
+#END
+
+#CROSSWORD 761
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GRAUZONE
+.E.M.M..
+.G.HIELT
+.I.E.G..
+.E.R.ALT
+........
+........
+........
+#SCRAMBLED
+RMLEGOEG
+.T.E.E..
+.L.HIMTE
+.I.N.A..
+.U.R.ZGA
+........
+........
+........
+#END
+
+#CROSSWORD 762
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+FACKELN.
+.N.A.E..
+.S.R.GEN
+.T.I.A..
+.A.BETON
+.N.I....
+.DEKAN..
+........
+#SCRAMBLED
+FNCKALI.
+.E.O.N..
+.A.N.GEE
+.T.E.A..
+.A.BATEN
+.R.I....
+.DKNSN..
+........
+#END
+
+#CROSSWORD 763
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARCELLO
+.U.U..A.
+.GEMOBBT
+.U....I.
+.SVEN.L.
+.T......
+.ERGEBEN
+........
+#SCRAMBLED
+MARAULSL
+.O.G..C.
+.UTEBIEE
+.N....E.
+.RTMU.B.
+.V......
+.EBGELON
+........
+#END
+
+#CROSSWORD 764
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ROUSSEAU
+A.R..N..
+DIKTATOR
+O.U..W..
+NANU.A..
+..D..R..
+..E..F..
+........
+#SCRAMBLED
+NDUORUKA
+T.N..A..
+DSEOSROI
+T.U..W..
+ANRU.A..
+..A..R..
+..E..F..
+........
+#END
+
+#CROSSWORD 765
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ELEGANZ.
+R.M..A..
+D.PFERD.
+L.F..B..
+IRAK.E..
+N.N.....
+GEDANKT.
+........
+#SCRAMBLED
+ELNZANA.
+R.M..G..
+L.EAERD.
+F.F..B..
+IRAD.N..
+K.E.....
+GPKTNED.
+........
+#END
+
+#CROSSWORD 766
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ORLANDO.
+.I..E...
+.STAUNEN
+.K..L...
+.A..IRE.
+.N..N...
+.TANGER.
+........
+#SCRAMBLED
+OENENDU.
+.I..N...
+.SEROIAN
+.K..L...
+.L..RAT.
+.N..N...
+.TAERAG.
+........
+#END
+
+#CROSSWORD 767
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUDIENZ.
+.N.R..A.
+.S.RENN.
+.E.E..G.
+.R.NIKE.
+........
+........
+........
+#SCRAMBLED
+AEDNEES.
+.E.N..I.
+.R.KZAN.
+.E.N..G.
+.N.UIRR.
+........
+........
+........
+#END
+
+#CROSSWORD 768
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUGUSTUS
+U..M..M.
+GEIL..S.
+...E..T.
+...GALA.
+...E..N.
+...NORD.
+........
+#SCRAMBLED
+DRGALUSU
+E..N..G.
+ESIM..M.
+...U..T.
+...GTLN.
+...E..A.
+...UOSA.
+........
+#END
+
+#CROSSWORD 769
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GESTANK.
+E..I..Y.
+TEINT.O.
+A..T..T.
+NAGEL.O.
+........
+........
+........
+#SCRAMBLED
+EENTTTK.
+E..I..Y.
+NGNOT.S.
+A..E..G.
+IAAOT.L.
+........
+........
+........
+#END
+
+#CROSSWORD 770
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MAKELLOS
+.L.K..B.
+.T.GMBH.
+.E....U.
+.NATO.T.
+........
+........
+........
+#SCRAMBLED
+BEOLLAOS
+.L.K..T.
+.H.GUBT.
+.K....M.
+.MANE.T.
+........
+........
+........
+#END
+
+#CROSSWORD 771
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHMILZT
+.A..N..A
+.ROMA..G
+.S.....E
+.TRAKT.N
+.E......
+.NETT...
+........
+#SCRAMBLED
+SZINRNTA
+.C..L..A
+.RONH..T
+.K.....E
+.TAASG.M
+.E......
+.METT...
+........
+#END
+
+#CROSSWORD 772
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+WISSENS.
+.N.P..O.
+.FIEL.D.
+.A.N..O.
+.R.DARM.
+.K.E....
+.T.REMUS
+........
+#SCRAMBLED
+PSMSEOS.
+.S.W..O.
+.NEEN.K.
+.A.N..L.
+.R.DARM.
+.E.D....
+.I.FTRUI
+........
+#END
+
+#CROSSWORD 773
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+DRAUFLOS
+.E.N..H.
+.DITO.R.
+.E.E....
+.NARBE..
+........
+........
+........
+#SCRAMBLED
+EOEURERN
+.R.B..A.
+.HTEO.N.
+.I.A....
+.FSDDL..
+........
+........
+........
+#END
+
+#CROSSWORD 774
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARTINA.
+O..R.A..
+N..OBHUT
+O..J.E..
+L..AHNEN
+O.......
+GRAFFITI
+........
+#SCRAMBLED
+AMRHFNJ.
+T..I.A..
+N..OBTOT
+U..A.I..
+N..ALREI
+E.......
+GRAHFNOO
+........
+#END
+
+#CROSSWORD 775
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ERLANGEN
+.A.B..I.
+.T.ZEHN.
+.T.U..T.
+.E.GEORG
+......A.
+......F.
+........
+#SCRAMBLED
+GRIEULNT
+.N.E..N.
+.T.ZFHA.
+.T.E..E.
+.E.GAORG
+......A.
+......B.
+........
+#END
+
+#CROSSWORD 776
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KASSETTE
+G.I..I..
+BROT.N..
+..U..T..
+..X..EIN
+........
+........
+........
+#SCRAMBLED
+KOUSEBTR
+G.I..S..
+EIAN.I..
+..T..T..
+..X..ENT
+........
+........
+........
+#END
+
+#CROSSWORD 777
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEBURTEN
+E.E.E.R.
+P.I.KAHL
+A.D.L.E.
+SIE.A.B.
+S...M.E.
+T...EINS
+........
+#SCRAMBLED
+TGBPKDER
+R.E.E.A.
+A.I.EABE
+E.E.L.N.
+STE.L.H.
+S...M.U.
+I...EINS
+........
+#END
+
+#CROSSWORD 778
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MARYLAND
+.S.I..O.
+.PENNEN.
+.H....S.
+.AUS..T.
+.L....O.
+.TAKT.P.
+........
+#SCRAMBLED
+SARYPAKN
+.A.S..O.
+.ESDMUT.
+.H....E.
+.ILT..T.
+.L....N.
+.NANO.P.
+........
+#END
+
+#CROSSWORD 779
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANBRUCH.
+.O.U.N..
+.M.HINZU
+.A.E....
+.DOLCH..
+.E.O....
+.N.SPRIT
+........
+#SCRAMBLED
+NNUTURZ.
+.O.B.N..
+.M.HIOLU
+.D.C....
+.IHECN..
+.E.O....
+.H.SPRAA
+........
+#END
+
+#CROSSWORD 780
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEBUMST.
+E..N.C..
+D..G.HOB
+I..N.L..
+ETWA.I..
+N..D.T..
+TOTE.Z..
+........
+#SCRAMBLED
+GEGTHST.
+I..D.C..
+N..L.MEB
+B..T.T..
+EOWA.I..
+Z..N.N..
+DOTE.U..
+........
+#END
+
+#CROSSWORD 781
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEWINNER
+E..M..T.
+F..MACHO
+I..U..I.
+C..NACKT
+K.......
+TICKEN..
+........
+#SCRAMBLED
+TKWCINOR
+I..M..C.
+F..MTTIN
+H..U..N.
+C..NACEA
+I.......
+KEEKGE..
+........
+#END
+
+#CROSSWORD 782
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+PARTIKEL
+A.I.G..E
+L.PEIN.X
+E.P.T..I
+T.ENTE.K
+T......O
+IDAHO..N
+........
+#SCRAMBLED
+AAPTNAEI
+P.I.O..E
+L.TIKN.X
+G.P.T..E
+T.EKTI.E
+R......L
+IODHE..N
+........
+#END
+
+#CROSSWORD 783
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KNALLER.
+.E.E.H..
+.B.IRE..
+.E.S....
+.N.ESRA.
+.A......
+.NAMENS.
+........
+#SCRAMBLED
+ENSMLER.
+.K.E.E..
+.A.ISE..
+.E.B....
+.N.NERA.
+.A......
+.NRSHAL.
+........
+#END
+
+#CROSSWORD 784
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERLASS.
+.I..L.P.
+.N..TEIL
+.H..E.T.
+.OMEN.Z.
+.R....E.
+.NUR..L.
+........
+#SCRAMBLED
+LSVTOSL.
+.E..E.P.
+.N..HMAI
+.R..Z.T.
+.IELE.L.
+.R....E.
+.NUN..R.
+........
+#END
+
+#CROSSWORD 785
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+KETZEREI
+O..U..I.
+L..GRAS.
+U..E..I.
+M..HING.
+N..E....
+EINNIMMT
+........
+#SCRAMBLED
+IAUZMUMI
+E..O..I.
+L..IEGS.
+R..I..R.
+M..HEEK.
+N..N....
+GENNITET
+........
+#END
+
+#CROSSWORD 786
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BARBIER.
+O..U.I..
+G..S.NUR
+...C....
+...HOHE.
+........
+........
+........
+#SCRAMBLED
+BUACRIR.
+O..N.I..
+S..G.BER
+...E....
+...HUOH.
+........
+........
+........
+#END
+
+#CROSSWORD 787
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VERFALL.
+I..A.U..
+E..B.DEO
+R..E.E..
+T..R.RAR
+........
+........
+........
+#SCRAMBLED
+VAEDBRL.
+R..L.R..
+O..T.REI
+U..E.A..
+F..R.EAE
+........
+........
+........
+#END
+
+#CROSSWORD 788
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUSBADEN
+N..O..I.
+H..WANN.
+E..I..G.
+BOJE..A.
+E.....N.
+NANU..G.
+........
+#SCRAMBLED
+AUOBNDIS
+N..N..N.
+U..WGEN.
+E..E..J.
+ANGE..A.
+O.....I.
+NBHA..A.
+........
+#END
+
+#CROSSWORD 789
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANSCHLAG
+.E.H..B.
+.G.LAUS.
+.A.O..P.
+.TOR..A.
+.I....N.
+.VORMUND
+........
+#SCRAMBLED
+SNICHLAG
+.N.H..B.
+.L.UGOA.
+.S.R..P.
+.OAR..A.
+.A....M.
+.VOTNUED
+........
+#END
+
+#CROSSWORD 790
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+MUSTERN.
+.M.S..I.
+.W.U..Z.
+.E.N..Z.
+.GRAUSAM
+...M....
+...IHR..
+........
+#SCRAMBLED
+UZSUEMR.
+.Z.S..I.
+.R.E..N.
+.T.M..N.
+.MWRGSUM
+...A....
+...IHA..
+........
+#END
+
+#CROSSWORD 791
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANTRIEB.
+.A..N...
+.IMPFEN.
+.R..E...
+.OPER...
+.B..N...
+.IPHONE.
+........
+#SCRAMBLED
+PEPRIBO.
+.M..N...
+.OAEREN.
+.F..T...
+.IPER...
+.A..N...
+.HBNNIE.
+........
+#END
+
+#CROSSWORD 792
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMELDET
+.R.I.U..
+.S.N.KUR
+.T.T.A..
+.E.R.TAL
+.N.A....
+.S.FIGUR
+........
+#SCRAMBLED
+GLMKAEET
+.F.I.U..
+.R.N.RUR
+.T.E.S..
+.T.N.DEA
+.L.G....
+.T.AISUR
+........
+#END
+
+#CROSSWORD 793
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ABARTIG.
+B..A.D..
+Z..STANK
+U..C.H..
+G..HIOB.
+........
+........
+........
+#SCRAMBLED
+ZATABDG.
+S..H.R..
+A..BAIOH
+U..C.T..
+I..KGNB.
+........
+........
+........
+#END
+
+#CROSSWORD 794
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+VEREHREN
+I..I.A.A
+EGON.S.C
+C..K.S.H
+H..ADE.B
+E..U...A
+R..FLAIR
+........
+#SCRAMBLED
+KRBEHAEL
+R..I.A.A
+EGON.S.C
+E..F.R.A
+H..ASE.V
+E..R...H
+D..NCIIU
+........
+#END
+
+#CROSSWORD 795
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GEMELDET
+A.A..R.R
+L.C..INA
+L.K..N.U
+OBER.N.E
+.....E.R
+.....N.N
+........
+#SCRAMBLED
+GKTELDER
+O.E..R.C
+A.A..INA
+L.E..N.N
+EBLR.N.N
+.....E.R
+.....M.U
+........
+#END
+
+#CROSSWORD 796
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+ANBLICK.
+N.L.B...
+BLUTIG..
+O.F.Z...
+T.F.ARES
+..E.....
+..NEGER.
+........
+#SCRAMBLED
+NNULLFK.
+B.L.S...
+TGANRI..
+O.C.Z...
+T.F.AGEE
+..B.....
+..EIBER.
+........
+#END
+
+#CROSSWORD 797
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+SCHLEPP.
+.A.I.F..
+.BECKER.
+.A.H.F..
+.R.TAFF.
+.E.E.E..
+.TENOR..
+........
+#SCRAMBLED
+PCTLAAH.
+.H.I.F..
+.EECKPR.
+.T.S.O..
+.B.RFFF.
+.E.R.E..
+.AENEE..
+........
+#END
+
+#CROSSWORD 798
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+BLINKEN.
+E..E.H..
+W..UFER.
+E..L.M..
+GABI.A..
+E..N.L..
+N..GAST.
+........
+#SCRAMBLED
+RLINAGB.
+U..H.A..
+W..NSET.
+E..L.M..
+GAEI.N..
+E..N.K..
+E..FELB.
+........
+#END
+
+#CROSSWORD 799
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+AUFWUCHS
+.M.A..I.
+.GOGH.T.
+.E.E..Z.
+.H.NEBEL
+.E......
+.NOCHMAL
+........
+#SCRAMBLED
+AMAWUFEM
+.U.C..I.
+.AZOL.H.
+.H.E..E.
+.T.NEBOC
+.E......
+.NGGSHLH
+........
+#END
+
+#CROSSWORD 800
+#SIZE 8
+#LANGUAGE DE
+#MOVES 16
+#ORIGINAL
+GALLIER.
+U.K..I..
+S.WOHNEN
+T.......
+OMAHA...
+........
+........
+........
+#SCRAMBLED
+ROLLAHI.
+H.K..E..
+N.GAWSET
+I.......
+UMNOA...
+........
+........
+........
+#END
