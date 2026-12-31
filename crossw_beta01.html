@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Multilingual Crossword Swap Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      /* Dark mode (default) */
+      --bg-outer: #020617;
+      --bg-canvas: #0f172a;
+      --bg-panel: #111827;
+      --border-ui: #334155;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --board-bg: #1f2937;        /* Dark gray crossword space */
+      --board-border: #374151;
+      --cell-empty: #1f2937;      /* Dark gray empty cell */
+      --btn-bg: #1e293b;
+      --btn-border: #475569;
+      --btn-text: #f1f5f9;
+      --btn-active-bg: #10b981;
+      --btn-active-border: #34d399;
+      --btn-active-text: #022c22;
+    }
+
+    body[data-theme="light"] {
+      /* Light mode */
+      --bg-outer: #e9e1ce;
+      --bg-canvas: #f5efe1;       /* Fully light beige canvas */
+      --bg-panel: #efe7d5;
+      --border-ui: #d4c5a3;
+      --text-main: #1f2937;
+      --text-muted: #5b5343;
+      --board-bg: #e8dec6;        /* Slightly darker cream crossword space */
+      --board-border: #cbbba0;
+      --cell-empty: #e8dec6;      /* Slightly darker cream empty cell */
+      --btn-bg: #fbf7ee;
+      --btn-border: #c9ba9a;
+      --btn-text: #1f2937;
+      --btn-active-bg: #059669;
+      --btn-active-border: #047857;
+      --btn-active-text: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100vw;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: var(--bg-outer);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    /* Square App Canvas */
+    #app-canvas {
+      aspect-ratio: 1 / 1;
+      width: min(100vw, 100dvh);
+      height: min(100vw, 100dvh);
+      background-color: var(--bg-canvas);
+      border: 1.5px solid var(--border-ui);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 10px;
+      gap: 8px;
+    }
+
+    .ui-panel {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-ui);
+      border-radius: 10px;
+    }
+
+    /* Much larger, clearer section titles */
+    .matrix-label {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-main);
+      line-height: 1.15;
+      margin-bottom: 2px;
+    }
+
+    .pill-btn {
+      background-color: var(--btn-bg);
+      border: 1px solid var(--btn-border);
+      color: var(--btn-text);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 7px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .pill-btn:hover:not(:disabled) {
+      filter: brightness(1.08);
+    }
+
+    .pill-btn.active {
+      background-color: var(--btn-active-bg);
+      border-color: var(--btn-active-border);
+      color: var(--btn-active-text);
+    }
+
+    .pill-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* Larger text and breathing room for crossword selection buttons */
+    .action-btn {
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 7px;
+    }
+
+    .ui-input {
+      background-color: var(--btn-bg);
+      border: 1px solid var(--btn-border);
+      color: var(--btn-text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 7px;
+      outline: none;
+    }
+
+    .ui-input:focus {
+      border-color: #10b981;
+      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.25);
+    }
+
+    .cw-board {
+      background-color: var(--board-bg);
+      border-color: var(--board-border);
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .cw-empty {
+      background-color: var(--cell-empty);
+      transition: background-color 0.2s ease;
+    }
+
+    /* Dark mode pulsating highlight */
+    @keyframes pulseSelected {
+      0%, 100% {
+        transform: scale(1.02);
+        box-shadow:
+          0 0 0 4px #ffffff,
+          0 0 0 8px #fde047,
+          0 0 22px 6px rgba(253, 224, 71, 0.95);
+        filter: brightness(1.18);
+      }
+      50% {
+        transform: scale(1.08);
+        box-shadow:
+          0 0 0 5px #ffffff,
+          0 0 0 11px #facc15,
+          0 0 34px 10px rgba(250, 204, 21, 0.75);
+        filter: brightness(1.38);
+      }
+    }
+
+    @keyframes pulseChanged {
+      0% {
+        transform: scale(1);
+        filter: brightness(1);
+        box-shadow: 0 0 0 0 rgba(253, 224, 71, 0);
+      }
+      35% {
+        transform: scale(1.18);
+        filter: brightness(1.55);
+        box-shadow:
+          0 0 0 4px #ffffff,
+          0 0 0 8px rgba(253, 224, 71, 0.95),
+          0 0 26px 8px rgba(255, 255, 255, 0.9);
+      }
+      70% {
+        transform: scale(0.96);
+        filter: brightness(1.22);
+        box-shadow:
+          0 0 0 2px #fde047,
+          0 0 14px 3px rgba(253, 224, 71, 0.55);
+      }
+      100% {
+        transform: scale(1);
+        filter: brightness(1);
+        box-shadow: 0 0 0 0 rgba(253, 224, 71, 0);
+      }
+    }
+
+    /* Light mode high-contrast pulsating highlight */
+    @keyframes pulseSelectedLight {
+      0%, 100% {
+        transform: scale(1.04);
+        box-shadow:
+          0 0 0 5px #0f172a,
+          0 0 0 11px #2563eb,
+          0 0 28px 8px rgba(37, 99, 235, 0.85);
+        filter: brightness(1.15);
+      }
+      50% {
+        transform: scale(1.12);
+        box-shadow:
+          0 0 0 6px #0f172a,
+          0 0 0 15px #1d4ed8,
+          0 0 40px 14px rgba(29, 78, 216, 0.7);
+        filter: brightness(1.3);
+      }
+    }
+
+    @keyframes pulseChangedLight {
+      0% {
+        transform: scale(1);
+        filter: brightness(1);
+        box-shadow: 0 0 0 0 rgba(29, 78, 216, 0);
+      }
+      35% {
+        transform: scale(1.2);
+        filter: brightness(1.35);
+        box-shadow:
+          0 0 0 5px #0f172a,
+          0 0 0 11px #2563eb,
+          0 0 30px 10px rgba(37, 99, 235, 0.8);
+      }
+      70% {
+        transform: scale(0.95);
+        filter: brightness(1.12);
+        box-shadow:
+          0 0 0 4px #1d4ed8,
+          0 0 18px 4px rgba(37, 99, 235, 0.5);
+      }
+      100% {
+        transform: scale(1);
+        filter: brightness(1);
+        box-shadow: 0 0 0 0 rgba(29, 78, 216, 0);
+      }
+    }
+
+    .tile-selected {
+      animation: pulseSelected 0.85s ease-in-out infinite;
+      outline: 3px solid #ffffff;
+      outline-offset: -3px;
+      z-index: 25;
+      position: relative;
+    }
+
+    .tile-changed {
+      animation: pulseChanged 0.7s ease-out 3;
+      z-index: 20;
+      position: relative;
+    }
+
+    body[data-theme="light"] .tile-selected {
+      animation: pulseSelectedLight 0.85s ease-in-out infinite;
+      outline: 4px solid #ffffff;
+      outline-offset: -4px;
+    }
+
+    body[data-theme="light"] .tile-changed {
+      animation: pulseChangedLight 0.75s ease-out 3;
+    }
+
+    .tile-ghost {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .board-stage {
+      container-type: size;
+      flex: 1 1 auto;
+      min-height: 0;
+      min-width: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .square-board-wrap {
+      container-type: size;
+      position: relative;
+      aspect-ratio: 1 / 1;
+      width: min(100cqw, 100cqh);
+      height: min(100cqw, 100cqh);
+    }
+
+    /* Large non-bold letters nearly filling each square */
+    .tile-text {
+      font-size: calc(100cqw / var(--grid-size, 8) * 0.72);
+      line-height: 1;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div id="app-canvas">
+    <!-- TOP CONTROLS MATRIX -->
+    <section class="ui-panel p-3 flex flex-col gap-2.5 shrink-0">
+      <!-- Row 1: LANGUAGES + WORD DIFFICULTY + GAME DIFFICULTY + SIZE -->
+      <div class="grid grid-cols-12 gap-2.5 items-start">
+        <!-- LANGUAGES -->
+        <div class="col-span-5 flex flex-col gap-1">
+          <span class="matrix-label">Languages</span>
+          <div id="langMatrix" class="grid grid-cols-4 gap-1"></div>
+        </div>
+
+        <!-- WORD DIFFICULTY -->
+        <div class="col-span-2 flex flex-col gap-1">
+          <span class="matrix-label">Word Diff</span>
+          <div id="wordDiffMatrix" class="grid grid-cols-1 gap-1"></div>
+        </div>
+
+        <!-- GAME DIFFICULTY -->
+        <div class="col-span-2 flex flex-col gap-1">
+          <span class="matrix-label">Game Diff</span>
+          <div id="gameDiffMatrix" class="grid grid-cols-1 gap-1"></div>
+        </div>
+
+        <!-- SIZE (7x7, 8x8, 9x9, 10x10) -->
+        <div class="col-span-3 flex flex-col gap-1">
+          <span class="matrix-label">Size</span>
+          <div id="sizeMatrix" class="grid grid-cols-2 gap-1"></div>
+        </div>
+      </div>
+
+      <!-- Row 2: Spaced Action Controls (TODAY, RANDOM, NUMBER + THIS ONE stacked, DATE 2027 + THIS DAY stacked, THEME, RESET) -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-500/25">
+        <div class="flex flex-wrap items-center gap-3.5">
+          <!-- TODAY (unhighlighted) -->
+          <button type="button" onclick="loadTodayPuzzle()" class="pill-btn action-btn">TODAY</button>
+
+          <!-- RANDOM -->
+          <button type="button" onclick="loadRandomNumberedPuzzle()" class="pill-btn action-btn">RANDOM</button>
+
+          <!-- Number (1-400) with THIS ONE right below -->
+          <div class="flex flex-col items-stretch gap-1">
+            <input id="puzzleNumInput" type="number" min="1" max="400" placeholder="1–400" class="ui-input w-20 text-center" />
+            <button type="button" onclick="loadNumberedPuzzle()" class="pill-btn action-btn text-center">THIS ONE</button>
+          </div>
+
+          <!-- Date (2027 only) with THIS DAY right below -->
+          <div class="flex flex-col items-stretch gap-1">
+            <input id="dateInput" type="date" min="2027-01-01" max="2027-12-31" value="2027-01-01" class="ui-input w-[134px]" />
+            <button type="button" onclick="loadDatePuzzle()" class="pill-btn action-btn text-center">THIS DAY</button>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-2 ml-auto">
+          <button id="themeBtn" type="button" onclick="toggleTheme()" class="pill-btn action-btn">☀️ Light</button>
+          <button id="resetBtn" type="button" onclick="resetCurrentPuzzle()" disabled class="pill-btn action-btn bg-amber-600 border-amber-500 text-white">RESET</button>
+          <label class="pill-btn action-btn text-indigo-400" title="Upload a language .txt file manually if running under file://">
+            ↑ File
+            <input type="file" accept=".txt,text/plain" class="hidden" onchange="handleManualFileUpload(event)" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Row 3: Compact Status & Moves/Score -->
+      <div class="flex items-center justify-between gap-2 text-[11px] pt-1 border-t border-slate-500/20">
+        <div id="statusBanner" class="truncate" style="color: var(--text-muted);">
+          Loading english.txt...
+        </div>
+        <div class="flex items-center gap-2 shrink-0 font-bold">
+          <span class="inline-flex items-center gap-1 text-[10px]"><span class="w-2.5 h-2.5 rounded-sm bg-emerald-800 inline-block"></span>Exact</span>
+          <span class="inline-flex items-center gap-1 text-[10px]"><span class="w-2.5 h-2.5 rounded-sm bg-amber-700 inline-block"></span>Word</span>
+          <span class="inline-flex items-center gap-1 text-[10px]"><span class="w-2.5 h-2.5 rounded-sm bg-black border border-slate-600 inline-block"></span>Wrong</span>
+          <span class="px-2 py-0.5 rounded ui-panel">Moves: <span id="movesCounter">—</span></span>
+          <span id="scoreBadge" class="hidden px-2 py-0.5 rounded bg-emerald-950 border border-emerald-700 text-emerald-300">Score: <span id="scoreValue">0</span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SQUARE CROSSWORD STAGE -->
+    <div class="board-stage">
+      <div id="boardWrapper" class="square-board-wrap">
+        <div id="gameBoard" class="w-full h-full grid gap-1 p-1.5 cw-board rounded-2xl border shadow-xl">
+          <div class="col-span-full row-span-full flex flex-col items-center justify-center text-center p-4 text-sm" style="color: var(--text-muted);">
+            <p class="font-bold mb-1">No crossword loaded</p>
+            <p class="text-xs">Click <strong>TODAY</strong>, <strong>RANDOM</strong>, <strong>THIS ONE</strong>, or <strong>THIS DAY</strong> to start.</p>
+          </div>
+        </div>
+
+        <!-- Solved / Out of Moves Overlay -->
+        <div id="solvedOverlay" class="hidden absolute inset-0 rounded-2xl bg-slate-950/75 backdrop-blur-[2px] flex flex-col items-center justify-center p-4 text-center z-30">
+          <div id="overlayCard" class="bg-slate-900 border-2 border-emerald-500 rounded-2xl px-6 py-5 shadow-2xl space-y-2 max-w-xs w-full text-slate-100">
+            <p id="overlayTitle" class="text-2xl font-black tracking-wide text-emerald-400">SOLVED!</p>
+            <p id="overlaySubtitle" class="text-xs text-slate-200"></p>
+            <p id="overlayScore" class="text-xl font-extrabold text-white pt-1"></p>
+            <div class="pt-2 flex flex-wrap justify-center gap-2">
+              <button type="button" onclick="dismissOverlay()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 border border-slate-600 cursor-pointer">Inspect</button>
+              <button type="button" onclick="resetCurrentPuzzle()" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-500 text-xs font-semibold text-white cursor-pointer">Reset</button>
+              <button type="button" onclick="loadRandomNumberedPuzzle()" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white cursor-pointer">Random</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const START_DATE = new Date(2026, 11, 31); // 31.12.2026
+    const PROGRESS_KEY = "mcw_square_progress_v2";
+    const THEME_KEY = "mcw_theme_v1";
+
+    const LANGUAGES = [
+      { code: "EN", file: "english.txt",    label: "EN" },
+      { code: "ES", file: "spanish.txt",    label: "ES" },
+      { code: "DE", file: "german.txt",     label: "DE" },
+      { code: "PT", file: "portuguese.txt", label: "PT" },
+      { code: "IT", file: "italian.txt",    label: "IT" },
+      { code: "FR", file: "french.txt",     label: "FR" },
+      { code: "RU", file: "russian.txt",    label: "RU" },
+      { code: "KS", file: "swahili.txt",    label: "KS" }
+    ];
+
+    const WORD_DIFFS = [
+      { id: "short",  label: "Easy" },
+      { id: "medium", label: "Mid" },
+      { id: "long",   label: "Hard" }
+    ];
+
+    const GAME_DIFFS = [
+      { id: "easy",   label: "Easy" },
+      { id: "medium", label: "Mid" },
+      { id: "hard",   label: "Hard" }
+    ];
+
+    const SIZES = [7, 8, 9, 10];
+
+    // Current UI selections
+    let selectedLang = "EN";
+    let selectedWordDiff = "short";
+    let selectedGameDiff = "easy";
+    let selectedSize = 8; // 8x8 default
+
+    // Decoded cache per language:
+    // languageData[code][size][dictTier] = { dated: [0..399], numbered: [0..399] }
+    const languageData = {};
+    const loadState = {}; // code -> 'idle' | 'loading' | 'ok' | 'err'
+
+    // Active game state
+    let activeKey = "";
+    let activePuzzle = null;
+    let activeWords = [];
+    let currentGrid = [];
+    let currentStatuses = [];
+    let movesLeft = 0;
+    let selectedCell = null;
+    let isAnimating = false;
+    let isGameOver = false;
+
+    function applyTheme(theme) {
+      const t = theme === "light" ? "light" : "dark";
+      document.body.dataset.theme = t;
+      const btn = document.getElementById("themeBtn");
+      if (btn) btn.textContent = t === "light" ? "🌙 Dark" : "☀️ Light";
+      try { localStorage.setItem(THEME_KEY, t); } catch {}
+    }
+
+    function toggleTheme() {
+      applyTheme(document.body.dataset.theme === "light" ? "dark" : "light");
+    }
+
+    function setStatus(msg) {
+      const el = document.getElementById("statusBanner");
+      if (el) el.textContent = msg;
+    }
+
+    function formatDateDE(dateObj) {
+      const d = String(dateObj.getDate()).padStart(2, "0");
+      const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+      const y = dateObj.getFullYear();
+      return `${d}.${m}.${y}`;
+    }
+
+    function diffDays(base, target) {
+      const a = Date.UTC(base.getFullYear(), base.getMonth(), base.getDate());
+      const b = Date.UTC(target.getFullYear(), target.getMonth(), target.getDate());
+      return Math.floor((b - a) / 86400000);
+    }
+
+    function loadProgressMap() {
+      try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}"); } catch { return {}; }
+    }
+
+    function saveProgress(key, record) {
+      const map = loadProgressMap();
+      map[key] = record;
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(map));
+    }
+
+    function deleteProgress(key) {
+      const map = loadProgressMap();
+      delete map[key];
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify(map));
+    }
+
+    function renderMatrices() {
+      // Languages
+      const langEl = document.getElementById("langMatrix");
+      langEl.innerHTML = LANGUAGES.map(l => `
+        <button type="button" onclick="selectLanguage('${l.code}')" class="pill-btn ${selectedLang === l.code ? "active" : ""}">
+          ${l.label}
+        </button>
+      `).join("");
+
+      // Word Difficulty
+      const wdEl = document.getElementById("wordDiffMatrix");
+      wdEl.innerHTML = WORD_DIFFS.map(d => `
+        <button type="button" onclick="selectWordDiff('${d.id}')" class="pill-btn ${selectedWordDiff === d.id ? "active" : ""}">
+          ${d.label}
+        </button>
+      `).join("");
+
+      // Game Difficulty
+      const gdEl = document.getElementById("gameDiffMatrix");
+      gdEl.innerHTML = GAME_DIFFS.map(d => `
+        <button type="button" onclick="selectGameDiff('${d.id}')" class="pill-btn ${selectedGameDiff === d.id ? "active" : ""}">
+          ${d.label}
+        </button>
+      `).join("");
+
+      // Size
+      const szEl = document.getElementById("sizeMatrix");
+      szEl.innerHTML = SIZES.map(s => `
+        <button type="button" onclick="selectSize(${s})" class="pill-btn ${selectedSize === s ? "active" : ""}">
+          ${s}×${s}
+        </button>
+      `).join("");
+    }
+
+    async function selectLanguage(code) {
+      selectedLang = code;
+      renderMatrices();
+      await ensureLanguageLoaded(code);
+    }
+
+    function selectWordDiff(id) {
+      selectedWordDiff = id;
+      renderMatrices();
+    }
+
+    function selectGameDiff(id) {
+      selectedGameDiff = id;
+      renderMatrices();
+    }
+
+    function selectSize(sz) {
+      selectedSize = sz;
+      renderMatrices();
+    }
+
+    function parseGeneratorFile(text) {
+      const clean = text.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+      const lines = clean.split("\n");
+      const structured = {};
+
+      let cur = null;
+      let mode = null;
+
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        if (!line) continue;
+
+        if (line.startsWith("#CROSSWORD")) {
+          const num = parseInt(line.replace("#CROSSWORD", "").trim(), 10);
+          cur = {
+            id: isNaN(num) ? 0 : num,
+            size: 0,
+            dict: "short",
+            original: [],
+            variants: {}
+          };
+          mode = null;
+        } else if (cur && line.startsWith("#SIZE")) {
+          cur.size = parseInt(line.replace("#SIZE", "").trim(), 10) || 0;
+        } else if (cur && line.startsWith("#DICT")) {
+          cur.dict = line.replace("#DICT", "").trim().toLowerCase();
+        } else if (cur && line === "#ORIGINAL") {
+          mode = "original";
+        } else if (cur && line.startsWith("#SCRAMBLED_EASY")) {
+          const m = parseInt(line.replace("#SCRAMBLED_EASY", "").trim(), 10) || 8;
+          cur.variants.easy = { moves: m, scrambled: [] };
+          mode = "easy";
+        } else if (cur && line.startsWith("#SCRAMBLED_MEDIUM")) {
+          const m = parseInt(line.replace("#SCRAMBLED_MEDIUM", "").trim(), 10) || 10;
+          cur.variants.medium = { moves: m, scrambled: [] };
+          mode = "medium";
+        } else if (cur && line.startsWith("#SCRAMBLED_HARD")) {
+          const m = parseInt(line.replace("#SCRAMBLED_HARD", "").trim(), 10) || 12;
+          cur.variants.hard = { moves: m, scrambled: [] };
+          mode = "hard";
+        } else if (cur && line.startsWith("#SCRAMBLED")) {
+          const m = parseInt(line.replace("#SCRAMBLED", "").trim(), 10) || 8;
+          cur.variants.easy = { moves: m, scrambled: [] };
+          mode = "easy";
+        } else if (cur && line === "#END") {
+          const sz = cur.size || cur.original.length;
+          const dict = ["short", "medium", "long"].includes(cur.dict) ? cur.dict : "short";
+          if (!structured[sz]) structured[sz] = {};
+          if (!structured[sz][dict]) structured[sz][dict] = { all: [], dated: [], numbered: [] };
+          structured[sz][dict].all.push(cur);
+          cur = null;
+          mode = null;
+        } else if (cur && mode === "original") {
+          cur.original.push(line.toUpperCase().split("").map(ch => (ch === "." ? "" : ch)));
+        } else if (cur && (mode === "easy" || mode === "medium" || mode === "hard")) {
+          cur.variants[mode].scrambled.push(line.toUpperCase().split("").map(ch => (ch === "." ? "" : ch)));
+        }
+      }
+
+      for (const sz of Object.keys(structured)) {
+        for (const dict of Object.keys(structured[sz])) {
+          const bucket = structured[sz][dict];
+          bucket.all.sort((a, b) => a.id - b.id);
+          bucket.dated = bucket.all.slice(0, 400);
+          bucket.numbered = bucket.all.slice(400, 800);
+          if (bucket.numbered.length === 0) {
+            bucket.numbered = bucket.dated.slice();
+          }
+        }
+      }
+
+      return structured;
+    }
+
+    async function ensureLanguageLoaded(code) {
+      if (languageData[code]) {
+        const meta = LANGUAGES.find(l => l.code === code);
+        setStatus(`Ready: ${meta.file} loaded.`);
+        return true;
+      }
+
+      const meta = LANGUAGES.find(l => l.code === code);
+      if (!meta) return false;
+      loadState[code] = "loading";
+      setStatus(`Loading ./${meta.file}...`);
+
+      try {
+        const res = await fetch(`./${meta.file}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        languageData[code] = parseGeneratorFile(text);
+        loadState[code] = "ok";
+        setStatus(`Loaded ./${meta.file} successfully.`);
+        return true;
+      } catch (err) {
+        loadState[code] = "err";
+        setStatus(`Could not auto-load ./${meta.file} (${err.message}). Use "↑ File" to load it manually.`);
+        return false;
+      }
+    }
+
+    function handleManualFileUpload(event) {
+      const input = event.target;
+      const file = input.files && input.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const text = e.target.result || "";
+        languageData[selectedLang] = parseGeneratorFile(text);
+        loadState[selectedLang] = "ok";
+        setStatus(`Manually loaded "${file.name}" for ${selectedLang}.`);
+        input.value = "";
+      };
+      reader.readAsText(file, "UTF-8");
+    }
+
+    function getBucket() {
+      const langObj = languageData[selectedLang];
+      if (!langObj || !langObj[selectedSize]) return null;
+      return langObj[selectedSize][selectedWordDiff] || null;
+    }
+
+    async function loadTodayPuzzle() {
+      const ok = await ensureLanguageLoaded(selectedLang);
+      if (!ok) return;
+      const bucket = getBucket();
+      if (!bucket || bucket.dated.length === 0) {
+        setStatus(`No ${selectedSize}×${selectedSize} ${selectedWordDiff} crosswords found for ${selectedLang}.`);
+        return;
+      }
+      const idx = diffDays(START_DATE, new Date());
+      if (idx < 0 || idx >= bucket.dated.length) {
+        setStatus(`Today's date is outside the loaded dated range (starting 31.12.2026). Loading #1.`);
+        launchPuzzle(bucket.dated[0], `TODAY (${formatDateDE(new Date())})`, `dated_0`);
+        return;
+      }
+      launchPuzzle(bucket.dated[idx], `TODAY (${formatDateDE(new Date())})`, `dated_${idx}`);
+    }
+
+    async function loadDatePuzzle() {
+      const ok = await ensureLanguageLoaded(selectedLang);
+      if (!ok) return;
+      const bucket = getBucket();
+      if (!bucket || bucket.dated.length === 0) {
+        setStatus(`No ${selectedSize}×${selectedSize} ${selectedWordDiff} crosswords found for ${selectedLang}.`);
+        return;
+      }
+      const val = document.getElementById("dateInput").value;
+      if (!val || !val.startsWith("2027-")) {
+        setStatus("Please select a valid date in 2027.");
+        return;
+      }
+      const [y, m, d] = val.split("-").map(Number);
+      const target = new Date(y, m - 1, d);
+      const idx = diffDays(START_DATE, target);
+      if (idx < 0 || idx >= bucket.dated.length) {
+        setStatus(`Date ${formatDateDE(target)} is out of range.`);
+        return;
+      }
+      launchPuzzle(bucket.dated[idx], `DATE ${formatDateDE(target)}`, `dated_${idx}`);
+    }
+
+    async function loadNumberedPuzzle() {
+      const ok = await ensureLanguageLoaded(selectedLang);
+      if (!ok) return;
+      const bucket = getBucket();
+      if (!bucket || bucket.numbered.length === 0) {
+        setStatus(`No numbered ${selectedSize}×${selectedSize} ${selectedWordDiff} crosswords found.`);
+        return;
+      }
+      const raw = parseInt(document.getElementById("puzzleNumInput").value, 10);
+      if (isNaN(raw) || raw < 1 || raw > 400) {
+        setStatus("Enter a number from 1 to 400.");
+        return;
+      }
+      if (raw > bucket.numbered.length) {
+        setStatus(`Only ${bucket.numbered.length} numbered crosswords available.`);
+        return;
+      }
+      launchPuzzle(bucket.numbered[raw - 1], `#${raw}`, `num_${raw}`);
+    }
+
+    async function loadRandomNumberedPuzzle() {
+      const ok = await ensureLanguageLoaded(selectedLang);
+      if (!ok) return;
+      const bucket = getBucket();
+      if (!bucket || bucket.numbered.length === 0) {
+        setStatus(`No numbered ${selectedSize}×${selectedSize} ${selectedWordDiff} crosswords found.`);
+        return;
+      }
+      const randIdx = Math.floor(Math.random() * bucket.numbered.length);
+      document.getElementById("puzzleNumInput").value = String(randIdx + 1);
+      launchPuzzle(bucket.numbered[randIdx], `RANDOM #${randIdx + 1}`, `num_${randIdx + 1}`);
+    }
+
+    function extractWordsFromGrid(grid) {
+      const size = grid.length;
+      const words = [];
+      for (let r = 0; r < size; r++) {
+        let c = 0;
+        while (c < size) {
+          if (grid[r][c] !== "") {
+            const start = c;
+            let word = "";
+            while (c < size && grid[r][c] !== "") { word += grid[r][c]; c++; }
+            if (word.length >= 2) words.push({ word, row: r, col: start, dir: "H" });
+          } else c++;
+        }
+      }
+      for (let c = 0; c < size; c++) {
+        let r = 0;
+        while (r < size) {
+          if (grid[r][c] !== "") {
+            const start = r;
+            let word = "";
+            while (r < size && grid[r][c] !== "") { word += grid[r][c]; r++; }
+            if (word.length >= 2) words.push({ word, row: start, col: c, dir: "V" });
+          } else r++;
+        }
+      }
+      return words;
+    }
+
+    function evaluateBoard(originalGrid, scrambledGrid, placedWords) {
+      const size = originalGrid.length;
+      const statuses = Array.from({ length: size }, (_, r) =>
+        Array.from({ length: size }, (_, c) => originalGrid[r][c] === "" ? "empty" : "black")
+      );
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (originalGrid[r][c] !== "" && scrambledGrid[r][c] === originalGrid[r][c]) {
+            statuses[r][c] = "green";
+          }
+        }
+      }
+      for (const entry of placedWords) {
+        const remaining = {};
+        for (let i = 0; i < entry.word.length; i++) {
+          const r = entry.dir === "H" ? entry.row : entry.row + i;
+          const c = entry.dir === "H" ? entry.col + i : entry.col;
+          if (statuses[r][c] !== "green") {
+            const ch = originalGrid[r][c];
+            remaining[ch] = (remaining[ch] || 0) + 1;
+          }
+        }
+        for (let i = 0; i < entry.word.length; i++) {
+          const r = entry.dir === "H" ? entry.row : entry.row + i;
+          const c = entry.dir === "H" ? entry.col + i : entry.col;
+          if (statuses[r][c] === "green") continue;
+          const ch = scrambledGrid[r][c];
+          if (remaining[ch] > 0) {
+            statuses[r][c] = "yellow";
+            remaining[ch]--;
+          }
+        }
+      }
+      return statuses;
+    }
+
+    function isBoardSolved(originalGrid, current) {
+      for (let r = 0; r < originalGrid.length; r++) {
+        for (let c = 0; c < originalGrid[r].length; c++) {
+          if (originalGrid[r][c] !== "" && current[r][c] !== originalGrid[r][c]) return false;
+        }
+      }
+      return true;
+    }
+
+    function launchPuzzle(cw, label, idKey) {
+      const variant = cw.variants[selectedGameDiff] || cw.variants.easy || Object.values(cw.variants)[0];
+      if (!variant || !variant.scrambled || variant.scrambled.length === 0) {
+        setStatus(`Game difficulty "${selectedGameDiff}" is missing in this crossword.`);
+        return;
+      }
+
+      activePuzzle = { original: cw.original, scrambled: variant.scrambled, moves: variant.moves };
+      activeKey = `${selectedLang}_${selectedSize}_${selectedWordDiff}_${selectedGameDiff}_${idKey}`;
+      activeWords = extractWordsFromGrid(cw.original);
+      selectedCell = null;
+      isAnimating = false;
+
+      const saved = loadProgressMap()[activeKey];
+      const resetBtn = document.getElementById("resetBtn");
+      const scoreBadge = document.getElementById("scoreBadge");
+
+      if (saved && (saved.status === "solved" || saved.status === "failed")) {
+        isGameOver = true;
+        resetBtn.disabled = false;
+        currentGrid = saved.status === "solved"
+          ? cw.original.map(r => [...r])
+          : variant.scrambled.map(r => [...r]);
+        currentStatuses = evaluateBoard(cw.original, currentGrid, activeWords);
+        movesLeft = saved.score || 0;
+        scoreBadge.classList.remove("hidden");
+        document.getElementById("scoreValue").textContent = movesLeft;
+        setStatus(`${selectedLang} ${selectedSize}×${selectedSize} ${label} · Finished (${saved.status.toUpperCase()})`);
+        showOverlay(
+          saved.status === "solved" ? "SOLVED!" : "OUT OF MOVES",
+          `Finished ${saved.completedAt || ""}`,
+          `Score: ${movesLeft}`,
+          saved.status === "failed"
+        );
+      } else {
+        isGameOver = false;
+        resetBtn.disabled = true;
+        currentGrid = variant.scrambled.map(r => [...r]);
+        currentStatuses = evaluateBoard(cw.original, currentGrid, activeWords);
+        movesLeft = variant.moves;
+        scoreBadge.classList.add("hidden");
+        document.getElementById("solvedOverlay").classList.add("hidden");
+        setStatus(`${selectedLang} ${selectedSize}×${selectedSize} · ${label} · Tap 2 letters to swap`);
+      }
+
+      document.getElementById("movesCounter").textContent = movesLeft;
+      renderBoard();
+    }
+
+    function resetCurrentPuzzle() {
+      if (!activePuzzle || !isGameOver) return;
+      if (activeKey) deleteProgress(activeKey);
+
+      selectedCell = null;
+      isAnimating = false;
+      isGameOver = false;
+
+      currentGrid = activePuzzle.scrambled.map(r => [...r]);
+      currentStatuses = evaluateBoard(activePuzzle.original, currentGrid, activeWords);
+      movesLeft = activePuzzle.moves;
+
+      document.getElementById("resetBtn").disabled = true;
+      document.getElementById("movesCounter").textContent = movesLeft;
+      document.getElementById("scoreBadge").classList.add("hidden");
+      document.getElementById("solvedOverlay").classList.add("hidden");
+      setStatus("Reset! Tap 2 letters to swap.");
+      renderBoard();
+    }
+
+    function getTileClasses(status, isSelected, isChanged) {
+      let base = "w-full h-full min-w-0 min-h-0 tile-text rounded-md sm:rounded-lg flex items-center justify-center font-normal select-none cursor-pointer transition-colors duration-200 border border-black/15 ";
+      if (status === "green") base += "bg-emerald-800 text-white ";
+      else if (status === "yellow") base += "bg-amber-700 text-white ";
+      else base += "bg-black text-white ";
+      if (isSelected) base += "tile-selected ";
+      if (isChanged) base += "tile-changed ";
+      return base;
+    }
+
+    function renderBoard(changedSet = new Set()) {
+      const board = document.getElementById("gameBoard");
+      const wrapper = document.getElementById("boardWrapper");
+      const size = currentGrid.length;
+      if (wrapper) wrapper.style.setProperty("--grid-size", size);
+      board.innerHTML = "";
+      board.style.gridTemplateColumns = `repeat(${size}, minmax(0, 1fr))`;
+      board.style.gridTemplateRows = `repeat(${size}, minmax(0, 1fr))`;
+
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const val = currentGrid[r][c];
+          const cell = document.createElement("div");
+          cell.dataset.r = r;
+          cell.dataset.c = c;
+          if (val === "") {
+            cell.className = "w-full h-full min-w-0 min-h-0 rounded-md sm:rounded-lg cw-empty";
+          } else {
+            const isSel = selectedCell && selectedCell.r === r && selectedCell.c === c;
+            const isChanged = changedSet.has(`${r},${c}`);
+            cell.className = getTileClasses(currentStatuses[r][c], isSel, isChanged);
+            cell.textContent = val;
+            cell.addEventListener("click", () => onCellClick(r, c));
+          }
+          board.appendChild(cell);
+        }
+      }
+    }
+
+    function onCellClick(r, c) {
+      if (isAnimating || isGameOver || currentGrid[r][c] === "") return;
+      if (!selectedCell) {
+        selectedCell = { r, c };
+        renderBoard();
+        return;
+      }
+      if (selectedCell.r === r && selectedCell.c === c) {
+        selectedCell = null;
+        renderBoard();
+        return;
+      }
+      const first = selectedCell;
+      const second = { r, c };
+      selectedCell = null;
+      animateSwap(first, second);
+    }
+
+    function animateSwap(cellA, cellB) {
+      isAnimating = true;
+      const elA = document.querySelector(`#gameBoard [data-r="${cellA.r}"][data-c="${cellA.c}"]`);
+      const elB = document.querySelector(`#gameBoard [data-r="${cellB.r}"][data-c="${cellB.c}"]`);
+      if (!elA || !elB) { finalizeSwap(cellA, cellB); return; }
+
+      const rectA = elA.getBoundingClientRect();
+      const rectB = elB.getBoundingClientRect();
+
+      const ghostA = elA.cloneNode(true);
+      const ghostB = elB.cloneNode(true);
+      ghostA.classList.remove("tile-selected", "tile-changed");
+      ghostB.classList.remove("tile-selected", "tile-changed");
+      ghostA.classList.add("tile-ghost");
+      ghostB.classList.add("tile-ghost");
+
+      ghostA.style.cssText += `left:${rectA.left}px;top:${rectA.top}px;width:${rectA.width}px;height:${rectA.height}px;`;
+      ghostB.style.cssText += `left:${rectB.left}px;top:${rectB.top}px;width:${rectB.width}px;height:${rectB.height}px;`;
+      document.body.appendChild(ghostA);
+      document.body.appendChild(ghostB);
+      elA.style.visibility = "hidden";
+      elB.style.visibility = "hidden";
+
+      const dx = rectB.left - rectA.left;
+      const dy = rectB.top - rectA.top;
+      requestAnimationFrame(() => {
+        ghostA.style.transform = `translate(${dx}px, ${dy}px)`;
+        ghostB.style.transform = `translate(${-dx}px, ${-dy}px)`;
+      });
+      setTimeout(() => {
+        ghostA.remove();
+        ghostB.remove();
+        finalizeSwap(cellA, cellB);
+      }, 390);
+    }
+
+    function finalizeSwap(cellA, cellB) {
+      const prevStatuses = currentStatuses.map(row => [...row]);
+      const tmp = currentGrid[cellA.r][cellA.c];
+      currentGrid[cellA.r][cellA.c] = currentGrid[cellB.r][cellB.c];
+      currentGrid[cellB.r][cellB.c] = tmp;
+
+      currentStatuses = evaluateBoard(activePuzzle.original, currentGrid, activeWords);
+
+      const changedSet = new Set();
+      for (let r = 0; r < currentGrid.length; r++) {
+        for (let c = 0; c < currentGrid[r].length; c++) {
+          if (currentGrid[r][c] !== "" && currentStatuses[r][c] !== prevStatuses[r][c]) {
+            changedSet.add(`${r},${c}`);
+          }
+        }
+      }
+
+      movesLeft = Math.max(0, movesLeft - 1);
+      document.getElementById("movesCounter").textContent = movesLeft;
+      renderBoard(changedSet);
+      isAnimating = false;
+
+      if (isBoardSolved(activePuzzle.original, currentGrid)) {
+        isGameOver = true;
+        document.getElementById("resetBtn").disabled = false;
+        document.getElementById("scoreBadge").classList.remove("hidden");
+        document.getElementById("scoreValue").textContent = movesLeft;
+        saveProgress(activeKey, { status: "solved", score: movesLeft, completedAt: formatDateDE(new Date()) });
+        setStatus(`Solved! Final Score: ${movesLeft} moves left.`);
+        showOverlay("SOLVED!", "All letters match the original crossword.", `Score: ${movesLeft}`);
+      } else if (movesLeft === 0) {
+        isGameOver = true;
+        document.getElementById("resetBtn").disabled = false;
+        document.getElementById("scoreBadge").classList.remove("hidden");
+        document.getElementById("scoreValue").textContent = 0;
+        saveProgress(activeKey, { status: "failed", score: 0, completedAt: formatDateDE(new Date()) });
+        setStatus("Out of moves! Click RESET to try again.");
+        showOverlay("OUT OF MOVES", "No swaps remaining.", "Score: 0", true);
+      }
+    }
+
+    function showOverlay(title, subtitle, scoreText, isLoss = false) {
+      const overlay = document.getElementById("solvedOverlay");
+      const card = document.getElementById("overlayCard");
+      const titleEl = document.getElementById("overlayTitle");
+      titleEl.textContent = title;
+      document.getElementById("overlaySubtitle").textContent = subtitle;
+      document.getElementById("overlayScore").textContent = scoreText;
+      if (isLoss) {
+        card.className = "bg-slate-900 border-2 border-rose-500 rounded-2xl px-6 py-5 shadow-2xl space-y-2 max-w-xs w-full text-slate-100";
+        titleEl.className = "text-2xl font-black tracking-wide text-rose-400";
+      } else {
+        card.className = "bg-slate-900 border-2 border-emerald-500 rounded-2xl px-6 py-5 shadow-2xl space-y-2 max-w-xs w-full text-slate-100";
+        titleEl.className = "text-2xl font-black tracking-wide text-emerald-400";
+      }
+      overlay.classList.remove("hidden");
+    }
+
+    function dismissOverlay() {
+      document.getElementById("solvedOverlay").classList.add("hidden");
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      try { applyTheme(localStorage.getItem(THEME_KEY) || "dark"); } catch { applyTheme("dark"); }
+      renderMatrices();
+      ensureLanguageLoaded(selectedLang);
+    });
+  </script>
+</body>
+</html>
